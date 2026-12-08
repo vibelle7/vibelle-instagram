@@ -113,7 +113,7 @@
   "quando": "2026-12-09T10:00",
   "tipo": "story",
   "arquivos": [
-   "2026-12-09/10h-story.jpg"
+   "2026-12-09/10h-story-video.mp4"
   ],
   "aprovado": true
  },
@@ -164,9 +164,9 @@
  {
   "id": "2026-12-09-17h-feed",
   "quando": "2026-12-09T17:00",
-  "tipo": "foto",
+  "tipo": "reel",
   "arquivos": [
-   "2026-12-09/17h-costas.jpg"
+   "2026-12-09/17h-reel.mp4"
   ],
   "aprovado": true,
   "legenda": "Tem coisas que você não precisa contar para ninguém. Só viver.\n\n#SejaVibelle"

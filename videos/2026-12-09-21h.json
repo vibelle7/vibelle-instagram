@@ -41,5 +41,5 @@
    "ate": 99
   }
  ],
- "grade": "eq=saturation=0.8:brightness=-0.09:contrast=1.05,colorbalance=rs=0.08:bs=-0.1:rm=0.06:bm=-0.08,vignette=PI/3.5"
+ "grade": "eq=saturation=0.95:brightness=-0.07:contrast=1.04,colorbalance=rs=0.12:gs=0.02:bs=-0.12:rm=0.1:gm=0.02:bm=-0.1,vignette=PI/4"
 }

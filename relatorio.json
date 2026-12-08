@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T19:48:44.991134-03:00",
+ "gerado_em": "2026-12-08T19:50:54.289271-03:00",
  "conta": {
   "id": "17841456338794020",
   "followers_count": 44,
@@ -14,6 +14,7 @@
    "like_count": 0,
    "permalink": "https://www.instagram.com/p/DgsYtABjk2J/",
    "reach": null,
+   "_erro": "18089255234711451/insights: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AbBMwxJovE5In-_FMpl1i3A\"}}",
    "views": null,
    "saved": null,
    "shares": null,
@@ -22,6 +23,7 @@
   "2026-12-08-13h-story": {
    "tipo": "story",
    "reach": null,
+   "_erro": "18607999318069028/insights: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AyTyqzULU1gywnxc7j2owkJ\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -35,6 +37,7 @@
    "like_count": 0,
    "permalink": "https://www.instagram.com/p/DgsfpTVm6bC/",
    "reach": null,
+   "_erro": "18140409727736790/insights: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ADe7rAeGRaEfY8BZ6BtGxuc\"}}",
    "views": null,
    "saved": null,
    "shares": null,
@@ -43,6 +46,7 @@
   "2026-12-08-15h-story": {
    "tipo": "story",
    "reach": null,
+   "_erro": "18026712968954915/insights: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AfNUEpH4d0sQNFxeMi50yKJ\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -56,6 +60,7 @@
    "like_count": 0,
    "permalink": "https://www.instagram.com/p/Dgs0J57Dmu5/",
    "reach": null,
+   "_erro": "18112437659213305/insights: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AHJZ9ybkDYifjO5h1nqu8M5\"}}",
    "views": null,
    "saved": null,
    "shares": null,
@@ -64,6 +69,7 @@
   "2026-12-08-18h-story": {
    "tipo": "story",
    "reach": null,
+   "_erro": "17924855757530345/insights: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ah-j58D__OXWlbRiKhu2NqX\"}}",
    "views": null,
    "replies": null,
    "shares": null,

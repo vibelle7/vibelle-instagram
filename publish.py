@@ -90,6 +90,7 @@ def insights(mid, metrics):
                 out[m] = d["values"][0]["value"] if d.get("values") else d.get("total_value", {}).get("value")
             except Exception as e:
                 out[m] = None
+                out.setdefault("_erro", str(e)[:200])
     return out
 
 

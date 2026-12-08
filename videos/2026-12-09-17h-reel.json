@@ -1,0 +1,5 @@
+{"saida": "media/2026-12-09/17h-reel.mp4", "trilha": "assets/trilha.m4a", "xfade": 0.7,
+ "clipes": [{"url": "https://videos.pexels.com/video-files/7273912/7273912-hd_1080_2048_25fps.mp4", "inicio": 0.5, "dur": 4.5},
+            {"url": "https://videos.pexels.com/video-files/7477118/7477118-hd_1080_1920_24fps.mp4", "inicio": 0.5, "dur": 4.0},
+            {"url": "https://videos.pexels.com/video-files/7273915/7273915-hd_1080_2048_25fps.mp4", "inicio": 0.5, "dur": 4.0}],
+ "textos": [{"png": "assets/ov-17a.png", "de": 0.4, "ate": 9.0}, {"png": "assets/ov-17b.png", "de": 8.8, "ate": 99}]}

@@ -76,9 +76,51 @@ def check():
     print("token válido para @" + info.get("username", "?"))
 
 
+def insights(mid, metrics):
+    out = {}
+    try:
+        r = call("GET", f"{mid}/insights", metric=",".join(metrics))
+        for d in r.get("data", []):
+            out[d["name"]] = d["values"][0]["value"] if d.get("values") else d.get("total_value", {}).get("value")
+    except Exception:
+        for m in metrics:
+            try:
+                r = call("GET", f"{mid}/insights", metric=m)
+                d = r["data"][0]
+                out[m] = d["values"][0]["value"] if d.get("values") else d.get("total_value", {}).get("value")
+            except Exception as e:
+                out[m] = None
+    return out
+
+
+def relatorio():
+    """Desempenho de cada peça publicada; grava relatorio.json."""
+    agenda = {i["id"]: i for i in json.load(open("agenda.json", encoding="utf-8"))}
+    done = json.load(open("publicados.json", encoding="utf-8"))
+    conta = call("GET", ME, fields="username,followers_count,media_count")
+    rel = {"gerado_em": datetime.now(TZ).isoformat(), "conta": conta, "pecas": {}}
+    for pid, p in done.items():
+        tipo = agenda.get(pid, {}).get("tipo", "?")
+        mid = p["media_id"]
+        if tipo == "story":
+            base = {}
+            met = ["reach", "views", "replies", "shares", "total_interactions", "navigation"]
+        else:
+            try:
+                base = call("GET", mid, fields="like_count,comments_count,permalink")
+            except Exception as e:
+                base = {"erro": str(e)[:120]}
+            met = ["reach", "views", "saved", "shares", "total_interactions"]
+        rel["pecas"][pid] = {"tipo": tipo, **base, **insights(mid, met)}
+        print(pid, json.dumps(rel["pecas"][pid], ensure_ascii=False))
+    json.dump(rel, open("relatorio.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
 def main():
     if "--check" in sys.argv:
         return check()
+    if "--relatorio" in sys.argv:
+        return relatorio()
     agenda = json.load(open("agenda.json", encoding="utf-8"))
     done = json.load(open("publicados.json", encoding="utf-8")) if os.path.exists("publicados.json") else {}
     now = datetime.now(TZ)

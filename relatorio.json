@@ -1,0 +1,74 @@
+{
+ "gerado_em": "2026-12-08T19:48:44.991134-03:00",
+ "conta": {
+  "id": "17841456338794020",
+  "followers_count": 44,
+  "media_count": 9,
+  "username": "sejavibelle"
+ },
+ "pecas": {
+  "2026-12-08-11h-feed": {
+   "tipo": "foto",
+   "id": "18089255234711451",
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/p/DgsYtABjk2J/",
+   "reach": null,
+   "views": null,
+   "saved": null,
+   "shares": null,
+   "total_interactions": null
+  },
+  "2026-12-08-13h-story": {
+   "tipo": "story",
+   "reach": null,
+   "views": null,
+   "replies": null,
+   "shares": null,
+   "total_interactions": null,
+   "navigation": null
+  },
+  "2026-12-08-14h-feed": {
+   "tipo": "carrossel",
+   "id": "18140409727736790",
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/p/DgsfpTVm6bC/",
+   "reach": null,
+   "views": null,
+   "saved": null,
+   "shares": null,
+   "total_interactions": null
+  },
+  "2026-12-08-15h-story": {
+   "tipo": "story",
+   "reach": null,
+   "views": null,
+   "replies": null,
+   "shares": null,
+   "total_interactions": null,
+   "navigation": null
+  },
+  "2026-12-08-17h-feed": {
+   "tipo": "foto",
+   "id": "18112437659213305",
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/p/Dgs0J57Dmu5/",
+   "reach": null,
+   "views": null,
+   "saved": null,
+   "shares": null,
+   "total_interactions": null
+  },
+  "2026-12-08-18h-story": {
+   "tipo": "story",
+   "reach": null,
+   "views": null,
+   "replies": null,
+   "shares": null,
+   "total_interactions": null,
+   "navigation": null
+  }
+ }
+}

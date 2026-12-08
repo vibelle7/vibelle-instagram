@@ -59,7 +59,7 @@
   "arquivos": [
    "2026-12-08/15h-story.jpg"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-08-17h-feed",
@@ -78,7 +78,7 @@
   "arquivos": [
    "2026-12-08/18h-story.jpg"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-08-20h-story",
@@ -87,7 +87,7 @@
   "arquivos": [
    "2026-12-08/20h-story.jpg"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-08-21h-feed",

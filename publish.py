@@ -56,7 +56,10 @@ def publish(item):
     if kind == "foto":
         cid = call("POST", f"{ME}/media", image_url=url(files[0]), caption=caption)["id"]
     elif kind == "story":
-        cid = call("POST", f"{ME}/media", image_url=url(files[0]), media_type="STORIES")["id"]
+        if files[0].endswith(".mp4"):
+            cid = call("POST", f"{ME}/media", video_url=url(files[0]), media_type="STORIES")["id"]
+        else:
+            cid = call("POST", f"{ME}/media", image_url=url(files[0]), media_type="STORIES")["id"]
     elif kind == "reel":
         cid = call("POST", f"{ME}/media", video_url=url(files[0]), media_type="REELS", caption=caption, share_to_feed="true")["id"]
     elif kind == "carrossel":

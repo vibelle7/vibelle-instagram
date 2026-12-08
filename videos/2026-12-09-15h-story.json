@@ -1,0 +1,4 @@
+{"saida": "media/2026-12-09/15h-story-video.mp4", "trilha": "assets/trilha2.m4a", "xfade": 0.6,
+ "clipes": [{"url": "https://videos.pexels.com/video-files/6467870/6467870-hd_1080_2048_25fps.mp4", "inicio": 0.5, "dur": 3.8},
+            {"url": "https://videos.pexels.com/video-files/6540520/6540520-hd_1080_1920_25fps.mp4", "inicio": 0.5, "dur": 3.8}],
+ "textos": [{"png": "assets/ov-st15.png", "de": 0.3, "ate": 99}]}

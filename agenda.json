@@ -1,0 +1,102 @@
+[
+ {
+  "id": "2026-12-08-08h-story",
+  "quando": "2026-12-08T08:00",
+  "tipo": "story",
+  "arquivos": [
+   "2026-12-08/08h-story.jpg"
+  ],
+  "aprovado": false
+ },
+ {
+  "id": "2026-12-08-10h-story",
+  "quando": "2026-12-08T10:00",
+  "tipo": "story",
+  "arquivos": [
+   "2026-12-08/10h-story.jpg"
+  ],
+  "aprovado": false
+ },
+ {
+  "id": "2026-12-08-11h-feed",
+  "quando": "2026-12-08T11:00",
+  "tipo": "foto",
+  "arquivos": [
+   "2026-12-08/11h-espelho.jpg"
+  ],
+  "legenda": "Você se olha todo dia. Mas quando foi a última vez que se viu de verdade?\n\n#SejaVibelle",
+  "aprovado": false
+ },
+ {
+  "id": "2026-12-08-13h-story",
+  "quando": "2026-12-08T13:00",
+  "tipo": "story",
+  "arquivos": [
+   "2026-12-08/13h-story.jpg"
+  ],
+  "aprovado": false
+ },
+ {
+  "id": "2026-12-08-14h-feed",
+  "quando": "2026-12-08T14:00",
+  "tipo": "carrossel",
+  "arquivos": [
+   "2026-12-08/14h-carrossel-1.jpg",
+   "2026-12-08/14h-carrossel-2.jpg",
+   "2026-12-08/14h-carrossel-3.jpg",
+   "2026-12-08/14h-carrossel-4.jpg",
+   "2026-12-08/14h-carrossel-5.jpg",
+   "2026-12-08/14h-carrossel-6.jpg",
+   "2026-12-08/14h-carrossel-7.jpg"
+  ],
+  "legenda": "Quantos desses você marcou? Salva para lembrar no fim de semana.\n\n#SejaVibelle",
+  "aprovado": false
+ },
+ {
+  "id": "2026-12-08-15h-story",
+  "quando": "2026-12-08T15:00",
+  "tipo": "story",
+  "arquivos": [
+   "2026-12-08/15h-story.jpg"
+  ],
+  "aprovado": false
+ },
+ {
+  "id": "2026-12-08-17h-feed",
+  "quando": "2026-12-08T17:00",
+  "tipo": "foto",
+  "arquivos": [
+   "2026-12-08/17h-vela.jpg"
+  ],
+  "legenda": "Uma vela acesa já muda o clima da noite. Qual é o seu pequeno ritual?\n\n#SejaVibelle",
+  "aprovado": false
+ },
+ {
+  "id": "2026-12-08-18h-story",
+  "quando": "2026-12-08T18:00",
+  "tipo": "story",
+  "arquivos": [
+   "2026-12-08/18h-story.jpg"
+  ],
+  "aprovado": false
+ },
+ {
+  "id": "2026-12-08-20h-story",
+  "quando": "2026-12-08T20:00",
+  "tipo": "story",
+  "arquivos": [
+   "2026-12-08/20h-story.jpg"
+  ],
+  "aprovado": false
+ },
+ {
+  "id": "2026-12-08-21h-feed",
+  "quando": "2026-12-08T21:00",
+  "tipo": "reel",
+  "arquivos": [
+   "2026-12-08/21h-reel.mp4"
+  ],
+  "legenda": "Assiste de novo quando a luz baixar hoje.\n\n#SejaVibelle",
+  "aprovado": false
+ }
+]

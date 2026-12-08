@@ -1,0 +1,94 @@
+"""Robô de publicação do @sejavibelle (Instagram API com Instagram Login).
+
+Lê agenda.json, publica o que já passou do horário e ainda não saiu,
+e registra em publicados.json. Roda a cada 15 minutos pelo GitHub Actions.
+Segredos (no GitHub, nunca no código): IG_TOKEN. Variável: MEDIA_BASE_URL.
+"""
+import json, os, sys, time, urllib.parse, urllib.request
+from datetime import datetime, timedelta, timezone
+
+API = "https://graph.instagram.com/v21.0"
+TZ = timezone(timedelta(hours=-3))  # São Paulo
+TOKEN = os.environ.get("IG_TOKEN", "")
+BASE = os.environ.get("MEDIA_BASE_URL", "").rstrip("/")
+DRY = os.environ.get("DRY_RUN") == "1"
+
+
+def call(method, path, **params):
+    params["access_token"] = TOKEN
+    data = urllib.parse.urlencode(params).encode()
+    url = f"{API}/{path}"
+    if method == "GET":
+        req = urllib.request.Request(url + "?" + data.decode())
+    else:
+        req = urllib.request.Request(url, data=data, method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"{path}: {e.code} {e.read().decode()[:300]}")
+
+
+def wait_ready(cid, tries=40):
+    for _ in range(tries):
+        st = call("GET", cid, fields="status_code").get("status_code")
+        if st == "FINISHED":
+            return
+        if st in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"container {cid}: {st}")
+        time.sleep(15)
+    raise RuntimeError(f"container {cid}: timeout")
+
+
+def url(f):
+    return f"{BASE}/{urllib.parse.quote(f)}"
+
+
+def publish(item):
+    kind, files, caption = item["tipo"], item["arquivos"], item.get("legenda", "")
+    if kind == "foto":
+        cid = call("POST", "me/media", image_url=url(files[0]), caption=caption)["id"]
+    elif kind == "story":
+        cid = call("POST", "me/media", image_url=url(files[0]), media_type="STORIES")["id"]
+    elif kind == "reel":
+        cid = call("POST", "me/media", video_url=url(files[0]), media_type="REELS", caption=caption, share_to_feed="true")["id"]
+    elif kind == "carrossel":
+        kids = [call("POST", "me/media", image_url=url(f), is_carousel_item="true")["id"] for f in files]
+        for k in kids:
+            wait_ready(k)
+        cid = call("POST", "me/media", media_type="CAROUSEL", children=",".join(kids), caption=caption)["id"]
+    else:
+        raise ValueError(f"tipo desconhecido: {kind}")
+    wait_ready(cid)
+    return call("POST", "me/media_publish", creation_id=cid)["id"]
+
+
+def main():
+    agenda = json.load(open("agenda.json", encoding="utf-8"))
+    done = json.load(open("publicados.json", encoding="utf-8")) if os.path.exists("publicados.json") else {}
+    now = datetime.now(TZ)
+    pend = [i for i in agenda if i.get("aprovado") is True and i["id"] not in done
+            and datetime.fromisoformat(i["quando"]).replace(tzinfo=TZ) <= now
+            and now - datetime.fromisoformat(i["quando"]).replace(tzinfo=TZ) < timedelta(hours=6)]
+    if not pend:
+        print("nada para publicar agora"); return
+    if not TOKEN and not DRY:
+        sys.exit("IG_TOKEN ausente")
+    erros = 0
+    for item in sorted(pend, key=lambda i: i["quando"]):
+        if DRY:
+            print("DRY", item["id"], item["tipo"], [url(f) for f in item["arquivos"]]); continue
+        try:
+            mid = publish(item)
+            done[item["id"]] = {"media_id": mid, "publicado_em": datetime.now(TZ).isoformat()}
+            print("ok", item["id"], mid)
+        except Exception as e:
+            erros += 1
+            print("ERRO", item["id"], e)
+    json.dump(done, open("publicados.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if erros:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

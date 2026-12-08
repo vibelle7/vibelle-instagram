@@ -1,0 +1,13 @@
+name: Lembrete de renovar o token
+on:
+  schedule:
+    - cron: "0 12 1,15 * *"
+  workflow_dispatch:
+jobs:
+  checar:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -sf "https://graph.instagram.com/me?fields=username&access_token=${IG_TOKEN}" > /dev/null && echo "token válido" || (echo "TOKEN INVÁLIDO: gere um novo e atualize o segredo IG_TOKEN" && exit 1)
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}

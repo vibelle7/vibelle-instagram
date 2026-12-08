@@ -9,7 +9,7 @@ for n, c in enumerate(spec["clipes"]):
     req = urllib.request.Request(c["url"], headers={"User-Agent": "Mozilla/5.0"})
     open(raw, "wb").write(urllib.request.urlopen(req, timeout=120).read())
     out = f"tmpv/c{n}.mp4"
-    grade = "eq=saturation=0.85:brightness=-0.03,colorbalance=rs=0.06:gs=0.0:bs=-0.08:rm=0.05:bm=-0.06"
+    grade = spec.get("grade") or "eq=saturation=0.85:brightness=-0.03,colorbalance=rs=0.06:gs=0.0:bs=-0.08:rm=0.05:bm=-0.06"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", str(c.get("inicio", 0)), "-t", str(c["dur"]), "-i", raw, "-an",
                     "-vf", f"scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,{grade},format=yuv420p",
                     "-c:v", "libx264", "-crf", "18", out], check=True)

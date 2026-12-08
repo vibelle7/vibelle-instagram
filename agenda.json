@@ -106,7 +106,7 @@
   "arquivos": [
    "2026-12-09/08h-story.jpg"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-09-10h-story",
@@ -115,7 +115,7 @@
   "arquivos": [
    "2026-12-09/10h-story.jpg"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-09-11h-feed",
@@ -124,7 +124,7 @@
   "arquivos": [
    "2026-12-09/11h-banheira.jpg"
   ],
-  "aprovado": false,
+  "aprovado": true,
   "legenda": "Porta fechada, água quente, celular longe. O que mais entra no seu ritual perfeito?\n\n#SejaVibelle"
  },
  {
@@ -134,7 +134,7 @@
   "arquivos": [
    "2026-12-09/13h-story.jpg"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-09-14h-feed",
@@ -149,7 +149,7 @@
    "2026-12-09/14h-carrossel-6.jpg",
    "2026-12-09/14h-carrossel-7.jpg"
   ],
-  "aprovado": false,
+  "aprovado": true,
   "legenda": "Qual desses você ainda não faz? Salva para testar hoje à noite.\n\n#SejaVibelle"
  },
  {
@@ -159,7 +159,7 @@
   "arquivos": [
    "2026-12-09/15h-story.jpg"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-09-17h-feed",
@@ -168,7 +168,7 @@
   "arquivos": [
    "2026-12-09/17h-costas.jpg"
   ],
-  "aprovado": false,
+  "aprovado": true,
   "legenda": "Tem coisas que você não precisa contar para ninguém. Só viver.\n\n#SejaVibelle"
  },
  {
@@ -178,7 +178,7 @@
   "arquivos": [
    "2026-12-09/18h-story.jpg"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-09-20h-story",
@@ -187,7 +187,7 @@
   "arquivos": [
    "2026-12-09/20h-story.jpg"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-09-21h-feed",

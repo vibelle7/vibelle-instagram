@@ -19,13 +19,13 @@
  },
  {
   "id": "2026-12-08-11h-feed",
-  "quando": "2026-12-08T11:00",
+  "quando": "2026-12-08T13:00",
   "tipo": "foto",
   "arquivos": [
    "2026-12-08/11h-espelho.jpg"
   ],
   "legenda": "Você se olha todo dia. Mas quando foi a última vez que se viu de verdade?\n\n#SejaVibelle",
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-08-13h-story",
@@ -34,7 +34,7 @@
   "arquivos": [
    "2026-12-08/13h-story.jpg"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-08-14h-feed",
@@ -50,7 +50,7 @@
    "2026-12-08/14h-carrossel-7.jpg"
   ],
   "legenda": "Quantos desses você marcou? Salva para lembrar no fim de semana.\n\n#SejaVibelle",
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-08-15h-story",
@@ -59,7 +59,7 @@
   "arquivos": [
    "2026-12-08/15h-story.jpg"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-08-17h-feed",
@@ -69,7 +69,7 @@
    "2026-12-08/17h-vela.jpg"
   ],
   "legenda": "Uma vela acesa já muda o clima da noite. Qual é o seu pequeno ritual?\n\n#SejaVibelle",
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-08-18h-story",
@@ -78,7 +78,7 @@
   "arquivos": [
    "2026-12-08/18h-story.jpg"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-08-20h-story",
@@ -87,7 +87,7 @@
   "arquivos": [
    "2026-12-08/20h-story.jpg"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-08-21h-feed",
@@ -97,6 +97,6 @@
    "2026-12-08/21h-reel.mp4"
   ],
   "legenda": "Assiste de novo quando a luz baixar hoje.\n\n#SejaVibelle",
-  "aprovado": false
+  "aprovado": true
  }
 ]

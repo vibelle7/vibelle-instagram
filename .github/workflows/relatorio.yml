@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 publish.py --relatorio
+      - run: python3 publish.py --midias; python3 publish.py --relatorio
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
       - run: |

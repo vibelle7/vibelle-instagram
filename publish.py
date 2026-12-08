@@ -120,6 +120,11 @@ def relatorio():
 def main():
     if "--check" in sys.argv:
         return check()
+    if "--midias" in sys.argv:
+        r = call("GET", f"{ME}/media", fields="timestamp,media_type,caption,permalink", limit="50")
+        for m in r.get("data", []):
+            print("MIDIA", m.get("timestamp"), m.get("media_type"), m.get("permalink"), (m.get("caption") or "").replace(chr(10), " ")[:90])
+        return
     if "--relatorio" in sys.argv:
         return relatorio()
     agenda = json.load(open("agenda.json", encoding="utf-8"))

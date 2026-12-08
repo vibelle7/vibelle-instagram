@@ -157,7 +157,7 @@
   "quando": "2026-12-09T15:00",
   "tipo": "story",
   "arquivos": [
-   "2026-12-09/15h-story.jpg"
+   "2026-12-09/15h-story-video.mp4"
   ],
   "aprovado": true
  },
@@ -196,7 +196,7 @@
   "arquivos": [
    "2026-12-09/21h-reel.mp4"
   ],
-  "aprovado": false,
+  "aprovado": true,
   "legenda": "Qual é o seu pequeno prazer da noite? Conta aqui.\n\n#SejaVibelle"
  }
 ]

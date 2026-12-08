@@ -30,7 +30,7 @@ for j, t in enumerate(spec.get("textos", [])):
     fc.append(f"[{last}][t{j}]overlay=0:0:shortest=1[o{j}]")
     last = f"o{j}"
 fc.append(f"[{last}]fade=in:st=0:d=0.4,fade=out:st={total-0.6:.2f}:d=0.6,format=yuv420p[v]")
-inputs += ["-i", spec["trilha"]]
+inputs += ["-stream_loop", "-1", "-i", spec["trilha"]]
 a = k + len(spec.get("textos", []))
 fc.append(f"[{a}:a]atrim=0:{total:.2f},afade=out:st={total-1.2:.2f}:d=1.2[a]")
 subprocess.run(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]",

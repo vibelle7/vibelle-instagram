@@ -1,0 +1,13 @@
+{"saida": "media/2026-12-09/21h-reel.mp4",
+ "trilha": "assets/trilha2.m4a",
+ "xfade": 0.6,
+ "clipes": [
+  {"url": "https://videos.pexels.com/video-files/5555476/5555476-hd_720_1280_30fps.mp4", "inicio": 0.5, "dur": 3.2},
+  {"url": "https://videos.pexels.com/video-files/3139888/3139888-hd_1080_1920_30fps.mp4", "inicio": 1.0, "dur": 3.0},
+  {"url": "https://videos.pexels.com/video-files/6598882/6598882-hd_1080_1920_30fps.mp4", "inicio": 1.0, "dur": 3.6},
+  {"url": "https://videos.pexels.com/video-files/6598884/6598884-hd_1080_1920_30fps.mp4", "inicio": 1.0, "dur": 3.4}
+ ],
+ "textos": [
+  {"png": "assets/ov-eu-preparei-1.png", "de": 0.4, "ate": 9.6},
+  {"png": "assets/ov-eu-preparei-2.png", "de": 9.4, "ate": 99}
+ ]}

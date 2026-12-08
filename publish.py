@@ -7,9 +7,16 @@ Segredos (no GitHub, nunca no código): IG_TOKEN. Variável: MEDIA_BASE_URL.
 import json, os, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 
-API = "https://graph.instagram.com/v21.0"
+TOKEN_RAW = os.environ.get("IG_TOKEN", "").strip()
+IG_ID = os.environ.get("IG_USER_ID", "17841456338794020")  # @sejavibelle
+# Token do login do Instagram (começa com IG) usa graph.instagram.com/me;
+# token do login unificado/Facebook usa graph.facebook.com/<id da conta>.
+if TOKEN_RAW.startswith("IG"):
+    API, ME = "https://graph.instagram.com/v21.0", "me"
+else:
+    API, ME = "https://graph.facebook.com/v21.0", IG_ID
 TZ = timezone(timedelta(hours=-3))  # São Paulo
-TOKEN = os.environ.get("IG_TOKEN", "")
+TOKEN = TOKEN_RAW
 BASE = os.environ.get("MEDIA_BASE_URL", "").rstrip("/")
 DRY = os.environ.get("DRY_RUN") == "1"
 
@@ -47,23 +54,31 @@ def url(f):
 def publish(item):
     kind, files, caption = item["tipo"], item["arquivos"], item.get("legenda", "")
     if kind == "foto":
-        cid = call("POST", "me/media", image_url=url(files[0]), caption=caption)["id"]
+        cid = call("POST", f"{ME}/media", image_url=url(files[0]), caption=caption)["id"]
     elif kind == "story":
-        cid = call("POST", "me/media", image_url=url(files[0]), media_type="STORIES")["id"]
+        cid = call("POST", f"{ME}/media", image_url=url(files[0]), media_type="STORIES")["id"]
     elif kind == "reel":
-        cid = call("POST", "me/media", video_url=url(files[0]), media_type="REELS", caption=caption, share_to_feed="true")["id"]
+        cid = call("POST", f"{ME}/media", video_url=url(files[0]), media_type="REELS", caption=caption, share_to_feed="true")["id"]
     elif kind == "carrossel":
-        kids = [call("POST", "me/media", image_url=url(f), is_carousel_item="true")["id"] for f in files]
+        kids = [call("POST", f"{ME}/media", image_url=url(f), is_carousel_item="true")["id"] for f in files]
         for k in kids:
             wait_ready(k)
-        cid = call("POST", "me/media", media_type="CAROUSEL", children=",".join(kids), caption=caption)["id"]
+        cid = call("POST", f"{ME}/media", media_type="CAROUSEL", children=",".join(kids), caption=caption)["id"]
     else:
         raise ValueError(f"tipo desconhecido: {kind}")
     wait_ready(cid)
-    return call("POST", "me/media_publish", creation_id=cid)["id"]
+    return call("POST", f"{ME}/media_publish", creation_id=cid)["id"]
+
+
+def check():
+    """Só confere o token, sem publicar nada."""
+    info = call("GET", ME, fields="username")
+    print("token válido para @" + info.get("username", "?"))
 
 
 def main():
+    if "--check" in sys.argv:
+        return check()
     agenda = json.load(open("agenda.json", encoding="utf-8"))
     done = json.load(open("publicados.json", encoding="utf-8")) if os.path.exists("publicados.json") else {}
     now = datetime.now(TZ)

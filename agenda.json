@@ -198,5 +198,105 @@
   ],
   "aprovado": true,
   "legenda": "Qual é o seu pequeno prazer da noite? Conta aqui.\n\n#SejaVibelle"
+ },
+ {
+  "id": "2026-12-10-08h-story",
+  "quando": "2026-12-10T08:00",
+  "tipo": "story",
+  "arquivos": [
+   "2026-12-10/08h-story.mp4"
+  ],
+  "aprovado": false
+ },
+ {
+  "id": "2026-12-10-10h-story",
+  "quando": "2026-12-10T10:00",
+  "tipo": "story",
+  "arquivos": [
+   "2026-12-10/10h-story.mp4"
+  ],
+  "aprovado": false
+ },
+ {
+  "id": "2026-12-10-11h-feed",
+  "quando": "2026-12-10T11:00",
+  "tipo": "foto",
+  "arquivos": [
+   "2026-12-10/11h-foto.jpg"
+  ],
+  "aprovado": false,
+  "legenda": "Qual é o seu ritual sem plateia?\n\n#SejaVibelle"
+ },
+ {
+  "id": "2026-12-10-13h-story",
+  "quando": "2026-12-10T13:00",
+  "tipo": "story",
+  "arquivos": [
+   "2026-12-10/13h-story.mp4"
+  ],
+  "aprovado": false
+ },
+ {
+  "id": "2026-12-10-14h-feed",
+  "quando": "2026-12-10T14:00",
+  "tipo": "carrossel",
+  "arquivos": [
+   "2026-12-10/14h-carrossel-1.jpg",
+   "2026-12-10/14h-carrossel-2.jpg",
+   "2026-12-10/14h-carrossel-3.jpg",
+   "2026-12-10/14h-carrossel-4.jpg",
+   "2026-12-10/14h-carrossel-5.jpg",
+   "2026-12-10/14h-carrossel-6.jpg",
+   "2026-12-10/14h-carrossel-7.jpg"
+  ],
+  "aprovado": false,
+  "legenda": "Qual desses você vai fazer primeiro? Salva para lembrar.\n\n#SejaVibelle"
+ },
+ {
+  "id": "2026-12-10-15h-story",
+  "quando": "2026-12-10T15:00",
+  "tipo": "story",
+  "arquivos": [
+   "2026-12-10/15h-story.mp4"
+  ],
+  "aprovado": false
+ },
+ {
+  "id": "2026-12-10-17h-feed",
+  "quando": "2026-12-10T17:00",
+  "tipo": "reel",
+  "arquivos": [
+   "2026-12-10/17h-reel.mp4"
+  ],
+  "aprovado": false,
+  "legenda": "O que você faz quando ninguém está olhando?\n\n#SejaVibelle"
+ },
+ {
+  "id": "2026-12-10-18h-story",
+  "quando": "2026-12-10T18:00",
+  "tipo": "story",
+  "arquivos": [
+   "2026-12-10/18h-story.mp4"
+  ],
+  "aprovado": false
+ },
+ {
+  "id": "2026-12-10-20h-story",
+  "quando": "2026-12-10T20:00",
+  "tipo": "story",
+  "arquivos": [
+   "2026-12-10/20h-story.mp4"
+  ],
+  "aprovado": false
+ },
+ {
+  "id": "2026-12-10-21h-feed",
+  "quando": "2026-12-10T21:00",
+  "tipo": "reel",
+  "arquivos": [
+   "2026-12-10/21h-reel.mp4"
+  ],
+  "aprovado": false,
+  "legenda": "Com quem foi o seu melhor encontro? Conta aqui.\n\n#SejaVibelle"
  }
 ]

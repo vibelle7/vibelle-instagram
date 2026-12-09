@@ -13,3 +13,9 @@ Arquivo base em /tmp/fotos/prep (ID Pexels quando conhecido)
 
 ## Já gastas / reprovadas
 - p07 (= p07n), tecidos v63/p08/p08b (reprovados: só tecido)
+
+## Músicas (Pixabay, licença livre)
+- 09/12 10h Story: upbeat-chill-house-419916
+- 09/12 15h Story: funk-fashion-fashion-music-578841
+- 09/12 17h Reel: electro-choose-me-deep-house-lounge-454164 (clipes 4156321, 4156327, 5645799)
+- 09/12 21h Reel: upbeat-deep-house-fashion-400903

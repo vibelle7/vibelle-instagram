@@ -1,0 +1,31 @@
+{
+ "saida": "media/2026-12-09/rev/17h-reel.mp4",
+ "trilha": "https://cdn.pixabay.com/download/audio/2025/12/19/audio_cab871925e.mp3",
+ "xfade": 0.7,
+ "clipes": [
+  {
+   "url": "https://videos.pexels.com/video-files/4156321/4156321-hd_1080_2048_25fps.mp4",
+   "inicio": 0.5,
+   "dur": 4.5
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/4156327/4156327-hd_1080_2048_25fps.mp4",
+   "inicio": 0.5,
+   "dur": 4.5
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/5645799/5645799-hd_1080_2048_25fps.mp4",
+   "inicio": 0.5,
+   "dur": 5.5
+  }
+ ],
+ "textos": [
+  {
+   "png": "assets/ov-17c.png",
+   "de": 0.5,
+   "ate": 99
+  }
+ ],
+ "trilha_inicio": "auto",
+ "grade": "eq=saturation=0.95:brightness=-0.06:contrast=1.04,colorbalance=rs=0.1:gs=0.02:bs=-0.1:rm=0.08:bm=-0.08,vignette=PI/4"
+}

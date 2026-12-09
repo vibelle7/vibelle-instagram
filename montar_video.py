@@ -30,9 +30,29 @@ for j, t in enumerate(spec.get("textos", [])):
     fc.append(f"[{last}][t{j}]overlay=0:0:shortest=1[o{j}]")
     last = f"o{j}"
 fc.append(f"[{last}]fade=in:st=0:d=0.4,fade=out:st={total-0.6:.2f}:d=0.6,format=yuv420p[v]")
-inputs += ["-stream_loop", "-1", "-i", spec["trilha"]]
+trilha = spec["trilha"]
+if trilha.startswith("http"):
+    req = urllib.request.Request(trilha, headers={"User-Agent": "Mozilla/5.0"})
+    open("tmpv/trilha.mp3", "wb").write(urllib.request.urlopen(req, timeout=120).read())
+    trilha = "tmpv/trilha.mp3"
+ini = spec.get("trilha_inicio", 0)
+if ini == "auto":
+    # trecho com mais energia (depois da introdução), para a música entrar já no ritmo
+    import array
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", trilha, "-ac", "1", "-ar", "4000", "-f", "s16le", "-"],
+                         capture_output=True, check=True).stdout
+    a16 = array.array("h", pcm)
+    sec = [sum(x * x for x in a16[i:i + 4000]) / 4000 for i in range(0, len(a16) - 4000, 4000)]
+    w = int(total) + 1
+    best, ini = -1, 0
+    for st in range(8, max(9, len(sec) - w - 3)):
+        e = sum(sec[st:st + w]) / w
+        if e > best * 1.05:
+            best, ini = e, st
+    print("trilha_inicio auto:", ini, "s")
+inputs += ["-ss", str(ini), "-stream_loop", "-1", "-i", trilha]
 a = k + len(spec.get("textos", []))
-fc.append(f"[{a}:a]atrim=0:{total:.2f},afade=out:st={total-1.2:.2f}:d=1.2[a]")
+fc.append(f"[{a}:a]atrim=0:{total:.2f},afade=in:st=0:d=0.4,afade=out:st={total-1.2:.2f}:d=1.2[a]")
 subprocess.run(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]",
                 "-c:v", "libx264", "-crf", "20", "-preset", "medium", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
                 spec["saida"]], check=True)

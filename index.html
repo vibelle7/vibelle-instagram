@@ -187,7 +187,7 @@ const form=$('vf'),done=$('done'),zap=$('zap'),nome=$('nome'),mail=$('mail'),ok=
 /* link do canal: preencher quando o canal existir */
 const CANAL='';
 /* endereço do Apps Script da Planilha Google (termina em /exec) */
-const PLANILHA='';
+const PLANILHA='https://script.google.com/macros/s/AKfycbycySjyL4grb2IdGMmCVNWaYv_WM5HijCRga8tbhdWyIOQLiE7HmvBvAZ8QAjNOhPzA/exec';
 if(CANAL){$('canal').href=CANAL;$('canal').target='_blank';$('canal').rel='noopener';$('canal-note').remove()}
 
 zap.addEventListener('input',()=>{const d=zap.value.replace(/\D/g,'').slice(0,11);let o=d;if(d.length>2)o='('+d.slice(0,2)+') '+d.slice(2);if(d.length>7)o='('+d.slice(0,2)+') '+d.slice(2,d.length-4)+'-'+d.slice(d.length-4);zap.value=o});

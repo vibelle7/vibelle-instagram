@@ -19,3 +19,4 @@ Arquivo base em /tmp/fotos/prep (ID Pexels quando conhecido)
 - 09/12 15h Story: smooth-jazz-sensual-236807 (antes funk-fashion-578841, reprovada)
 - 09/12 17h Reel: electro-choose-me-deep-house-lounge-454164 (clipes 4156321, 4156327, 5645799)
 - 09/12 21h Reel: beats-sensual-lounge-632673 (antes upbeat-deep-house-fashion-400903, reprovada)
+- 10/12 Reel anúncio: clipes 7119836, 6270599, 6641574, 4863246, 7198901; música beats-trace-romantic-seductive-groove-creators-version-644546

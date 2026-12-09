@@ -1,0 +1,51 @@
+{
+ "saida": "media/2026-12-10/rev/reel-anuncio-v2.mp4",
+ "trilha": "https://cdn.pixabay.com/download/audio/2026/12/01/audio_9c9d1b57ea.mp3",
+ "trilha_inicio": "auto",
+ "xfade": 0.5,
+ "clipes": [
+  {
+   "url": "https://videos.pexels.com/video-files/7119836/7119836-hd_1080_2048_25fps.mp4",
+   "inicio": 0.3,
+   "dur": 3.0
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/6270599/6270599-hd_1080_2048_30fps.mp4",
+   "inicio": 0.5,
+   "dur": 3.0
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/6641574/6641574-hd_1080_2048_25fps.mp4",
+   "inicio": 0.5,
+   "dur": 3.2
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/4863246/4863246-hd_1080_1920_30fps.mp4",
+   "inicio": 0.5,
+   "dur": 3.2
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/7198901/7198901-hd_720_1280_25fps.mp4",
+   "inicio": 0.5,
+   "dur": 4.5
+  }
+ ],
+ "textos": [
+  {
+   "png": "assets/ov-ad1.png",
+   "de": 0.2,
+   "ate": 4.6
+  },
+  {
+   "png": "assets/ov-ad3.png",
+   "de": 5.3,
+   "ate": 8.0
+  },
+  {
+   "png": "assets/ov-ad2.png",
+   "de": 10.6,
+   "ate": 99
+  }
+ ],
+ "grade": "eq=saturation=0.95:brightness=-0.05:contrast=1.04,colorbalance=rs=0.1:gs=0.02:bs=-0.1:rm=0.08:bm=-0.08,vignette=PI/4"
+}

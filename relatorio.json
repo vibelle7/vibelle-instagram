@@ -1,8 +1,8 @@
 {
- "gerado_em": "2026-12-08T21:04:51.657621-03:00",
+ "gerado_em": "2026-12-08T22:04:25.713602-03:00",
  "conta": {
   "id": "17841456338794020",
-  "followers_count": 52,
+  "followers_count": 54,
   "media_count": 10,
   "username": "sejavibelle"
  },
@@ -13,22 +13,20 @@
    "comments_count": 0,
    "like_count": 0,
    "permalink": "https://www.instagram.com/p/DgsYtABjk2J/",
-   "reach": null,
-   "_erro": "18089255234711451/insights: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A9ITNKTTjPetMQl2wVyf5S7\"}}",
-   "views": null,
-   "saved": null,
-   "shares": null,
-   "total_interactions": null
+   "reach": 23,
+   "views": 31,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   },
   "2026-12-08-13h-story": {
    "tipo": "story",
-   "reach": null,
-   "_erro": "18607999318069028/insights: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AGKDBvdLMznrEhKVLWIwv8q\"}}",
-   "views": null,
-   "replies": null,
-   "shares": null,
-   "total_interactions": null,
-   "navigation": null
+   "reach": 14,
+   "views": 17,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 1,
+   "navigation": 16
   },
   "2026-12-08-14h-feed": {
    "tipo": "carrossel",
@@ -36,22 +34,20 @@
    "comments_count": 0,
    "like_count": 1,
    "permalink": "https://www.instagram.com/p/DgsfpTVm6bC/",
-   "reach": null,
-   "_erro": "18140409727736790/insights: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ac0Mb5dPH_kKD0CspaznzXi\"}}",
-   "views": null,
-   "saved": null,
-   "shares": null,
-   "total_interactions": null
+   "reach": 11,
+   "views": 14,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 2
   },
   "2026-12-08-15h-story": {
    "tipo": "story",
-   "reach": null,
-   "_erro": "18026712968954915/insights: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A9HQs4IhWf2AQJXXAzDwD30\"}}",
-   "views": null,
-   "replies": null,
-   "shares": null,
-   "total_interactions": null,
-   "navigation": null
+   "reach": 8,
+   "views": 10,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "navigation": 9
   },
   "2026-12-08-17h-feed": {
    "tipo": "foto",
@@ -59,17 +55,16 @@
    "comments_count": 0,
    "like_count": 1,
    "permalink": "https://www.instagram.com/p/Dgs0J57Dmu5/",
-   "reach": null,
-   "_erro": "18112437659213305/insights: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AZ_az8OKHDmRbdcQ8rIT9KN\"}}",
-   "views": null,
-   "saved": null,
-   "shares": null,
-   "total_interactions": null
+   "reach": 6,
+   "views": 7,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1
   },
   "2026-12-08-18h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "17924855757530345/insights: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"At7KCEduJss8egUlf4J6s0F\"}}",
+   "_erro": "17924855757530345/insights: 400 {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ATSPAfnbiiBMCRPSX3Il37P\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -79,7 +74,7 @@
   "2026-12-08-20h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "18409638325201495/insights: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AjnQaynghADxB4juV9_IBxT\"}}",
+   "_erro": "18409638325201495/insights: 400 {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AbDOpUPl57zR3xt0moUbAs8\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -92,12 +87,11 @@
    "comments_count": 0,
    "like_count": 0,
    "permalink": "https://www.instagram.com/reel/DgtPv3yOCrC/",
-   "reach": null,
-   "_erro": "18477989602143330/insights: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AfdTws4s2-lhYXgMA6hQ8b-\"}}",
-   "views": null,
-   "saved": null,
-   "shares": null,
-   "total_interactions": null
+   "reach": 8,
+   "views": 8,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   }
  }
 }

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vibelle · Lista VIP</title>
+<meta name="claude:search" content="Landing page de captação para a lista VIP de uma marca feminina de bem-estar. A visitante preenche nome, WhatsApp e e-mail, aceita a política de privacidade e recebe o convite para um canal privado. Visual escuro em vinho e champagne, foto em contraluz e serifa elegante, com uma seção sobre a caixa discreta.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<style>
+/* VOICE   sussurrado e editorial: a foto fala, a interface quase some
+   IDEA    um convite de boutique: uma foto em contraluz, um cartão de papel com o cadastro, uma caixa-joia
+   PICTURE retrato em contraluz em tela cheia; caixa-gaveta vinho com o símbolo dourado
+   COLOUR  vinho #2b0911 e vinho noite #1a0508, champagne #e8dccb, dourado #b69881; papel #f5efe8 só no cartão
+   TYPE    Cormorant Garamond para títulos com uma palavra em itálico; Jost 300 para o resto
+   LAYOUT  1ª dobra: título à esquerda, cartão à direita; celular empilha foto, título, cartão */
+:root{color-scheme:dark;--w:#2b0911;--n:#1a0508;--c:#e8dccb;--g:#b69881;--paper:#f5efe8;--ink:#2a1214;--ink2:#3d2a27;--err:#9a1f2c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--n);color:var(--c);font:300 16px/1.7 Jost,"Helvetica Neue",Arial,sans-serif;letter-spacing:.03em;overflow-x:clip}
+a{color:inherit}
+img{display:block;max-width:100%}
+.S{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;letter-spacing:0}
+i{font-style:italic}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:1px solid var(--g);outline-offset:4px}
+
+/* abertura */
+.hero{position:relative;min-height:min(100svh,940px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:clamp(32px,5vw,72px);padding:120px 6vw 80px;overflow:hidden;background:#120306}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%}
+.hero picture img{object-fit:cover;object-position:35% 30%;animation:slow 22s ease-out both}
+@keyframes slow{from{transform:scale(1.07)}to{transform:none}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#1a0508f0 0%,#1a050899 38%,#1a050833 60%,#1a0508cc 100%);pointer-events:none}
+.hero>*:not(picture){position:relative;z-index:2}
+.brand{position:absolute!important;top:36px;left:6vw;display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:36px;width:auto}
+.brand span{font:400 30px/1 "Cormorant Garamond",Georgia,serif;letter-spacing:.06em}
+h1{margin:0;font-size:clamp(56px,8.3vw,120px);line-height:1;text-wrap:balance}
+.sub{margin:22px 0 0;max-width:24em;font-size:19px;font-weight:400;color:#f2e9dd;text-shadow:0 1px 14px #000c}
+
+/* cartão */
+.card,.pol .box{color-scheme:light}
+.card{background:#f5efe8f7;color:var(--ink);padding:clamp(36px,4vw,52px) clamp(24px,3.4vw,48px);box-shadow:0 30px 80px #0007}
+.card h2{margin:0 0 8px;font-size:clamp(46px,4.4vw,60px);line-height:1;color:var(--w)}
+.lead{margin:0 0 14px;color:var(--ink2);font-size:15px}
+.f{margin-top:14px}
+.f label{display:block;font-size:13px;color:#4a3531}
+.f input{width:100%;font:300 17px Jost,sans-serif;color:var(--ink);background:transparent;border:0;border-bottom:1px solid #2a121499;border-radius:0;padding:6px 0 9px;min-height:44px}
+.f input::placeholder{color:#2a121450}
+.f input:focus{outline:0;border-bottom-color:var(--w);box-shadow:0 1px 0 var(--w)}
+.f input[aria-invalid=true]{border-bottom-color:var(--err)}
+.err{display:block;min-height:1.3em;font-size:13px;color:var(--err)}
+.ck{display:grid;grid-template-columns:20px minmax(0,1fr);gap:10px;margin:14px 0 2px;font-size:13px;line-height:1.5;color:var(--ink2);cursor:pointer}
+.ck input{width:18px;height:18px;margin:1px 0 0;accent-color:var(--w)}
+.ck button{background:none;border:0;padding:0;color:inherit;text-decoration:underline;text-underline-offset:3px}
+.go{display:block;width:100%;margin-top:14px;min-height:54px;background:var(--w);color:var(--c);border:1px solid var(--w);font-size:14px;letter-spacing:.08em;transition:background .3s,color .3s}
+.go:hover{background:transparent;color:var(--w)}
+.go[disabled]{opacity:.6;cursor:wait}
+.note{margin:12px 0 0;text-align:center;font-size:12px;color:#6b5550}
+.done{text-align:left}
+.done[hidden],#vf[hidden]{display:none}
+.done img{height:46px;width:auto;margin-bottom:22px;filter:brightness(.55) sepia(1) saturate(2.2) hue-rotate(-20deg)}
+.done h3{margin:0 0 12px;font-size:clamp(40px,4vw,52px);line-height:1;color:var(--w)}
+.done p{margin:0 0 24px;color:var(--ink2)}
+.done .go{text-align:center;text-decoration:none;line-height:54px;padding:0 20px}
+.done small{display:block;margin-top:12px;font-size:12px;color:#6b5550}
+
+/* caixa */
+.disc{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:clamp(36px,5vw,72px);align-items:center;padding:clamp(64px,7vw,100px) 6vw;background:var(--w)}
+.disc img{width:100%;aspect-ratio:1;object-fit:cover}
+.disc h2{margin:0 0 18px;font-size:clamp(46px,5vw,72px);line-height:1}
+.disc p{margin:0;max-width:30em;font-size:17px;color:var(--c)}
+.prom{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:34px}
+.prom div{border-top:1px solid #e8dccb33;padding-top:14px}
+.prom b{display:block;font-weight:400}
+.prom span{font-size:14px;color:#e8dccbb8}
+
+/* rodapé */
+footer{text-align:center;padding:56px 6vw 30px;background:var(--n);font-size:13px;color:#e8dccbcc}
+footer>img{height:64px;width:auto;margin:0 auto}
+.tg{margin:12px 0 20px;font-size:26px;color:var(--c)}
+.fg{width:.7em;height:.7em;margin-left:.04em;vertical-align:-.04em;color:var(--c)}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px}
+footer nav a,footer nav button{background:none;border:0;padding:8px 0;color:inherit;font-size:13px;text-decoration:none;letter-spacing:.03em}
+footer nav a:hover,footer nav button:hover{color:var(--c);text-decoration:underline;text-underline-offset:3px}
+footer small{display:block;margin-top:24px;color:#e8dccb66;font-size:12px}
+
+/* política */
+.pol{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:16px;background:#0d0204d9}
+.pol[hidden]{display:none}
+.pol .box{width:min(680px,100%);max-height:88svh;overflow:auto;background:var(--paper);color:var(--ink);padding:clamp(28px,4vw,48px)}
+.pol h2{margin:0 0 6px;font-size:44px;line-height:1;color:var(--w)}
+.pol h3{margin:22px 0 4px;font:400 15px Jost,sans-serif;letter-spacing:.04em}
+.pol p{margin:0;font-size:15px;color:var(--ink2)}
+.pol .x{float:right;width:44px;height:44px;margin:-12px -12px 0 0;background:none;border:0;font-size:28px;line-height:1;color:var(--w)}
+
+@media (prefers-reduced-motion:reduce){.hero picture img{animation:none}html{scroll-behavior:auto}}
+@media (max-width:860px){
+ .hero{grid-template-columns:minmax(0,1fr);padding:0;gap:0;min-height:0;background:var(--paper)}
+ .hero picture{position:relative;height:min(78svh,580px)}
+ .hero picture img{object-position:62% 30%}
+ .hero::after{display:none}
+ .tx{position:absolute!important;top:0;left:0;right:0;height:min(78svh,580px);display:flex;flex-direction:column;justify-content:flex-end;padding:20px 20px 30px;background:linear-gradient(0deg,#1a0508f2,transparent 62%)}
+ .brand{left:20px;top:22px}.brand span{font-size:24px}.brand img{height:28px}
+ h1{font-size:clamp(48px,15vw,66px)}
+ .sub{font-size:16px}
+ .card{box-shadow:none;background:var(--paper);padding:40px 20px 48px}
+ .disc{grid-template-columns:minmax(0,1fr);padding:56px 20px}
+ .prom{grid-template-columns:minmax(0,1fr);gap:16px}
+}
+</style>
+</head>
+<body>
+<main>
+<section class="hero" aria-labelledby="t">
+ <picture>
+  <source media="(max-width:860px)" srcset="img/hero.jpg">
+  <img src="img/hero_m.jpg" alt="Perfil de uma mulher em contraluz, iluminada por uma luz quente">
+ </picture>
+ <a class="brand" href="#topo" id="topo" aria-label="Vibelle"><img src="img/simbolo.png" alt=""><span>Vibelle</span></a>
+ <div class="tx">
+  <h1 class="S" id="t">A liberdade<br>de <i>sentir.</i></h1>
+  <p class="sub">Bem-estar íntimo feminino, pensado por mulheres, para você.</p>
+ </div>
+
+ <div class="card" id="lista" aria-live="polite">
+  <form id="vf" novalidate>
+   <h2 class="S">Lista VIP</h2>
+   <p class="lead">Seja a primeira a saber do lançamento. Quem está na lista recebe uma condição especial quando a Vibelle chegar.</p>
+   <div class="f"><label for="nome">nome</label><input id="nome" name="nome" autocomplete="given-name" placeholder="como podemos te chamar" aria-describedby="e-nome"><span class="err" id="e-nome"></span></div>
+   <div class="f"><label for="zap">whatsapp</label><input id="zap" name="whatsapp" inputmode="tel" autocomplete="tel-national" placeholder="(11) 98765-4321" aria-describedby="e-zap"><span class="err" id="e-zap"></span></div>
+   <div class="f"><label for="mail">e-mail</label><input id="mail" name="email" type="email" autocomplete="email" placeholder="voce@email.com" aria-describedby="e-mail"><span class="err" id="e-mail"></span></div>
+   <label class="ck"><input type="checkbox" id="ok" name="consentimento" aria-describedby="e-ok"><span>Aceito receber comunicações da Vibelle e concordo com a <button type="button" data-pol>política de privacidade</button>.</span></label>
+   <span class="err" id="e-ok"></span>
+   <button class="go" type="submit">quero fazer parte</button>
+   <p class="note">gratuito · sem spam · você sai quando quiser</p>
+  </form>
+  <div class="done" id="done" hidden tabindex="-1">
+   <img src="img/simbolo.png" alt="">
+   <h3 class="S">Bem-vinda, <i id="who"></i>.</h3>
+   <p>Você está na Lista VIP. Entre agora no nosso canal privado no WhatsApp: é lá que contamos tudo primeiro, e o seu número não aparece para ninguém.</p>
+   <a class="go" id="canal" href="#lista">entrar no canal da Vibelle</a>
+   <small id="canal-note">O link do canal entra aqui assim que ele for criado.</small>
+  </div>
+ </div>
+</section>
+
+<section class="disc" aria-labelledby="t2">
+ <img src="img/caixa_vinho.jpg" alt="Caixa-gaveta vinho com o símbolo dourado da Vibelle sobre uma mesa de mármore" loading="lazy">
+ <div>
+  <h2 class="S" id="t2">Só você <i>vai saber.</i></h2>
+  <p>Depois do cadastro, você entra no nosso canal privado no WhatsApp. É lá que contamos tudo primeiro.</p>
+  <div class="prom">
+   <div><b>canal privado</b><span>ninguém vê o seu número</span></div>
+   <div><b>entrega discreta</b><span>uma caixa sem nome por fora</span></div>
+   <div><b>seus dados protegidos</b><span>de acordo com a LGPD</span></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <img src="img/simbolo.png" alt="Vibelle">
+ <div class="tg S">Seja <i>Vibelle</i><svg class="fg" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M12 23c-4.4 0-8-3.2-8-7.6 0-3.1 1.7-5.3 3.4-7.1.3 1.6 1.1 2.8 2.3 3.3C9.2 7.3 11 3.6 14.3 1c-.3 2.9.7 5 2.3 6.9C18.6 10.1 20 12.4 20 15.4 20 19.8 16.4 23 12 23zm0-2c1.9 0 3.4-1.4 3.4-3.3 0-1.6-1-2.7-1.9-3.8-.2 1-.8 1.7-1.6 2-.1-1.6-.7-2.8-1.6-3.8-.6 1.2-1.7 2.2-1.7 4.1C8.6 19.4 10.1 21 12 21z"/></svg></div>
+ <nav aria-label="Rodapé"><a href="https://www.instagram.com/sejavibelle/" target="_blank" rel="noopener">instagram @sejavibelle</a><span aria-hidden="true">·</span><button type="button" data-pol>política de privacidade</button></nav>
+ <small>Desenvolvido por - Faruk Negócios Digitais</small>
+</footer>
+
+<div class="pol" id="pol" hidden role="dialog" aria-modal="true" aria-labelledby="pt">
+ <div class="box">
+  <button class="x" type="button" aria-label="Fechar">×</button>
+  <h2 class="S" id="pt">Sua <i>privacidade</i></h2>
+  <h3>Quais dados coletamos</h3><p>Apenas nome, WhatsApp e e-mail, que você informa no cadastro da Lista VIP.</p>
+  <h3>Para que usamos</h3><p>Para avisar sobre o lançamento da Vibelle, enviar a sua condição VIP e falar com você quando você nos procurar. Não vendemos nem compartilhamos seus dados com outras empresas para publicidade.</p>
+  <h3>Base legal</h3><p>Seu consentimento (art. 7º, I, da LGPD), dado ao marcar a caixa do cadastro. Você pode retirá-lo a qualquer momento, sem custo.</p>
+  <h3>Discrição no WhatsApp</h3><p>O canal da Vibelle é de transmissão: só a marca envia mensagens e as participantes não veem o número umas das outras.</p>
+  <h3>Seus direitos</h3><p>Você pode pedir acesso, correção ou exclusão dos seus dados, ou sair da lista, pelo contato oficial da Vibelle.</p>
+  <h3>Por quanto tempo guardamos</h3><p>Enquanto você estiver na lista. Se você sair, os dados são apagados, salvo o que a lei obrigar a manter.</p>
+ </div>
+</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const form=$('vf'),done=$('done'),zap=$('zap'),nome=$('nome'),mail=$('mail'),ok=$('ok');
+/* link do canal: preencher quando o canal existir (após o cadastro: "Bem-vinda" por 3 s e vai sozinha para o canal; o botão fica como reserva) */
+const CANAL='';
+/* endereço do Apps Script da Planilha Google (termina em /exec) */
+const PLANILHA='https://script.google.com/macros/s/AKfycbycySjyL4grb2IdGMmCVNWaYv_WM5HijCRga8tbhdWyIOQLiE7HmvBvAZ8QAjNOhPzA/exec';
+if(CANAL){$('canal').href=CANAL;$('canal').target='_blank';$('canal').rel='noopener';$('canal-note').remove()}
+
+zap.addEventListener('input',()=>{const d=zap.value.replace(/\D/g,'').slice(0,11);let o=d;if(d.length>2)o='('+d.slice(0,2)+') '+d.slice(2);if(d.length>7)o='('+d.slice(0,2)+') '+d.slice(2,d.length-4)+'-'+d.slice(d.length-4);zap.value=o});
+const set=(id,msg,el)=>{$('e-'+id).textContent=msg;if(el)el.setAttribute('aria-invalid',msg?'true':'false')};
+const check=()=>{
+ let first=null,f=(c,id,msg,el)=>{set(id,c?'':msg,el);if(!c&&!first)first=el||ok};
+ f(nome.value.trim().length>=2,'nome','Conte como podemos te chamar.',nome);
+ const n=zap.value.replace(/\D/g,'');f(n.length>=10&&n.length<=11,'zap','Confira o número com DDD.',zap);
+ f(/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(mail.value.trim()),'mail','Confira o e-mail.',mail);
+ f(ok.checked,'ok','Precisamos do seu aceite para continuar.');
+ return first;
+};
+[nome,zap,mail].forEach(el=>el.addEventListener('blur',()=>{if(el.getAttribute('aria-invalid')==='true')check()}));
+form.addEventListener('submit',e=>{
+ e.preventDefault();
+ const bad=check();if(bad){bad.focus();return}
+ const lead={nome:nome.value.trim(),whatsapp:zap.value.replace(/\D/g,''),email:mail.value.trim().toLowerCase(),consentimento:true,quando:new Date().toString()};
+ const btn=form.querySelector('.go');btn.disabled=true;btn.textContent='enviando...';
+ const fim=()=>{try{localStorage.setItem('vibelle-vip','1')}catch(_){}
+  $('who').textContent=lead.nome.split(/\s+/)[0];form.hidden=true;done.hidden=false;done.focus();
+  if(CANAL)setTimeout(()=>{location.href=CANAL},3000)};
+ if(!PLANILHA){fim();return}
+ lead.origem=location.hostname+(new URLSearchParams(location.search).get('utm_source')?' · '+new URLSearchParams(location.search).get('utm_source'):'');
+ fetch(PLANILHA,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(lead)})
+  .then(fim)
+  .catch(()=>{btn.disabled=false;btn.textContent='quero fazer parte';set('ok','Não conseguimos enviar agora. Confira a sua internet e tente de novo.')});
+});
+
+const pol=$('pol');let back=null;
+const open=b=>{back=b;pol.hidden=false;pol.querySelector('.x').focus();document.body.style.overflow='hidden'};
+const close=()=>{pol.hidden=true;document.body.style.overflow='';back&&back.focus()};
+document.querySelectorAll('[data-pol]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();open(b)}));
+pol.querySelector('.x').addEventListener('click',close);
+pol.addEventListener('click',e=>{if(e.target===pol)close()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!pol.hidden)close()});
+}
+</script>
+</body>
+</html>

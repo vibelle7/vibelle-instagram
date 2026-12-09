@@ -184,7 +184,7 @@ footer small{display:block;margin-top:24px;color:#e8dccb66;font-size:12px}
 {
 const $=id=>document.getElementById(id);
 const form=$('vf'),done=$('done'),zap=$('zap'),nome=$('nome'),mail=$('mail'),ok=$('ok');
-/* link do canal: preencher quando o canal existir (após o cadastro, a página leva direto para ele) */
+/* link do canal: preencher quando o canal existir (após o cadastro: "Bem-vinda" por 3 s e vai sozinha para o canal; o botão fica como reserva) */
 const CANAL='';
 /* endereço do Apps Script da Planilha Google (termina em /exec) */
 const PLANILHA='https://script.google.com/macros/s/AKfycbycySjyL4grb2IdGMmCVNWaYv_WM5HijCRga8tbhdWyIOQLiE7HmvBvAZ8QAjNOhPzA/exec';
@@ -207,8 +207,8 @@ form.addEventListener('submit',e=>{
  const lead={nome:nome.value.trim(),whatsapp:zap.value.replace(/\D/g,''),email:mail.value.trim().toLowerCase(),consentimento:true,quando:new Date().toString()};
  const btn=form.querySelector('.go');btn.disabled=true;btn.textContent='enviando...';
  const fim=()=>{try{localStorage.setItem('vibelle-vip','1')}catch(_){}
-  if(CANAL){location.href=CANAL;return}
-  $('who').textContent=lead.nome.split(/\s+/)[0];form.hidden=true;done.hidden=false;done.focus()};
+  $('who').textContent=lead.nome.split(/\s+/)[0];form.hidden=true;done.hidden=false;done.focus();
+  if(CANAL)setTimeout(()=>{location.href=CANAL},3000)};
  if(!PLANILHA){fim();return}
  lead.origem=location.hostname+(new URLSearchParams(location.search).get('utm_source')?' · '+new URLSearchParams(location.search).get('utm_source'):'');
  fetch(PLANILHA,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(lead)})

@@ -1,0 +1,56 @@
+{
+ "saida": "media/2026-12-10/21h-reel.mp4",
+ "trilha": "https://cdn.pixabay.com/download/audio/2026/09/11/audio_343cdfe818.mp3",
+ "trilha_inicio": "auto",
+ "xfade": 0.5,
+ "grade": "eq=saturation=0.95:brightness=-0.05:contrast=1.04,colorbalance=rs=0.1:gs=0.02:bs=-0.1:rm=0.08:bm=-0.08,vignette=PI/4",
+ "clipes": [
+  {
+   "url": "https://videos.pexels.com/video-files/4156334/4156334-hd_1080_2048_25fps.mp4",
+   "inicio": 0.5,
+   "dur": 3.4
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/4156324/4156324-hd_1080_2048_25fps.mp4",
+   "inicio": 0.5,
+   "dur": 3.4
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/4156330/4156330-hd_1080_2048_25fps.mp4",
+   "inicio": 0.5,
+   "dur": 3.4
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/4510748/4510748-hd_1080_1920_24fps.mp4",
+   "inicio": 0.5,
+   "dur": 3.4
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/6598884/6598884-hd_1080_1920_30fps.mp4",
+   "inicio": 0.5,
+   "dur": 4.2
+  }
+ ],
+ "textos": [
+  {
+   "png": "assets/ov-q21a.png",
+   "de": 0.2,
+   "ate": 5.6
+  },
+  {
+   "png": "assets/ov-q21b.png",
+   "de": 5.9,
+   "ate": 11.3
+  },
+  {
+   "png": "assets/ov-q21c.png",
+   "de": 11.6,
+   "ate": 99
+  },
+  {
+   "png": "assets/ov-logo.png",
+   "de": 0.1,
+   "ate": 99
+  }
+ ]
+}

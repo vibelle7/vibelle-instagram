@@ -20,3 +20,8 @@ Arquivo base em /tmp/fotos/prep (ID Pexels quando conhecido)
 - 09/12 17h Reel: electro-choose-me-deep-house-lounge-454164 (clipes 4156321, 4156327, 5645799)
 - 09/12 21h Reel: beats-sensual-lounge-632673 (antes upbeat-deep-house-fashion-400903, reprovada)
 - 10/12 Reel anúncio: clipes 7119836, 6270599, 6641574, 4863246, 7198901; música beats-trace-romantic-seductive-groove-creators-version-644546
+## 10/12
+- Stories vídeo: 08h 8045183+6229814 (beats-luxury-629780); 10h 7615045+6919215 (smooth-lounge-house-419913); 13h 6748680+7414830 (fashion-lounge-house-419922); 15h 4774886+6598886 (romantic-evening-jazz-trio-646569); 18h 6965770+5854052 (funk-sensual-632660); 20h 8208355+7191248 (jazzsultry-as-silk-433397)
+- 17h Reel = Reel do anúncio
+- 21h Reel: 4156334, 4156324, 4156330, 4510748, 6598884 (match-my-fire-sensual-dance-pop-601069)
+- 11h foto: quadro de 4562416. 14h carrossel: quadros de 6586069, 4041110, 6586056, 6598887, 6944846, 5940807, 6452550

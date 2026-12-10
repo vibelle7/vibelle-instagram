@@ -206,7 +206,7 @@
   "arquivos": [
    "2026-12-10/08h-story.mp4"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-10-09h-feed",
@@ -215,7 +215,7 @@
   "arquivos": [
    "2026-12-10/09h-reel-anuncio.mp4"
   ],
-  "aprovado": false,
+  "aprovado": true,
   "legenda": "O que você faz quando ninguém está olhando?\n\n#SejaVibelle"
  },
  {
@@ -225,7 +225,7 @@
   "arquivos": [
    "2026-12-10/10h-story.mp4"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-10-11h-feed",
@@ -234,7 +234,7 @@
   "arquivos": [
    "2026-12-10/11h-foto.jpg"
   ],
-  "aprovado": false,
+  "aprovado": true,
   "legenda": "Qual é o seu ritual sem plateia?\n\n#SejaVibelle"
  },
  {
@@ -244,7 +244,7 @@
   "arquivos": [
    "2026-12-10/14h-story-foto.jpg"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-10-15h-feed",
@@ -253,7 +253,7 @@
   "arquivos": [
    "2026-12-10/15h-reel.mp4"
   ],
-  "aprovado": false,
+  "aprovado": true,
   "legenda": "Para quem você se arruma? Conta aqui.\n\n#SejaVibelle"
  },
  {
@@ -263,7 +263,7 @@
   "arquivos": [
    "2026-12-10/16h-story.mp4"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-10-17h-feed",
@@ -278,7 +278,7 @@
    "2026-12-10/17h-carrossel-6.jpg",
    "2026-12-10/17h-carrossel-7.jpg"
   ],
-  "aprovado": false,
+  "aprovado": true,
   "legenda": "Qual desses você vai fazer primeiro? Salva para lembrar.\n\n#SejaVibelle"
  },
  {
@@ -288,7 +288,7 @@
   "arquivos": [
    "2026-12-10/18h-story.mp4"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-10-20h-story",
@@ -297,7 +297,7 @@
   "arquivos": [
    "2026-12-10/20h-story.mp4"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-10-21h-feed",
@@ -306,7 +306,7 @@
   "arquivos": [
    "2026-12-10/21h-reel.mp4"
   ],
-  "aprovado": false,
+  "aprovado": true,
   "legenda": "Com quem foi o seu melhor encontro? Conta aqui.\n\n#SejaVibelle"
  }
 ]

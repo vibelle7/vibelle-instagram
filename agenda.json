@@ -308,5 +308,106 @@
   ],
   "aprovado": true,
   "legenda": "Com quem foi o seu melhor encontro? Conta aqui.\n\n#SejaVibelle"
+ },
+ {
+  "id": "2026-12-11-08h-story",
+  "quando": "2026-12-11T08:00",
+  "tipo": "story",
+  "arquivos": [
+   "2026-12-11/08h-story.mp4"
+  ],
+  "aprovado": false
+ },
+ {
+  "id": "2026-12-11-09h-feed",
+  "quando": "2026-12-11T09:00",
+  "tipo": "reel",
+  "arquivos": [
+   "2026-12-11/09h-reel.mp4"
+  ],
+  "aprovado": false,
+  "legenda": "Qual pequeno prazer abre o seu dia? Conta aqui.\n\n#SejaVibelle"
+ },
+ {
+  "id": "2026-12-11-10h-story",
+  "quando": "2026-12-11T10:00",
+  "tipo": "story",
+  "arquivos": [
+   "2026-12-11/10h-story.mp4"
+  ],
+  "aprovado": false
+ },
+ {
+  "id": "2026-12-11-11h-feed",
+  "quando": "2026-12-11T11:00",
+  "tipo": "foto",
+  "arquivos": [
+   "2026-12-11/11h-foto.jpg"
+  ],
+  "aprovado": false,
+  "legenda": "Qual é o primeiro gesto de cuidado da sua manhã? Conta aqui.\n\n#SejaVibelle"
+ },
+ {
+  "id": "2026-12-11-15h-feed",
+  "quando": "2026-12-11T15:00",
+  "tipo": "reel",
+  "arquivos": [
+   "2026-12-11/15h-reel.mp4"
+  ],
+  "aprovado": false,
+  "legenda": "Complete aqui: acho chique a mulher que…\n\nE envie para aquela amiga que é assim.\n\n#SejaVibelle"
+ },
+ {
+  "id": "2026-12-11-16h-story",
+  "quando": "2026-12-11T16:00",
+  "tipo": "story",
+  "arquivos": [
+   "2026-12-11/16h-story.mp4"
+  ],
+  "aprovado": false
+ },
+ {
+  "id": "2026-12-11-17h-feed",
+  "quando": "2026-12-11T17:00",
+  "tipo": "carrossel",
+  "arquivos": [
+   "2026-12-11/17h-carrossel-1.jpg",
+   "2026-12-11/17h-carrossel-2.jpg",
+   "2026-12-11/17h-carrossel-3.jpg",
+   "2026-12-11/17h-carrossel-4.jpg",
+   "2026-12-11/17h-carrossel-5.jpg",
+   "2026-12-11/17h-carrossel-6.jpg",
+   "2026-12-11/17h-carrossel-7.jpg"
+  ],
+  "aprovado": false,
+  "legenda": "Qual desses encontros você marca primeiro? Salva para lembrar.\n\n#SejaVibelle"
+ },
+ {
+  "id": "2026-12-11-18h-story",
+  "quando": "2026-12-11T18:00",
+  "tipo": "story",
+  "arquivos": [
+   "2026-12-11/18h-story.mp4"
+  ],
+  "aprovado": false
+ },
+ {
+  "id": "2026-12-11-20h-story",
+  "quando": "2026-12-11T20:00",
+  "tipo": "story",
+  "arquivos": [
+   "2026-12-11/20h-story.mp4"
+  ],
+  "aprovado": false
+ },
+ {
+  "id": "2026-12-11-21h-feed",
+  "quando": "2026-12-11T21:00",
+  "tipo": "reel",
+  "arquivos": [
+   "2026-12-11/21h-reel.mp4"
+  ],
+  "aprovado": false,
+  "legenda": "Envie para a amiga que precisa ler isso.\n\n#SejaVibelle"
  }
 ]

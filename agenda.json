@@ -209,6 +209,16 @@
   "aprovado": false
  },
  {
+  "id": "2026-12-10-09h-feed",
+  "quando": "2026-12-10T09:00",
+  "tipo": "reel",
+  "arquivos": [
+   "2026-12-10/09h-reel-anuncio.mp4"
+  ],
+  "aprovado": false,
+  "legenda": "O que você faz quando ninguém está olhando?\n\n#SejaVibelle"
+ },
+ {
   "id": "2026-12-10-10h-story",
   "quando": "2026-12-10T10:00",
   "tipo": "story",
@@ -228,48 +238,48 @@
   "legenda": "Qual é o seu ritual sem plateia?\n\n#SejaVibelle"
  },
  {
-  "id": "2026-12-10-13h-story",
+  "id": "2026-12-10-14h-story",
   "quando": "2026-12-10T14:00",
   "tipo": "story",
   "arquivos": [
-   "2026-12-10/13h-story.mp4"
+   "2026-12-10/14h-story-foto.jpg"
   ],
   "aprovado": false
  },
  {
-  "id": "2026-12-10-14h-feed",
+  "id": "2026-12-10-15h-feed",
   "quando": "2026-12-10T15:00",
-  "tipo": "carrossel",
+  "tipo": "reel",
   "arquivos": [
-   "2026-12-10/14h-carrossel-1.jpg",
-   "2026-12-10/14h-carrossel-2.jpg",
-   "2026-12-10/14h-carrossel-3.jpg",
-   "2026-12-10/14h-carrossel-4.jpg",
-   "2026-12-10/14h-carrossel-5.jpg",
-   "2026-12-10/14h-carrossel-6.jpg",
-   "2026-12-10/14h-carrossel-7.jpg"
+   "2026-12-10/15h-reel.mp4"
   ],
   "aprovado": false,
-  "legenda": "Qual desses você vai fazer primeiro? Salva para lembrar.\n\n#SejaVibelle"
+  "legenda": "Para quem você se arruma? Conta aqui.\n\n#SejaVibelle"
  },
  {
-  "id": "2026-12-10-15h-story",
+  "id": "2026-12-10-16h-story",
   "quando": "2026-12-10T16:00",
   "tipo": "story",
   "arquivos": [
-   "2026-12-10/15h-story.mp4"
+   "2026-12-10/16h-story.mp4"
   ],
   "aprovado": false
  },
  {
   "id": "2026-12-10-17h-feed",
   "quando": "2026-12-10T17:00",
-  "tipo": "reel",
+  "tipo": "carrossel",
   "arquivos": [
-   "2026-12-10/17h-reel.mp4"
+   "2026-12-10/17h-carrossel-1.jpg",
+   "2026-12-10/17h-carrossel-2.jpg",
+   "2026-12-10/17h-carrossel-3.jpg",
+   "2026-12-10/17h-carrossel-4.jpg",
+   "2026-12-10/17h-carrossel-5.jpg",
+   "2026-12-10/17h-carrossel-6.jpg",
+   "2026-12-10/17h-carrossel-7.jpg"
   ],
   "aprovado": false,
-  "legenda": "O que você faz quando ninguém está olhando?\n\n#SejaVibelle"
+  "legenda": "Qual desses você vai fazer primeiro? Salva para lembrar.\n\n#SejaVibelle"
  },
  {
   "id": "2026-12-10-18h-story",

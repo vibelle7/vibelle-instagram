@@ -25,3 +25,4 @@ Arquivo base em /tmp/fotos/prep (ID Pexels quando conhecido)
 - 17h Reel = Reel do anúncio
 - 21h Reel: 4156334, 4156324, 4156330, 4510748, 6598884 (match-my-fire-sensual-dance-pop-601069)
 - 11h foto: quadro de 4562416. 14h carrossel: quadros de 6586069, 4041110, 6586056, 6598887, 6944846, 5940807, 6452550
+- 10/12 grade nova: 14h Story FOTO = quadro 6586058 (t=4.0). 15h Reel: clipes 8246853, 5103211, 8516588, 31896664 (a partir de 4.8s); música soft-house-fashion-luxury-disco-house-498034. Story 6748680+7414830 (fashion-lounge-house-419922) ficou de reserva para sexta (media/2026-12-10/reserva-story-sexta.mp4).

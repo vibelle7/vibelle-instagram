@@ -29,6 +29,17 @@ for j, t in enumerate(spec.get("textos", [])):
     fc.append(f"[{k+j}:v]format=rgba,fade=in:st={t['de']}:d=0.5:alpha=1" + (f",fade=out:st={t['ate']}:d=0.4:alpha=1" if t['ate'] < total else "") + f"[t{j}]")
     fc.append(f"[{last}][t{j}]overlay=0:0:shortest=1[o{j}]")
     last = f"o{j}"
+enc = spec.get("encerramento")  # card final do logo (Pereira 10/12): xfade 0.8s, card ~2.2s, audio fade-out 2.7s
+afo = 1.2
+if enc:
+    inputs += ["-loop", "1", "-t", "3.0", "-i", enc]
+    ce = k + len(spec.get("textos", []))
+    fc.append(f"[{ce}:v]scale=1080:1920,fps=30,format=yuv420p,setsar=1[ce]")
+    fc.append(f"[{last}]fps=30,format=yuv420p,setsar=1[pre]")
+    fc.append(f"[pre][ce]xfade=transition=fade:duration=0.8:offset={total-0.8:.2f}[xe]")
+    last = "xe"
+    total += 2.2
+    afo = 2.7
 fc.append(f"[{last}]fade=in:st=0:d=0.4,fade=out:st={total-0.6:.2f}:d=0.6,format=yuv420p[v]")
 trilha = spec["trilha"]
 if trilha.startswith("http"):
@@ -51,8 +62,8 @@ if ini == "auto":
             best, ini = e, st
     print("trilha_inicio auto:", ini, "s")
 inputs += ["-ss", str(ini), "-stream_loop", "-1", "-i", trilha]
-a = k + len(spec.get("textos", []))
-fc.append(f"[{a}:a]atrim=0:{total:.2f},afade=in:st=0:d=0.4,afade=out:st={total-1.2:.2f}:d=1.2[a]")
+a = k + len(spec.get("textos", [])) + (1 if enc else 0)
+fc.append(f"[{a}:a]atrim=0:{total:.2f},afade=in:st=0:d=0.4,afade=out:st={total-afo:.2f}:d={afo}[a]")
 subprocess.run(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]",
                 "-c:v", "libx264", "-crf", "20", "-preset", "medium", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
                 spec["saida"]], check=True)

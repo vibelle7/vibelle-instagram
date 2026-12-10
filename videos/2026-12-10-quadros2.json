@@ -1,0 +1,14 @@
+{
+ "quadros": [
+  {
+   "url": "https://videos.pexels.com/video-files/6586058/6586058-hd_1080_1920_30fps.mp4",
+   "t": 1.5,
+   "saida": "media/quadros/6586058_15.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/6586058/6586058-hd_1080_1920_30fps.mp4",
+   "t": 4.0,
+   "saida": "media/quadros/6586058_40.jpg"
+  }
+ ]
+}

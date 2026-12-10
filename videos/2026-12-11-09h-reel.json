@@ -1,0 +1,26 @@
+{
+ "saida": "media/2026-12-11/09h-reel.mp4",
+ "trilha": "https://cdn.pixabay.com/download/audio/2025/10/14/audio_8eddf33594.mp3",
+ "xfade": 0.6,
+ "clipes": [
+  {
+   "url": "https://videos.pexels.com/video-files/5981556/5981556-hd_1080_2048_25fps.mp4",
+   "inicio": 0.5,
+   "dur": 7.0
+  }
+ ],
+ "textos": [
+  {
+   "png": "assets/ov-st10.png",
+   "de": 0.3,
+   "ate": 99
+  },
+  {
+   "png": "assets/ov-logo.png",
+   "de": 0.1,
+   "ate": 99
+  }
+ ],
+ "trilha_inicio": "auto",
+ "encerramento": "assets/encerramento-logo-slogan-vinho.png"
+}

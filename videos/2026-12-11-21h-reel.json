@@ -1,0 +1,47 @@
+{
+ "saida": "media/2026-12-11/21h-reel.mp4",
+ "trilha": "https://cdn.pixabay.com/download/audio/2025/03/20/audio_61c6d37c73.mp3",
+ "trilha_inicio": "auto",
+ "xfade": 0.5,
+ "grade": "eq=saturation=0.92:brightness=-0.06:contrast=1.05,colorbalance=rs=0.1:gs=0.02:bs=-0.1:rm=0.08:bm=-0.08,vignette=PI/4",
+ "clipes": [
+  {
+   "url": "https://videos.pexels.com/video-files/8487744/8487744-hd_1080_2048_25fps.mp4",
+   "inicio": 0.5,
+   "dur": 4.6
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/4733728/4733728-hd_1080_1920_25fps.mp4",
+   "inicio": 0.5,
+   "dur": 4.6
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/8298039/8298039-hd_1080_1920_25fps.mp4",
+   "inicio": 0.5,
+   "dur": 5.0
+  }
+ ],
+ "textos": [
+  {
+   "png": "assets/ov-1112-21h-reela.png",
+   "de": 0.2,
+   "ate": 3.9
+  },
+  {
+   "png": "assets/ov-1112-21h-reelb.png",
+   "de": 4.2,
+   "ate": 8.0
+  },
+  {
+   "png": "assets/ov-1112-21h-reelc.png",
+   "de": 8.3,
+   "ate": 99
+  },
+  {
+   "png": "assets/ov-logo.png",
+   "de": 0.1,
+   "ate": 99
+  }
+ ],
+ "encerramento": "assets/encerramento-logo-slogan-vinho.png"
+}

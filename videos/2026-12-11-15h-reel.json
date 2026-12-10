@@ -1,0 +1,57 @@
+{
+ "saida": "media/2026-12-11/15h-reel.mp4",
+ "trilha": "https://cdn.pixabay.com/download/audio/2026/11/25/audio_9805f5486b.mp3",
+ "trilha_inicio": "auto",
+ "xfade": 0.5,
+ "grade": "eq=saturation=0.92:brightness=-0.06:contrast=1.05,colorbalance=rs=0.1:gs=0.02:bs=-0.1:rm=0.08:bm=-0.08,vignette=PI/4",
+ "clipes": [
+  {
+   "url": "https://videos.pexels.com/video-files/6322491/6322491-hd_1080_2048_25fps.mp4",
+   "inicio": 0.5,
+   "dur": 3.8
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/7390195/7390195-hd_1080_1920_30fps.mp4",
+   "inicio": 0.0,
+   "dur": 3.6
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/6724840/6724840-hd_1080_1920_24fps.mp4",
+   "inicio": 0.5,
+   "dur": 3.8
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/4255515/4255515-hd_1080_2048_25fps.mp4",
+   "inicio": 0.5,
+   "dur": 4.6
+  }
+ ],
+ "textos": [
+  {
+   "png": "assets/ov-1112-15h-reela.png",
+   "de": 0.2,
+   "ate": 3.1
+  },
+  {
+   "png": "assets/ov-1112-15h-reelb.png",
+   "de": 3.4,
+   "ate": 6.2
+  },
+  {
+   "png": "assets/ov-1112-15h-reelc.png",
+   "de": 6.5,
+   "ate": 9.5
+  },
+  {
+   "png": "assets/ov-1112-15h-reeld.png",
+   "de": 9.8,
+   "ate": 99
+  },
+  {
+   "png": "assets/ov-logo.png",
+   "de": 0.1,
+   "ate": 99
+  }
+ ],
+ "encerramento": "assets/encerramento-logo-slogan-vinho.png"
+}

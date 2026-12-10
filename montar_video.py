@@ -3,6 +3,7 @@ Uso: python3 montar_video.py videos/<arquivo>.json"""
 import json, subprocess, sys, urllib.request, os
 spec = json.load(open(sys.argv[1], encoding="utf-8"))
 os.makedirs("tmpv", exist_ok=True)
+os.makedirs(os.path.dirname(spec["saida"]), exist_ok=True)
 parts = []
 for n, c in enumerate(spec["clipes"]):
     raw = f"tmpv/raw{n}.mp4"

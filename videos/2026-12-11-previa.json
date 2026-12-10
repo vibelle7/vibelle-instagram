@@ -1,0 +1,244 @@
+{
+ "quadros": [
+  {
+   "url": "https://videos.pexels.com/video-files/6322491/6322491-hd_1080_2048_25fps.mp4",
+   "t": 1.5,
+   "saida": "media/previa-11-12/6322491_1.5.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/6322491/6322491-hd_1080_2048_25fps.mp4",
+   "t": 5.0,
+   "saida": "media/previa-11-12/6322491_5.0.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/7390195/7390195-hd_1080_1920_30fps.mp4",
+   "t": 1.5,
+   "saida": "media/previa-11-12/7390195_1.5.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/7390195/7390195-hd_1080_1920_30fps.mp4",
+   "t": 5.0,
+   "saida": "media/previa-11-12/7390195_5.0.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/6724840/6724840-hd_1080_1920_24fps.mp4",
+   "t": 1.5,
+   "saida": "media/previa-11-12/6724840_1.5.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/6724840/6724840-hd_1080_1920_24fps.mp4",
+   "t": 5.0,
+   "saida": "media/previa-11-12/6724840_5.0.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/4255515/4255515-hd_1080_2048_25fps.mp4",
+   "t": 1.5,
+   "saida": "media/previa-11-12/4255515_1.5.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/4255515/4255515-hd_1080_2048_25fps.mp4",
+   "t": 5.0,
+   "saida": "media/previa-11-12/4255515_5.0.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/8487744/8487744-hd_1080_2048_25fps.mp4",
+   "t": 1.5,
+   "saida": "media/previa-11-12/8487744_1.5.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/8487744/8487744-hd_1080_2048_25fps.mp4",
+   "t": 5.0,
+   "saida": "media/previa-11-12/8487744_5.0.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/4733728/4733728-hd_1080_1920_25fps.mp4",
+   "t": 1.5,
+   "saida": "media/previa-11-12/4733728_1.5.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/4733728/4733728-hd_1080_1920_25fps.mp4",
+   "t": 5.0,
+   "saida": "media/previa-11-12/4733728_5.0.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/8298039/8298039-hd_1080_1920_25fps.mp4",
+   "t": 1.5,
+   "saida": "media/previa-11-12/8298039_1.5.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/8298039/8298039-hd_1080_1920_25fps.mp4",
+   "t": 5.0,
+   "saida": "media/previa-11-12/8298039_5.0.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/4057157/4057157-hd_1080_2048_25fps.mp4",
+   "t": 1.5,
+   "saida": "media/previa-11-12/4057157_1.5.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/4057157/4057157-hd_1080_2048_25fps.mp4",
+   "t": 5.0,
+   "saida": "media/previa-11-12/4057157_5.0.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/6586068/6586068-hd_1080_1920_30fps.mp4",
+   "t": 1.5,
+   "saida": "media/previa-11-12/6586068_1.5.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/6586068/6586068-hd_1080_1920_30fps.mp4",
+   "t": 5.0,
+   "saida": "media/previa-11-12/6586068_5.0.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/6555578/6555578-hd_1080_2048_25fps.mp4",
+   "t": 1.5,
+   "saida": "media/previa-11-12/6555578_1.5.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/6555578/6555578-hd_1080_2048_25fps.mp4",
+   "t": 5.0,
+   "saida": "media/previa-11-12/6555578_5.0.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/6724779/6724779-hd_1080_1920_24fps.mp4",
+   "t": 1.5,
+   "saida": "media/previa-11-12/6724779_1.5.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/6724779/6724779-hd_1080_1920_24fps.mp4",
+   "t": 5.0,
+   "saida": "media/previa-11-12/6724779_5.0.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/5935128/5935128-hd_1080_1920_25fps.mp4",
+   "t": 1.5,
+   "saida": "media/previa-11-12/5935128_1.5.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/5935128/5935128-hd_1080_1920_25fps.mp4",
+   "t": 5.0,
+   "saida": "media/previa-11-12/5935128_5.0.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/7214648/7214648-hd_720_1280_25fps.mp4",
+   "t": 1.5,
+   "saida": "media/previa-11-12/7214648_1.5.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/7214648/7214648-hd_720_1280_25fps.mp4",
+   "t": 5.0,
+   "saida": "media/previa-11-12/7214648_5.0.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/6943536/6943536-hd_1080_2048_25fps.mp4",
+   "t": 1.5,
+   "saida": "media/previa-11-12/6943536_1.5.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/6943536/6943536-hd_1080_2048_25fps.mp4",
+   "t": 5.0,
+   "saida": "media/previa-11-12/6943536_5.0.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/8588453/8588453-hd_1080_2048_25fps.mp4",
+   "t": 1.5,
+   "saida": "media/previa-11-12/8588453_1.5.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/8588453/8588453-hd_1080_2048_25fps.mp4",
+   "t": 5.0,
+   "saida": "media/previa-11-12/8588453_5.0.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/9642589/9642589-hd_1080_2048_25fps.mp4",
+   "t": 1.5,
+   "saida": "media/previa-11-12/9642589_1.5.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/9642589/9642589-hd_1080_2048_25fps.mp4",
+   "t": 5.0,
+   "saida": "media/previa-11-12/9642589_5.0.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/6634625/6634625-hd_720_1280_50fps.mp4",
+   "t": 1.5,
+   "saida": "media/previa-11-12/6634625_1.5.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/6634625/6634625-hd_720_1280_50fps.mp4",
+   "t": 5.0,
+   "saida": "media/previa-11-12/6634625_5.0.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/6598889/6598889-hd_1080_1920_30fps.mp4",
+   "t": 1.5,
+   "saida": "media/previa-11-12/6598889_1.5.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/6598889/6598889-hd_1080_1920_30fps.mp4",
+   "t": 5.0,
+   "saida": "media/previa-11-12/6598889_5.0.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/8231358/8231358-hd_1080_1920_25fps.mp4",
+   "t": 1.5,
+   "saida": "media/previa-11-12/8231358_1.5.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/8231358/8231358-hd_1080_1920_25fps.mp4",
+   "t": 5.0,
+   "saida": "media/previa-11-12/8231358_5.0.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/6694033/6694033-hd_1080_2048_30fps.mp4",
+   "t": 1.5,
+   "saida": "media/previa-11-12/6694033_1.5.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/6694033/6694033-hd_1080_2048_30fps.mp4",
+   "t": 5.0,
+   "saida": "media/previa-11-12/6694033_5.0.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/27874535/12251761_1080_1920_30fps.mp4",
+   "t": 1.5,
+   "saida": "media/previa-11-12/27874535_1.5.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/27874535/12251761_1080_1920_30fps.mp4",
+   "t": 5.0,
+   "saida": "media/previa-11-12/27874535_5.0.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/5848455/5848455-hd_1080_1920_24fps.mp4",
+   "t": 1.5,
+   "saida": "media/previa-11-12/5848455_1.5.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/5848455/5848455-hd_1080_1920_24fps.mp4",
+   "t": 5.0,
+   "saida": "media/previa-11-12/5848455_5.0.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/4691250/4691250-hd_1080_2048_25fps.mp4",
+   "t": 1.5,
+   "saida": "media/previa-11-12/4691250_1.5.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/4691250/4691250-hd_1080_2048_25fps.mp4",
+   "t": 5.0,
+   "saida": "media/previa-11-12/4691250_5.0.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/8486624/8486624-hd_1080_2048_25fps.mp4",
+   "t": 1.5,
+   "saida": "media/previa-11-12/8486624_1.5.jpg"
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/8486624/8486624-hd_1080_2048_25fps.mp4",
+   "t": 5.0,
+   "saida": "media/previa-11-12/8486624_5.0.jpg"
+  }
+ ]
+}

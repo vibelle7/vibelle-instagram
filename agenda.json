@@ -229,7 +229,7 @@
  },
  {
   "id": "2026-12-10-13h-story",
-  "quando": "2026-12-10T13:00",
+  "quando": "2026-12-10T14:00",
   "tipo": "story",
   "arquivos": [
    "2026-12-10/13h-story.mp4"
@@ -238,7 +238,7 @@
  },
  {
   "id": "2026-12-10-14h-feed",
-  "quando": "2026-12-10T14:00",
+  "quando": "2026-12-10T15:00",
   "tipo": "carrossel",
   "arquivos": [
    "2026-12-10/14h-carrossel-1.jpg",
@@ -254,7 +254,7 @@
  },
  {
   "id": "2026-12-10-15h-story",
-  "quando": "2026-12-10T15:00",
+  "quando": "2026-12-10T16:00",
   "tipo": "story",
   "arquivos": [
    "2026-12-10/15h-story.mp4"

@@ -1,8 +1,8 @@
 {
- "gerado_em": "2026-12-09T21:04:35.252766-03:00",
+ "gerado_em": "2026-12-09T23:39:32.870635-03:00",
  "conta": {
   "id": "17841456338794020",
-  "followers_count": 171,
+  "followers_count": 172,
   "media_count": 14,
   "username": "sejavibelle"
  },
@@ -35,7 +35,7 @@
    "comments_count": 0,
    "like_count": 6,
    "permalink": "https://www.instagram.com/p/DgsfpTVm6bC/",
-   "reach": 36,
+   "reach": 37,
    "views": 64,
    "saved": 1,
    "shares": 0,
@@ -57,8 +57,8 @@
    "comments_count": 0,
    "like_count": 7,
    "permalink": "https://www.instagram.com/p/Dgs0J57Dmu5/",
-   "reach": 35,
-   "views": 50,
+   "reach": 36,
+   "views": 53,
    "saved": 0,
    "shares": 0,
    "total_interactions": 7
@@ -89,8 +89,8 @@
    "comments_count": 0,
    "like_count": 7,
    "permalink": "https://www.instagram.com/reel/DgtPv3yOCrC/",
-   "reach": 47,
-   "views": 67,
+   "reach": 49,
+   "views": 69,
    "saved": 0,
    "shares": 1,
    "total_interactions": 8
@@ -128,7 +128,7 @@
   "2026-12-09-13h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "17916493659592495/insights: 400 {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AojEkYz9sJP4bdXjXu7hztr\"}}",
+   "_erro": "17916493659592495/insights: 400 {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AaZqDU1yDEI_VZMs_9S7E16\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -150,7 +150,7 @@
   "2026-12-09-15h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "18184405147446877/insights: 400 {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A3_LjrQTA6RLXR7UQmTKwU4\"}}",
+   "_erro": "18184405147446877/insights: 400 {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AmgVWxBNH6ILt07PBilBMQW\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -163,8 +163,8 @@
    "comments_count": 0,
    "like_count": 0,
    "permalink": "https://www.instagram.com/reel/DgvY-U5AwOM/",
-   "reach": 10,
-   "views": 10,
+   "reach": 18,
+   "views": 17,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -172,7 +172,7 @@
   "2026-12-09-18h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "17889004836510875/insights: 400 {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ARRezvrvA2q5FddxKIlat41\"}}",
+   "_erro": "17889004836510875/insights: 400 {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AvTnQLJo9stMji_RMSUuxAc\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -182,7 +182,7 @@
   "2026-12-09-20h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "17960595759323731/insights: 400 {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AGFHef3LoFtvp4ZhwpHxmcj\"}}",
+   "_erro": "17960595759323731/insights: 400 {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AfEMAl5bpWDSlFfSLgbdsc2\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -195,8 +195,8 @@
    "comments_count": 0,
    "like_count": 0,
    "permalink": "https://www.instagram.com/reel/Dgv0c3KBylU/",
-   "reach": 0,
-   "views": 0,
+   "reach": 2,
+   "views": 2,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0

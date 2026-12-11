@@ -32,3 +32,4 @@ Arquivo base em /tmp/fotos/prep (ID Pexels quando conhecido)
 - 15h Reel: 6322491, 7390195 (3s), 6724840, 4255515 (fashion-house-641903). 21h Reel: 8487744, 4733728, 8298039 (champagne-kisses-316303)
 - 11h foto quadro 4057157. 14h Story Lista VIP (Pereira posta no celular) quadro 6586068. 17h carrossel quadros: 6555578, 4691250, 6724779, 5935128, 7214648, 8486624, 8588453
 - Encerramento novo com slogan: assets/encerramento-logo-slogan-vinho.png
+- Destaque Lista VIP (prévia 11/12, aguardando ok): Story 2 quadro 6996200; Story 3 quadro 4562412; capas 8706258 (convite) e 6996201 (vela). Arquivos em /mnt/project-files/instagram/destaques/lista-vip/

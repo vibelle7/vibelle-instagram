@@ -26,3 +26,9 @@ Arquivo base em /tmp/fotos/prep (ID Pexels quando conhecido)
 - 21h Reel: 4156334, 4156324, 4156330, 4510748, 6598884 (match-my-fire-sensual-dance-pop-601069)
 - 11h foto: quadro de 4562416. 14h carrossel: quadros de 6586069, 4041110, 6586056, 6598887, 6944846, 5940807, 6452550
 - 10/12 grade nova: 14h Story FOTO = quadro 6586058 (t=4.0). 15h Reel: clipes 8246853, 5103211, 8516588, 31896664 (a partir de 4.8s); música soft-house-fashion-luxury-disco-house-498034. Story 6748680+7414830 (fashion-lounge-house-419922) ficou de reserva para sexta (media/2026-12-10/reserva-story-sexta.mp4).
+## 11/12
+- 08h Story = reserva de 10/12 (6748680+7414830). 09h Reel = banco: Story 10h de 09/12 (5981556, trilha 8eddf33594) + logo + encerramento com slogan
+- 10h Story 9642589+6634625 (house-lounge-592610); 16h 8231358+6694033 (saxophone-jazz-midnight-club-567547); 18h 5848455+6598889 (jazz-lounge-638998); 20h 7292498+7509463 (after-hours-serenade-249856)
+- 15h Reel: 6322491, 7390195 (3s), 6724840, 4255515 (fashion-house-641903). 21h Reel: 8487744, 4733728, 8298039 (champagne-kisses-316303)
+- 11h foto quadro 4057157. 14h Story Lista VIP (Pereira posta no celular) quadro 6586068. 17h carrossel quadros: 6555578, 4691250, 6724779, 5935128, 7214648, 8486624, 8588453
+- Encerramento novo com slogan: assets/encerramento-logo-slogan-vinho.png

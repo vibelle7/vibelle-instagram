@@ -398,7 +398,7 @@
   "arquivos": [
    "2026-12-11/20h-story.mp4"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-11-21h-feed",
@@ -407,7 +407,7 @@
   "arquivos": [
    "2026-12-11/21h-reel.mp4"
   ],
-  "aprovado": false,
+  "aprovado": true,
   "legenda": "Envie para a amiga que precisa ler isso.\n\n#SejaVibelle"
  }
 ]

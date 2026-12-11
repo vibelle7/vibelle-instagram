@@ -364,7 +364,7 @@
   "arquivos": [
    "2026-12-11/16h-story.mp4"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-11-17h-feed",
@@ -379,7 +379,7 @@
    "2026-12-11/17h-carrossel-6.jpg",
    "2026-12-11/17h-carrossel-7.jpg"
   ],
-  "aprovado": false,
+  "aprovado": true,
   "legenda": "Qual desses encontros você marca primeiro? Salva para lembrar.\n\n#SejaVibelle"
  },
  {
@@ -389,7 +389,7 @@
   "arquivos": [
    "2026-12-11/18h-story.mp4"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-11-20h-story",

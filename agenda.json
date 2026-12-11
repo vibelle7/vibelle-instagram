@@ -316,7 +316,7 @@
   "arquivos": [
    "2026-12-11/08h-story.mp4"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-11-09h-feed",
@@ -325,7 +325,7 @@
   "arquivos": [
    "2026-12-11/09h-reel.mp4"
   ],
-  "aprovado": false,
+  "aprovado": true,
   "legenda": "Qual pequeno prazer abre o seu dia? Conta aqui.\n\n#SejaVibelle"
  },
  {
@@ -335,7 +335,7 @@
   "arquivos": [
    "2026-12-11/10h-story.mp4"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-11-11h-feed",
@@ -345,7 +345,7 @@
    "2026-12-11/11h-foto.jpg"
   ],
   "aprovado": false,
-  "legenda": "Qual é o primeiro gesto de cuidado da sua manhã? Conta aqui.\n\n#SejaVibelle"
+  "legenda": "Qual é a sua pausa favorita no meio do dia? Conta aqui.\n\n#SejaVibelle"
  },
  {
   "id": "2026-12-11-15h-feed",
@@ -354,7 +354,7 @@
   "arquivos": [
    "2026-12-11/15h-reel.mp4"
   ],
-  "aprovado": false,
+  "aprovado": true,
   "legenda": "Complete aqui: acho chique a mulher que…\n\nE envie para aquela amiga que é assim.\n\n#SejaVibelle"
  },
  {

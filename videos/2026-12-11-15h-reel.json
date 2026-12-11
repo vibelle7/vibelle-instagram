@@ -13,7 +13,7 @@
   {
    "url": "https://videos.pexels.com/video-files/7390195/7390195-hd_1080_1920_30fps.mp4",
    "inicio": 0.0,
-   "dur": 3.6
+   "dur": 2.9
   },
   {
    "url": "https://videos.pexels.com/video-files/6724840/6724840-hd_1080_1920_24fps.mp4",
@@ -35,16 +35,16 @@
   {
    "png": "assets/ov-1112-15h-reelb.png",
    "de": 3.4,
-   "ate": 6.2
+   "ate": 5.5
   },
   {
    "png": "assets/ov-1112-15h-reelc.png",
-   "de": 6.5,
-   "ate": 9.5
+   "de": 5.8,
+   "ate": 8.8
   },
   {
    "png": "assets/ov-1112-15h-reeld.png",
-   "de": 9.8,
+   "de": 9.1,
    "ate": 99
   },
   {

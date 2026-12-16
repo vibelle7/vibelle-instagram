@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16T20:51:34.265637-03:00",
+ "gerado_em": "2026-12-16T20:54:58.718992-03:00",
  "conta": {
   "id": "17841456338794020",
   "followers_count": 421,
@@ -22,7 +22,7 @@
   "2026-12-08-13h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "18607999318069028/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A3sYeuruQtLSPTv4-53XaEF\"}}",
+   "_erro": "18607999318069028/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A9DuLBlBq9hw_8dpO6E-Nd7\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -44,7 +44,7 @@
   "2026-12-08-15h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "18026712968954915/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AB85wuJutonP1cahcw2j72D\"}}",
+   "_erro": "18026712968954915/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AUN3L0dQ9XwLyj-OyvdCJUy\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -66,7 +66,7 @@
   "2026-12-08-18h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "17924855757530345/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Au2znmey3CGa-SIvpvVrl3d\"}}",
+   "_erro": "17924855757530345/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AXS7HphJnQyecq9tUkz8cBw\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -76,7 +76,7 @@
   "2026-12-08-20h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "18409638325201495/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AojWr8Wkpw4W4kUqVY6O6Ox\"}}",
+   "_erro": "18409638325201495/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Adn91WFx_bxEELrwboQh7Lo\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -98,7 +98,7 @@
   "2026-12-09-08h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "18113538064937835/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AqahxHsmUsQPEYIU8IVAodZ\"}}",
+   "_erro": "18113538064937835/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ANycb81lPF6f5KVb1otVE5x\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -108,7 +108,7 @@
   "2026-12-09-10h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "18041369384851069/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Aqs8kcdtq7-oqvMKYG-KCYI\"}}",
+   "_erro": "18041369384851069/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AZ_UD5LsZT5Xqv9eOLVyS8k\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -130,7 +130,7 @@
   "2026-12-09-13h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "17916493659592495/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AJJWoXcfEGTZTjqcrSkDLLZ\"}}",
+   "_erro": "17916493659592495/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AK-_if7dSTPLqKr3JqfE8ZS\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -152,7 +152,7 @@
   "2026-12-09-15h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "18184405147446877/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ALGw1P3KBIeD7SlTOWsRZ9F\"}}",
+   "_erro": "18184405147446877/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AtfUtrkz_3op26v93oPOBTq\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -174,7 +174,7 @@
   "2026-12-09-18h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "17889004836510875/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Asiyz9vRijKvFyZuFTfyvcL\"}}",
+   "_erro": "17889004836510875/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AzmBnuM2OAw0Sbjb9-CIjJD\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -184,7 +184,7 @@
   "2026-12-09-20h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "17960595759323731/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AiyT5iN21u0vOwZp7CZO9TO\"}}",
+   "_erro": "17960595759323731/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AQP0obOlOl26cdb5H_VdrK5\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -250,7 +250,7 @@
   "2026-12-10-14h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "18347057752278465/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ApuKhVVmCkC4cmryp80Xttz\"}}",
+   "_erro": "18347057752278465/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"A0_3WOJXdEI52rlrsnJ9qOk\"}}",
    "views": null,
    "replies": null,
    "shares": null,

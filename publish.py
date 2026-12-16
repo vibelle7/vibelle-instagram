@@ -153,6 +153,13 @@ def conta_insights():
         out["total"][d.strftime("%Y-%m-%d")] = dia
         print(d.date(), json.dumps(dia, ensure_ascii=False)[:300])
         d += timedelta(days=1)
+    out["midias"] = []
+    r = call("GET", f"{ME}/media", fields="timestamp,media_type,media_product_type,caption,permalink,like_count,comments_count", limit="50")
+    for m in r.get("data", []):
+        item = {k: m.get(k) for k in ["timestamp", "media_type", "media_product_type", "permalink", "like_count", "comments_count"]}
+        item["legenda"] = (m.get("caption") or "")[:120]
+        item.update(insights(m["id"], ["reach", "views", "saved", "shares", "total_interactions"]))
+        out["midias"].append(item)
     json.dump(out, open("conta-insights.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 

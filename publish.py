@@ -120,6 +120,42 @@ def relatorio():
     json.dump(rel, open("relatorio.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
+def conta_insights():
+    """Métricas da conta dia a dia (só leitura); grava conta-insights.json."""
+    hoje = datetime.now(TZ).replace(hour=0, minute=0, second=0, microsecond=0)
+    ini = int((hoje - timedelta(days=12)).timestamp())
+    fim = int(hoje.timestamp())
+    out = {"gerado_em": datetime.now(TZ).isoformat(), "serie": {}, "total": {}}
+    for m in ["follower_count", "reach"]:
+        try:
+            r = call("GET", f"{ME}/insights", metric=m, period="day", since=ini, until=fim)
+            out["serie"][m] = {v["end_time"][:10]: v["value"] for v in r["data"][0]["values"]}
+        except Exception as e:
+            out["serie"][m] = {"_erro": str(e)[:200]}
+    tv = ["reach", "views", "profile_views", "accounts_engaged", "total_interactions",
+          "follows_and_unfollows", "website_clicks", "likes", "saves", "shares"]
+    d = hoje - timedelta(days=12)
+    while d < hoje:
+        a, b = int(d.timestamp()), int((d + timedelta(days=1)).timestamp())
+        dia = {}
+        for m in tv:
+            try:
+                kw = {"breakdown": "follow_type"} if m == "follows_and_unfollows" else {}
+                r = call("GET", f"{ME}/insights", metric=m, period="day", metric_type="total_value",
+                         since=a, until=b, **kw)
+                t = r["data"][0]["total_value"]
+                dia[m] = t.get("value")
+                if kw:
+                    dia[m + "_detalhe"] = t.get("breakdowns")
+            except Exception as e:
+                dia[m] = None
+                dia.setdefault("_erro", str(e)[:150])
+        out["total"][d.strftime("%Y-%m-%d")] = dia
+        print(d.date(), json.dumps(dia, ensure_ascii=False)[:300])
+        d += timedelta(days=1)
+    json.dump(out, open("conta-insights.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
 def main():
     if "--check" in sys.argv:
         return check()
@@ -130,6 +166,8 @@ def main():
         return
     if "--relatorio" in sys.argv:
         return relatorio()
+    if "--conta" in sys.argv:
+        return conta_insights()
     agenda = json.load(open("agenda.json", encoding="utf-8"))
     done = json.load(open("publicados.json", encoding="utf-8")) if os.path.exists("publicados.json") else {}
     now = datetime.now(TZ)

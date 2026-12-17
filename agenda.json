@@ -409,5 +409,125 @@
   ],
   "aprovado": true,
   "legenda": "Envie para a amiga que precisa ler isso.\n\n#SejaVibelle"
+ },
+ {
+  "id": "2026-12-17-08h-story",
+  "quando": "2026-12-17T08:00",
+  "tipo": "story",
+  "arquivos": [
+   "2026-12-17/08h-story.mp4"
+  ],
+  "aprovado": false
+ },
+ {
+  "id": "2026-12-17-09h-feed",
+  "quando": "2026-12-17T09:00",
+  "tipo": "reel",
+  "arquivos": [
+   "2026-12-17/09h-reel.mp4"
+  ],
+  "aprovado": false,
+  "legenda": "Tem manhã que é só sua.\n\nSem pressa, sem tela, sem ninguém pedindo nada. Só você, o café e o tempo que você decidiu guardar para si.\n\nSalve para lembrar disso na próxima manhã corrida. #SejaVibelle"
+ },
+ {
+  "id": "2026-12-17-10h-story",
+  "quando": "2026-12-17T10:00",
+  "tipo": "story",
+  "arquivos": [
+   "2026-12-17/10h-story.mp4"
+  ],
+  "aprovado": false
+ },
+ {
+  "id": "2026-12-17-11h-feed",
+  "quando": "2026-12-17T11:00",
+  "tipo": "foto",
+  "arquivos": [
+   "2026-12-17/11h-foto.jpg"
+  ],
+  "aprovado": false,
+  "legenda": "Não precisa ser grande. Uma música alta, um banho demorado, um doce no meio da tarde.\n\nQuando foi a última vez que você fez algo só porque te dá prazer?\n\nConta nos comentários. A gente lê todas. #SejaVibelle"
+ },
+ {
+  "id": "2026-12-17-14h-story",
+  "quando": "2026-12-17T14:00",
+  "tipo": "story",
+  "arquivos": [
+   "2026-12-17/14h-story.mp4"
+  ],
+  "aprovado": false
+ },
+ {
+  "id": "2026-12-17-15h-feed",
+  "quando": "2026-12-17T15:00",
+  "tipo": "reel",
+  "arquivos": [
+   "2026-12-17/15h-reel.mp4"
+  ],
+  "aprovado": false,
+  "legenda": "Tem mulher que já entendeu.\n\nEla fecha o computador, enche a banheira, coloca a música dela e se dá um tempo. Sem culpa e sem esperar ninguém.\n\nEnvie para a amiga que é assim. #SejaVibelle"
+ },
+ {
+  "id": "2026-12-17-16h-story",
+  "quando": "2026-12-17T16:00",
+  "tipo": "story",
+  "arquivos": [
+   "2026-12-17/16h-story.mp4"
+  ],
+  "aprovado": false
+ },
+ {
+  "id": "2026-12-17-17h-feed",
+  "quando": "2026-12-17T17:00",
+  "tipo": "carrossel",
+  "arquivos": [
+   "2026-12-17/17h-carrossel-1.jpg",
+   "2026-12-17/17h-carrossel-2.jpg",
+   "2026-12-17/17h-carrossel-3.jpg",
+   "2026-12-17/17h-carrossel-4.jpg",
+   "2026-12-17/17h-carrossel-5.jpg",
+   "2026-12-17/17h-carrossel-6.jpg",
+   "2026-12-17/17h-carrossel-7.jpg"
+  ],
+  "aprovado": false,
+  "legenda": "Bem-estar não é luxo. É cuidado, e a ciência já explica: sono, movimento, pausa, toque e respiração fazem diferença no humor e no estresse.\n\nQual desses você já faz?\n\nSalve e envie para uma amiga. #SejaVibelle"
+ },
+ {
+  "id": "2026-12-17-18h-story",
+  "quando": "2026-12-17T18:00",
+  "tipo": "story",
+  "arquivos": [
+   "2026-12-17/18h-story.mp4"
+  ],
+  "aprovado": false
+ },
+ {
+  "id": "2026-12-17-19h-feed",
+  "quando": "2026-12-17T19:00",
+  "tipo": "reel",
+  "arquivos": [
+   "2026-12-17/19h-reel.mp4"
+  ],
+  "aprovado": false,
+  "legenda": "Já fez isso? Se arrumar, escolher o lugar e jantar sozinha, sem pressa e sem explicar nada a ninguém.\n\nÀs vezes a melhor companhia é a sua.\n\nCompartilhe nos seus Stories se você também é dessas. #SejaVibelle"
+ },
+ {
+  "id": "2026-12-17-20h-story",
+  "quando": "2026-12-17T20:00",
+  "tipo": "story",
+  "arquivos": [
+   "2026-12-17/20h-story.mp4"
+  ],
+  "aprovado": false
+ },
+ {
+  "id": "2026-12-17-21h-feed",
+  "quando": "2026-12-17T21:00",
+  "tipo": "reel",
+  "arquivos": [
+   "2026-12-17/21h-reel.mp4"
+  ],
+  "aprovado": false,
+  "legenda": "Nem toda noite precisa de plano.\n\nUm livro, o lençol macio, a luz baixa e um tempo só seu antes de dormir.\n\nSiga @sejavibelle para ter mais momentos assim no seu feed. #SejaVibelle"
  }
 ]

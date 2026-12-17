@@ -1,0 +1,31 @@
+{
+ "saida": "media/2026-12-17/18h-story.mp4",
+ "trilha": "https://cdn.pixabay.com/download/audio/2025/04/01/audio_1bcbc685c1.mp3",
+ "trilha_inicio": "auto",
+ "xfade": 0.5,
+ "grade": "eq=saturation=0.92:brightness=-0.06:contrast=1.05,colorbalance=rs=0.1:gs=0.02:bs=-0.1:rm=0.08:bm=-0.08,vignette=PI/4",
+ "clipes": [
+  {
+   "url": "https://videos.pexels.com/video-files/5854054/5854054-hd_1080_2048_25fps.mp4",
+   "inicio": 3.0,
+   "dur": 4.5
+  },
+  {
+   "url": "https://videos.pexels.com/video-files/12322740/12322740-hd_1080_1920_30fps.mp4",
+   "inicio": 1.0,
+   "dur": 4.5
+  }
+ ],
+ "textos": [
+  {
+   "png": "assets/ov-1712-18h-storya.png",
+   "de": 0.4,
+   "ate": 99
+  },
+  {
+   "png": "assets/ov-logo.png",
+   "de": 0.1,
+   "ate": 99
+  }
+ ]
+}

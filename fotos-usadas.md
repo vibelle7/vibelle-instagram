@@ -33,7 +33,7 @@ Arquivo base em /tmp/fotos/prep (ID Pexels quando conhecido)
 - 11h foto quadro 4057157. 14h Story Lista VIP (Pereira posta no celular) quadro 6586068. 17h carrossel quadros: 6555578, 4691250, 6724779, 5935128, 7214648, 8486624, 8588453
 - Encerramento novo com slogan: assets/encerramento-logo-slogan-vinho.png
 - Destaque Lista VIP (prévia 11/12, aguardando ok): Story 2 quadro 6996200; Story 3 quadro 4562412; capas 8706258 (convite) e 6996201 (vela). Arquivos em /mnt/project-files/instagram/destaques/lista-vip/
-## 17/12 (13h reprovada: quadro 6940837 livre)
+## 17/12 (13h v1 reprovada, quadro 6940837 livre; 13h final = quadro 9035654)
 ### Clipes Pexels (não repetir)
 08h 7590854+6782213 | 09h 6446181,6603305,9780899,5353378 | 10h 6793137 | 11h quadro 6446189 | 13h quadro 6940837 | 14h 6693709 | 15h 8902330,6693420,7275093,8225589 | 16h 5518470+6639956 | 17h quadros 6724784,6918276,6153962,8626695,7597966,6446260,6716603 | 18h 5854054+12322740 | 19h 7390079,7571316,7608989,7608906,4695818 | 20h 7986204+9035648 | 21h 9032892,7628779,9787496,9033958
 ### Trilhas Pixabay

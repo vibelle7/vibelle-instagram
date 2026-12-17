@@ -1,8 +1,7 @@
 {
- "gerado_em": "2026-12-16T20:55:48.333076-03:00",
+ "gerado_em": "2026-12-17T00:06:07.067671-03:00",
  "serie": {
   "follower_count": {
-   "2026-12-04": 0,
    "2026-12-05": 0,
    "2026-12-06": 0,
    "2026-12-07": 17,
@@ -13,10 +12,10 @@
    "2026-12-12": 23,
    "2026-12-13": 46,
    "2026-12-14": 15,
-   "2026-12-15": 10
+   "2026-12-15": 10,
+   "2026-12-16": 0
   },
   "reach": {
-   "2026-12-04": 0,
    "2026-12-05": 0,
    "2026-12-06": 1,
    "2026-12-07": 31,
@@ -27,29 +26,11 @@
    "2026-12-12": 1333,
    "2026-12-13": 939,
    "2026-12-14": 235,
-   "2026-12-15": 292
+   "2026-12-15": 292,
+   "2026-12-16": 198
   }
  },
  "total": {
-  "2026-12-04": {
-   "reach": 0,
-   "views": 0,
-   "profile_views": 0,
-   "accounts_engaged": 0,
-   "total_interactions": 0,
-   "follows_and_unfollows": null,
-   "follows_and_unfollows_detalhe": [
-    {
-     "dimension_keys": [
-      "follow_type"
-     ]
-    }
-   ],
-   "website_clicks": 0,
-   "likes": 0,
-   "saves": 0,
-   "shares": 0
-  },
   "2026-12-05": {
    "reach": 0,
    "views": 0,
@@ -384,6 +365,25 @@
    "likes": 12,
    "saves": 2,
    "shares": 0
+  },
+  "2026-12-16": {
+   "reach": 198,
+   "views": 325,
+   "profile_views": 28,
+   "accounts_engaged": 13,
+   "total_interactions": 20,
+   "follows_and_unfollows": null,
+   "follows_and_unfollows_detalhe": [
+    {
+     "dimension_keys": [
+      "follow_type"
+     ]
+    }
+   ],
+   "website_clicks": 2,
+   "likes": 11,
+   "saves": 0,
+   "shares": 1
   }
  },
  "midias": [
@@ -408,7 +408,7 @@
    "permalink": "https://www.instagram.com/reel/Dg-Dog_xDXN/",
    "like_count": 1,
    "comments_count": 0,
-   "legenda": "Porque o dia também é seu.\n\nNão só a noite. Não só quando sobra tempo.\n\nO seu corpo, o seu desejo e a sua liberdade de s",
+   "legenda": "Porque o dia também é seu.\n\nNão só a noite. Não só quando sobra tempo.\n\nO seu tempo, o seu desejo e a sua liberdade de s",
    "reach": 21,
    "views": 39,
    "saved": 1,
@@ -423,8 +423,8 @@
    "like_count": 0,
    "comments_count": 0,
    "legenda": "Existe um tempo que é só seu.\n\nNão é o tempo que sobra no fim do dia. É o tempo que você escolhe guardar para si.\n\nSem c",
-   "reach": 18,
-   "views": 31,
+   "reach": 19,
+   "views": 32,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -450,7 +450,7 @@
    "permalink": "https://www.instagram.com/p/Dg7-28Txe5m/",
    "like_count": 2,
    "comments_count": 0,
-   "legenda": "Luz baixa e nenhuma pressa.\n\nO corpo entende antes da cabeça: quando o ritmo diminui, o desejo aparece com mais clareza.",
+   "legenda": "Luz baixa e nenhuma pressa.\n\nVocê sente antes de pensar: quando o ritmo diminui, o desejo aparece com mais clareza.\n\nNem",
    "reach": 17,
    "views": 27,
    "saved": 0,
@@ -507,8 +507,8 @@
    "like_count": 3,
    "comments_count": 0,
    "legenda": "Água morna, cabeça leve.\n\nO resto fica do lado de fora: a pressa, a cobrança, o barulho do dia.\n\nNo banho, o corpo volta",
-   "reach": 28,
-   "views": 41,
+   "reach": 30,
+   "views": 43,
    "saved": 0,
    "shares": 0,
    "total_interactions": 3
@@ -549,8 +549,8 @@
    "like_count": 2,
    "comments_count": 0,
    "legenda": "Fim de tarde. O que fica para amanhã?\n\nNem tudo precisa ser resolvido hoje. Algumas coisas pedem só um respiro, um banho",
-   "reach": 62,
-   "views": 108,
+   "reach": 63,
+   "views": 110,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2
@@ -562,7 +562,7 @@
    "permalink": "https://www.instagram.com/reel/Dg20F1wBesJ/",
    "like_count": 3,
    "comments_count": 0,
-   "legenda": "Uma chama já muda tudo.\n\nA luz fica mais baixa, o tempo fica mais lento e o corpo entende o convite: agora é com você.\n\n",
+   "legenda": "Uma chama já muda tudo.\n\nA luz fica mais baixa, o tempo fica mais lento e você entende o convite: agora é com você.\n\nPeq",
    "reach": 28,
    "views": 23,
    "saved": 0,
@@ -604,7 +604,7 @@
    "permalink": "https://www.instagram.com/p/Dg0kYYGo1na/",
    "like_count": 4,
    "comments_count": 0,
-   "legenda": "Marque um encontro com você 🫵\n#sejavobelle🔥",
+   "legenda": "Marque um encontro com você.\n#SejaVibelle",
    "reach": 53,
    "views": 81,
    "saved": 1,
@@ -618,7 +618,7 @@
    "permalink": "https://www.instagram.com/reel/Dg0XU2oP9-z/",
    "like_count": 2,
    "comments_count": 0,
-   "legenda": "#sejavibelle🔥",
+   "legenda": "#SejaVibelle",
    "reach": 64,
    "views": 58,
    "saved": 0,
@@ -731,8 +731,8 @@
    "like_count": 1,
    "comments_count": 0,
    "legenda": "Qual é o seu pequeno prazer da noite? Conta aqui.\n\n#SejaVibelle",
-   "reach": 37,
-   "views": 38,
+   "reach": 38,
+   "views": 39,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -745,8 +745,8 @@
    "like_count": 3,
    "comments_count": 0,
    "legenda": "Tem coisas que você não precisa contar para ninguém. Só viver.\n\n#SejaVibelle",
-   "reach": 93,
-   "views": 103,
+   "reach": 95,
+   "views": 105,
    "saved": 0,
    "shares": 0,
    "total_interactions": 3

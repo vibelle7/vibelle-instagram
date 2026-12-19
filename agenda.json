@@ -789,16 +789,6 @@
     "legenda": "Você cuida de tanta coisa. De tantas pessoas.\nMas quando foi a última vez que cuidou de si?\n\nA Vibelle nasceu para lembrar que você também merece sentir, descobrir e viver sua intimidade com liberdade.\n\nSem pressa. Sem vulgaridade. Sem culpa.\n\nSe esta conversa fez sentido para você, comente DESCOBRIR — queremos saber quem mais está nessa descoberta. ✨\n\nSalve para voltar quando precisar, e envie para uma mulher que merece ler isso hoje.\n\nSiga @sejavibelle e entre na lista VIP do lançamento pelo link da bio.\n\n#SejaVibelle"
   },
   {
-    "id": "2026-12-19-19h-feed",
-    "quando": "2026-12-19T19:00",
-    "tipo": "reel",
-    "arquivos": [
-      "2026-12-19/19h-reel.mp4"
-    ],
-    "aprovado": true,
-    "legenda": "Lençol limpo, andar descalça, a luz do fim do dia, um vestido leve, silêncio. Os melhores luxos não custam nada.\n\nQual é o seu? Conta aqui nos comentários. #SejaVibelle"
-  },
-  {
     "id": "2026-12-19-20h-story",
     "quando": "2026-12-19T20:00",
     "tipo": "story",
@@ -806,6 +796,16 @@
       "2026-12-19/20h-story.mp4"
     ],
     "aprovado": true
+  },
+  {
+    "id": "2026-12-19-19h-feed",
+    "quando": "2026-12-19T21:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-19/19h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Lençol limpo, andar descalça, a luz do fim do dia, um vestido leve, silêncio. Os melhores luxos não custam nada.\n\nQual é o seu? Conta aqui nos comentários. #SejaVibelle"
   },
   {
     "id": "2026-12-19-21h-feed",

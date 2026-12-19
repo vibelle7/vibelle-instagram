@@ -43,3 +43,8 @@ Arquivo base em /tmp/fotos/prep (ID Pexels quando conhecido)
 - Stories: 08h 8045183 (soft-house-light-airy-soft-daylight-578475) | 10h 5386327+7213888 (sundrift-lounge-disco-556857) | 14h foto 6634937 (foto 9032697 reprovada: trocar modelo) | 16h 6264052+6816205 (smooth-jazz-sensual-236807) | 18h 6624854 (house-fashion-house-641903) | 20h 7131557+7131681 (smooth-jazz-neo-soul-night-210447)
 - Feed: 09h Reel 6812950,6812957,7614197,6731868 (house-lounge-592610) | 11h foto 6633736 | 13h foto 5010638 | 15h Reel 6918916,6568270,6568266,6568264 (funk-sensual-632660) | 17h carrossel 8070371,5525053,8511477,7596899,6568231,7445208,3921392 | 19h Reel 7984192,3796266,8395239,13816194,6940833 (bossa-lounge-midnight-club-552781) | 21h Reel 4156334,4156327,4156321,6541092 (beats-sensual-music-390794)
 - 9032697 reprovada (14h). Vibelle aprovou mantendo clipes/trilhas repetidos de 8h, 9h, 15h, 16h, 18h, 21h: nunca trocar peça aprovada sem perguntar.
+
+## 19/12
+- Stories: 08h 4962726 | 10h 8449554 | 14h foto 7680323 | 16h 6693843+4665243 (modern-jazz-smooth-jazz-midnight-club-568179) | 18h 4909953+11122340 (upbeat-fashion-house-283181) | 20h 7131759
+- Feed: 09h Reel 7576281,10069287,8447488 (soft-house-deep-house-sunset-538759) | 11h foto 35391620 | 13h foto 8473692 | 15h Reel 7677255,4788152,6918288 (modern-jazz-jazz-lounge-589986) | 17h carrossel 30844411,12153795,6923485,9736945,33492302,6014735,19705280 | 19h Reel 7131558,11782000,13554476,8515956,6940834 | 21h Reel 8045841,4691252
+- 08h, 10h, 20h, 19h, 21h: trilha pendente (fora do robô até ter música aprovada).

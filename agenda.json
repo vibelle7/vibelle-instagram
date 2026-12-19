@@ -671,6 +671,15 @@
     "legenda": "Algumas noites pedem só você.\n\nUm banho demorado, as velas acesas, a pele macia e o lençol limpo esperando. Sem pressa e sem plateia.\n\nSiga @sejavibelle para ter mais noites assim no seu feed. #SejaVibelle"
   },
   {
+    "id": "2026-12-19-08h-story",
+    "quando": "2026-12-19T08:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-19/08h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
     "id": "2026-12-19-09h-feed",
     "quando": "2026-12-19T09:00",
     "tipo": "reel",
@@ -679,6 +688,15 @@
     ],
     "aprovado": true,
     "legenda": "Você trata as pessoas que ama com paciência e carinho. E a você mesma?\n\nOlhar para si com gentileza também é um jeito de se cuidar.\n\nSalve para lembrar disso no próximo espelho. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-19-10h-story",
+    "quando": "2026-12-19T10:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-19/10h-story.mp4"
+    ],
+    "aprovado": true
   },
   {
     "id": "2026-12-19-11h-feed",
@@ -752,5 +770,34 @@
       "2026-12-19/18h-story.mp4"
     ],
     "aprovado": true
+  },
+  {
+    "id": "2026-12-19-19h-feed",
+    "quando": "2026-12-19T19:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-19/19h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Lençol limpo, andar descalça, a luz do fim do dia, um vestido leve, silêncio. Os melhores luxos não custam nada.\n\nQual é o seu? Conta aqui nos comentários. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-19-20h-story",
+    "quando": "2026-12-19T20:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-19/20h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-19-21h-feed",
+    "quando": "2026-12-19T21:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-19/21h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "A noite fica mais bonita quando você está nela.\n\nUma taça, a vista, a música baixa e nenhuma pressa de ir a lugar nenhum.\n\nSiga @sejavibelle para ter mais noites assim no seu feed. #SejaVibelle"
   }
 ]

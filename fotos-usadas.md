@@ -47,4 +47,4 @@ Arquivo base em /tmp/fotos/prep (ID Pexels quando conhecido)
 ## 19/12
 - Stories: 08h 4962726 | 10h 8449554 | 14h foto 7680323 | 16h 6693843+4665243 (modern-jazz-smooth-jazz-midnight-club-568179) | 18h 4909953+11122340 (upbeat-fashion-house-283181) | 20h 7131759
 - Feed: 09h Reel 7576281,10069287,8447488 (soft-house-deep-house-sunset-538759) | 11h foto 35391620 | 13h foto 8473692 | 15h Reel 7677255,4788152,6918288 (modern-jazz-jazz-lounge-589986) | 17h carrossel 30844411,12153795,6923485,9736945,33492302,6014735,19705280 | 19h Reel 7131558,11782000,13554476,8515956,6940834 | 21h Reel 8045841,4691252
-- 08h, 10h, 20h, 19h, 21h: trilha pendente (fora do robô até ter música aprovada).
+- Trilhas aprovadas 19/12: 08h house-house-flying-580004 | 10h soft-house-nu-disco-165580 | 19h bossa-nova-bossa-nova-jazz-637865 | 20h rnb-neo-soul-628399 | 21h disco-warm-embrace-romantic-chill-disco-576067

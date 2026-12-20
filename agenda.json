@@ -824,7 +824,7 @@
     "arquivos": [
       "2026-12-20/08h-story.mp4"
     ],
-    "aprovado": true
+    "aprovado": false
   },
   {
     "id": "2026-12-20-10h-story",
@@ -833,7 +833,7 @@
     "arquivos": [
       "2026-12-20/10h-story.mp4"
     ],
-    "aprovado": true
+    "aprovado": false
   },
   {
     "id": "2026-12-20-11h-feed",
@@ -857,7 +857,7 @@
     "arquivos": [
       "2026-12-20/14h-story.jpg"
     ],
-    "aprovado": true
+    "aprovado": false
   },
   {
     "id": "2026-12-20-15h-feed",
@@ -866,7 +866,7 @@
     "arquivos": [
       "2026-12-20/15h-reel.mp4"
     ],
-    "aprovado": true,
+    "aprovado": false,
     "legenda": "Liberdade também é sair sem precisar explicar para onde. Janela aberta, a estrada na frente e a música que você escolheu.\n\nEnvie para a amiga que merece um dia assim. #SejaVibelle"
   },
   {
@@ -876,7 +876,7 @@
     "arquivos": [
       "2026-12-20/16h-story.mp4"
     ],
-    "aprovado": true
+    "aprovado": false
   },
   {
     "id": "2026-12-20-18h-story",
@@ -894,7 +894,7 @@
     "arquivos": [
       "2026-12-20/19h-foto.jpg"
     ],
-    "aprovado": true,
+    "aprovado": false,
     "legenda": "Tem coisas sobre você que nenhum livro, nenhuma escola e nenhuma conversa ensinou. Você descobriu sozinha, no seu tempo.\n\nO que foi? Conta aqui nos comentários. #SejaVibelle"
   },
   {

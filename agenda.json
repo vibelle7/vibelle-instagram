@@ -824,7 +824,7 @@
     "arquivos": [
       "2026-12-20/08h-story.mp4"
     ],
-    "aprovado": false
+    "aprovado": true
   },
   {
     "id": "2026-12-20-10h-story",
@@ -833,7 +833,7 @@
     "arquivos": [
       "2026-12-20/10h-story.mp4"
     ],
-    "aprovado": false
+    "aprovado": true
   },
   {
     "id": "2026-12-20-11h-feed",
@@ -847,7 +847,7 @@
       "2026-12-20/11h-carrossel-5.jpg",
       "2026-12-20/11h-carrossel-6.jpg"
     ],
-    "aprovado": false,
+    "aprovado": true,
     "legenda": "Prazer não é só sensação: é também química do bem-estar. Dopamina, ocitocina e endorfina trabalham juntas para acalmar, aliviar e melhorar o sono.\n\nQual desses efeitos você já percebeu em você?\n\nSalve para consultar depois. #SejaVibelle"
   },
   {
@@ -857,7 +857,7 @@
     "arquivos": [
       "2026-12-20/14h-story.jpg"
     ],
-    "aprovado": false
+    "aprovado": true
   },
   {
     "id": "2026-12-20-15h-feed",
@@ -866,7 +866,7 @@
     "arquivos": [
       "2026-12-20/15h-reel.mp4"
     ],
-    "aprovado": false,
+    "aprovado": true,
     "legenda": "Liberdade também é sair sem precisar explicar para onde. Janela aberta, a estrada na frente e a música que você escolheu.\n\nEnvie para a amiga que merece um dia assim. #SejaVibelle"
   },
   {
@@ -876,7 +876,7 @@
     "arquivos": [
       "2026-12-20/16h-story.mp4"
     ],
-    "aprovado": false
+    "aprovado": true
   },
   {
     "id": "2026-12-20-18h-story",
@@ -885,7 +885,7 @@
     "arquivos": [
       "2026-12-20/18h-story.mp4"
     ],
-    "aprovado": false
+    "aprovado": true
   },
   {
     "id": "2026-12-20-19h-feed",
@@ -894,7 +894,7 @@
     "arquivos": [
       "2026-12-20/19h-foto.jpg"
     ],
-    "aprovado": false,
+    "aprovado": true,
     "legenda": "Tem coisas sobre você que nenhum livro, nenhuma escola e nenhuma conversa ensinou. Você descobriu sozinha, no seu tempo.\n\nO que foi? Conta aqui nos comentários. #SejaVibelle"
   },
   {
@@ -904,6 +904,6 @@
     "arquivos": [
       "2026-12-20/20h-story.mp4"
     ],
-    "aprovado": false
+    "aprovado": true
   }
 ]

@@ -816,5 +816,94 @@
     ],
     "aprovado": false,
     "legenda": "A noite fica mais bonita quando você está nela.\n\nUma taça, a vista, a música baixa e nenhuma pressa de ir a lugar nenhum.\n\nSiga @sejavibelle para ter mais noites assim no seu feed. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-20-08h-story",
+    "quando": "2026-12-20T08:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-20/08h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-20-10h-story",
+    "quando": "2026-12-20T10:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-20/10h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-20-11h-feed",
+    "quando": "2026-12-20T11:00",
+    "tipo": "carrossel",
+    "arquivos": [
+      "2026-12-20/11h-carrossel-1.jpg",
+      "2026-12-20/11h-carrossel-2.jpg",
+      "2026-12-20/11h-carrossel-3.jpg",
+      "2026-12-20/11h-carrossel-4.jpg",
+      "2026-12-20/11h-carrossel-5.jpg",
+      "2026-12-20/11h-carrossel-6.jpg"
+    ],
+    "aprovado": false,
+    "legenda": "Prazer não é só sensação: é também química do bem-estar. Dopamina, ocitocina e endorfina trabalham juntas para acalmar, aliviar e melhorar o sono.\n\nQual desses efeitos você já percebeu em você?\n\nSalve para consultar depois. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-20-14h-story",
+    "quando": "2026-12-20T14:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-20/14h-story.jpg"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-20-15h-feed",
+    "quando": "2026-12-20T15:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-20/15h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Liberdade também é sair sem precisar explicar para onde. Janela aberta, a estrada na frente e a música que você escolheu.\n\nEnvie para a amiga que merece um dia assim. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-20-16h-story",
+    "quando": "2026-12-20T16:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-20/16h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-20-18h-story",
+    "quando": "2026-12-20T18:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-20/18h-story.mp4"
+    ],
+    "aprovado": false
+  },
+  {
+    "id": "2026-12-20-19h-feed",
+    "quando": "2026-12-20T19:00",
+    "tipo": "foto",
+    "arquivos": [
+      "2026-12-20/19h-foto.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "Tem coisas sobre você que nenhum livro, nenhuma escola e nenhuma conversa ensinou. Você descobriu sozinha, no seu tempo.\n\nO que foi? Conta aqui nos comentários. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-20-20h-story",
+    "quando": "2026-12-20T20:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-20/20h-story.mp4"
+    ],
+    "aprovado": false
   }
 ]

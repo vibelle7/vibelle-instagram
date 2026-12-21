@@ -996,5 +996,15 @@
    "2026-12-21/20h-story.mp4"
   ],
   "aprovado": true
+ },
+ {
+  "id": "2026-12-21-20h-feed",
+  "quando": "2026-12-21T20:00",
+  "tipo": "reel",
+  "arquivos": [
+   "2026-12-21/20h-reel.mp4"
+  ],
+  "aprovado": true,
+  "legenda": "Um creme sem pressa, a roupa que você gosta, um café antes de sair. Num dia comum, sem ocasião especial.\n\nNão para alguém notar. Para você se notar.\n\nQuando foi a última vez que você se arrumou só para você? Conta aqui nos comentários. #SejaVibelle"
  }
 ]

@@ -1,9 +1,9 @@
 {
- "gerado_em": "2026-12-20T21:03:57.535451-03:00",
+ "gerado_em": "2026-12-21T20:05:50.829205-03:00",
  "conta": {
   "id": "17841456338794020",
-  "followers_count": 480,
-  "media_count": 60,
+  "followers_count": 499,
+  "media_count": 64,
   "username": "sejavibelle"
  },
  "pecas": {
@@ -22,7 +22,7 @@
   "2026-12-08-13h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "18607999318069028/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AqG6nM00sU1SHhnVgAHzrPV\"}}",
+   "_erro": "18607999318069028/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Axd-n0lLFu2ygJL8ycSgOCn\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -44,7 +44,7 @@
   "2026-12-08-15h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "18026712968954915/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AY-23OhUw3NLtcYDjkk_nQg\"}}",
+   "_erro": "18026712968954915/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AYNwTvsoW0QXhfFRgwlDc8G\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -66,7 +66,7 @@
   "2026-12-08-18h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "17924855757530345/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ARfEUINicuKkvToPzB9-BP9\"}}",
+   "_erro": "17924855757530345/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AqTT6LIIi1qZEhAXALWlrqh\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -76,7 +76,7 @@
   "2026-12-08-20h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "18409638325201495/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ALV9DZnxO9OnkGXkci7Lz06\"}}",
+   "_erro": "18409638325201495/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AVFpQUC4U5K9P3bacGR4lrr\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -89,8 +89,8 @@
    "comments_count": 0,
    "like_count": 7,
    "permalink": "https://www.instagram.com/reel/DgtPv3yOCrC/",
-   "reach": 70,
-   "views": 97,
+   "reach": 71,
+   "views": 101,
    "saved": 0,
    "shares": 1,
    "total_interactions": 8
@@ -98,7 +98,7 @@
   "2026-12-09-08h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "18113538064937835/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Amz-VqJdac5hrYOiUYQ--zn\"}}",
+   "_erro": "18113538064937835/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AHxllQYA2huhXfYBgQMk2s6\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -108,7 +108,7 @@
   "2026-12-09-10h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "18041369384851069/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ARSOHG-vP9uk5wv5fLRE0NX\"}}",
+   "_erro": "18041369384851069/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AmHJB4B1eeKIyOI3toWgjzO\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -130,7 +130,7 @@
   "2026-12-09-13h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "17916493659592495/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AJ2M3OwZw_hTw34JNE61Syh\"}}",
+   "_erro": "17916493659592495/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AW6ZZmY7sMqmEshkm60Klz9\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -152,7 +152,7 @@
   "2026-12-09-15h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "18184405147446877/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"ArJ7O8Bveol_ulBaoIh48M8\"}}",
+   "_erro": "18184405147446877/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AD9Bbkq2BPufDBOr_JlbUBO\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -174,7 +174,7 @@
   "2026-12-09-18h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "17889004836510875/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AM4xbAUEs01YBGKB-29FdsG\"}}",
+   "_erro": "17889004836510875/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AwWtb3ypEWI5SD8qe-BpD2t\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -184,7 +184,7 @@
   "2026-12-09-20h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "17960595759323731/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AS3Ac0Qwat6Tfw9MEe7oNvx\"}}",
+   "_erro": "17960595759323731/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AjWt8NSxB51GB1keJ8COKW0\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -250,7 +250,7 @@
   "2026-12-10-14h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "18347057752278465/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Ay9jNoR3AqK8dRu2kQJ1G0L\"}}",
+   "_erro": "18347057752278465/insights: 400 {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (insights)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AvpotEXWhiApyzpgAI4vY_F\"}}",
    "views": null,
    "replies": null,
    "shares": null,
@@ -317,8 +317,8 @@
    "comments_count": 1,
    "like_count": 5,
    "permalink": "https://www.instagram.com/reel/DgyZOqrBk_A/",
-   "reach": 53,
-   "views": 58,
+   "reach": 54,
+   "views": 59,
    "saved": 0,
    "shares": 1,
    "total_interactions": 7
@@ -493,8 +493,8 @@
    "comments_count": 0,
    "like_count": 3,
    "permalink": "https://www.instagram.com/p/DhD_YYXnT7Z/",
-   "reach": 17,
-   "views": 35,
+   "reach": 18,
+   "views": 37,
    "saved": 1,
    "shares": 0,
    "total_interactions": 4
@@ -593,8 +593,8 @@
    "comments_count": 0,
    "like_count": 2,
    "permalink": "https://www.instagram.com/p/DhGIr7cGplK/",
-   "reach": 38,
-   "views": 63,
+   "reach": 40,
+   "views": 65,
    "saved": 1,
    "shares": 0,
    "total_interactions": 3
@@ -659,8 +659,8 @@
    "comments_count": 0,
    "like_count": 7,
    "permalink": "https://www.instagram.com/reel/DhGx7F0OEDg/",
-   "reach": 177,
-   "views": 199,
+   "reach": 178,
+   "views": 200,
    "saved": 0,
    "shares": 0,
    "total_interactions": 7
@@ -747,8 +747,8 @@
    "comments_count": 0,
    "like_count": 0,
    "permalink": "https://www.instagram.com/reel/DhI7OfEJFOA/",
-   "reach": 21,
-   "views": 26,
+   "reach": 26,
+   "views": 33,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -779,8 +779,8 @@
    "comments_count": 1,
    "like_count": 1,
    "permalink": "https://www.instagram.com/p/DhJQEurJE8y/",
-   "reach": 14,
-   "views": 33,
+   "reach": 16,
+   "views": 35,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2
@@ -801,29 +801,31 @@
    "comments_count": 0,
    "like_count": 1,
    "permalink": "https://www.instagram.com/reel/DhJkedkJRws/",
-   "reach": 71,
-   "views": 122,
+   "reach": 116,
+   "views": 124,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
   },
   "2026-12-20-08h-story": {
    "tipo": "story",
-   "reach": 9,
-   "views": 10,
-   "replies": 0,
-   "shares": 0,
-   "total_interactions": 0,
-   "navigation": 9
+   "reach": null,
+   "_erro": "18163475821514086/insights: 400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '18163475821514086' does not exist, cannot be loaded due to missing permissions, or does not support this o",
+   "views": null,
+   "replies": null,
+   "shares": null,
+   "total_interactions": null,
+   "navigation": null
   },
   "2026-12-20-10h-story": {
    "tipo": "story",
-   "reach": 8,
-   "views": 9,
-   "replies": 0,
-   "shares": 0,
-   "total_interactions": 1,
-   "navigation": 8
+   "reach": null,
+   "_erro": "18123851246007366/insights: 400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '18123851246007366' does not exist, cannot be loaded due to missing permissions, or does not support this o",
+   "views": null,
+   "replies": null,
+   "shares": null,
+   "total_interactions": null,
+   "navigation": null
   },
   "2026-12-20-11h-feed": {
    "tipo": "carrossel",
@@ -831,20 +833,21 @@
    "comments_count": 0,
    "like_count": 1,
    "permalink": "https://www.instagram.com/p/DhLEmuUDAAD/",
-   "reach": 3,
-   "views": 6,
+   "reach": 5,
+   "views": 11,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2
   },
   "2026-12-20-14h-story": {
    "tipo": "story",
-   "reach": 8,
-   "views": 9,
-   "replies": 0,
-   "shares": 0,
-   "total_interactions": 1,
-   "navigation": 8
+   "reach": null,
+   "_erro": "18083238569739053/insights: 400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '18083238569739053' does not exist, cannot be loaded due to missing permissions, or does not support this o",
+   "views": null,
+   "replies": null,
+   "shares": null,
+   "total_interactions": null,
+   "navigation": null
   },
   "2026-12-20-15h-feed": {
    "tipo": "reel",
@@ -852,25 +855,26 @@
    "comments_count": 0,
    "like_count": 0,
    "permalink": "https://www.instagram.com/reel/DhLgAItxCYD/",
-   "reach": 28,
-   "views": 34,
+   "reach": 59,
+   "views": 66,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
   },
   "2026-12-20-16h-story": {
    "tipo": "story",
-   "reach": 5,
-   "views": 7,
-   "replies": 0,
-   "shares": 0,
-   "total_interactions": 1,
-   "navigation": 5
+   "reach": null,
+   "_erro": "18137144344703424/insights: 400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '18137144344703424' does not exist, cannot be loaded due to missing permissions, or does not support this o",
+   "views": null,
+   "replies": null,
+   "shares": null,
+   "total_interactions": null,
+   "navigation": null
   },
   "2026-12-20-18h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "17883557181633847/insights: 400 {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AdsG8DYXAl1ow4VSzHy05fZ\"}}",
+   "_erro": "17883557181633847/insights: 400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '17883557181633847' does not exist, cannot be loaded due to missing permissions, or does not support this o",
    "views": null,
    "replies": null,
    "shares": null,
@@ -883,8 +887,8 @@
    "comments_count": 0,
    "like_count": 1,
    "permalink": "https://www.instagram.com/p/DhL7fBnmCUG/",
-   "reach": 4,
-   "views": 9,
+   "reach": 9,
+   "views": 20,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -892,12 +896,119 @@
   "2026-12-20-20h-story": {
    "tipo": "story",
    "reach": null,
-   "_erro": "18456302059131566/insights: 400 {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"An6wRzoS0PYuHmMkvaK2oIc\"}}",
+   "_erro": "18456302059131566/insights: 400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '18456302059131566' does not exist, cannot be loaded due to missing permissions, or does not support this o",
    "views": null,
    "replies": null,
    "shares": null,
    "total_interactions": null,
    "navigation": null
+  },
+  "2026-12-21-08h-story": {
+   "tipo": "story",
+   "reach": 7,
+   "views": 7,
+   "replies": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "navigation": 7
+  },
+  "2026-12-21-10h-story": {
+   "tipo": "story",
+   "reach": null,
+   "_erro": "17918384403578856/insights: 400 {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A3L4pTBdiLvJ5A9h1_TlBsu\"}}",
+   "views": null,
+   "replies": null,
+   "shares": null,
+   "total_interactions": null,
+   "navigation": null
+  },
+  "2026-12-21-10h-feed": {
+   "tipo": "carrossel",
+   "id": "18130743442931021",
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/p/DhNipY5EWb-/",
+   "reach": 7,
+   "views": 24,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
+  "2026-12-21-13h-feed": {
+   "tipo": "reel",
+   "id": "18113451734239448",
+   "comments_count": 0,
+   "like_count": 1,
+   "permalink": "https://www.instagram.com/reel/DhN3HVuMRQz/",
+   "reach": 3,
+   "views": 4,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 1
+  },
+  "2026-12-21-14h-story": {
+   "tipo": "story",
+   "reach": null,
+   "_erro": "18422292943083019/insights: 400 {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AvDu_jSvbAYTmKggsL_A7cg\"}}",
+   "views": null,
+   "replies": null,
+   "shares": null,
+   "total_interactions": null,
+   "navigation": null
+  },
+  "2026-12-21-16h-story": {
+   "tipo": "story",
+   "reach": null,
+   "_erro": "18119983706123811/insights: 400 {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A0msKrtukRy13EizUYCMB__\"}}",
+   "views": null,
+   "replies": null,
+   "shares": null,
+   "total_interactions": null,
+   "navigation": null
+  },
+  "2026-12-21-17h-feed": {
+   "tipo": "foto",
+   "id": "17955682152353397",
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/p/DhOSlS7FkVA/",
+   "reach": 9,
+   "views": 16,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
+  "2026-12-21-18h-story": {
+   "tipo": "story",
+   "reach": null,
+   "_erro": "18156286717545453/insights: 400 {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AWRFoosANNF7XMnkLsJLZUS\"}}",
+   "views": null,
+   "replies": null,
+   "shares": null,
+   "total_interactions": null,
+   "navigation": null
+  },
+  "2026-12-21-20h-story": {
+   "tipo": "story",
+   "reach": null,
+   "_erro": "18103660886104986/insights: 400 {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AIwiOlzFtyW4TUU-WjKQeCH\"}}",
+   "views": null,
+   "replies": null,
+   "shares": null,
+   "total_interactions": null,
+   "navigation": null
+  },
+  "2026-12-21-20h-feed": {
+   "tipo": "reel",
+   "id": "18343554157274735",
+   "comments_count": 0,
+   "like_count": 0,
+   "permalink": "https://www.instagram.com/reel/DhOnSb4guS3/",
+   "reach": 0,
+   "views": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
   }
  }
 }

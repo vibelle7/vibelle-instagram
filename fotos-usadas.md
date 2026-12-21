@@ -58,3 +58,7 @@ Arquivo base em /tmp/fotos/prep (ID Pexels quando conhecido)
 - Stories: 08h 7505758 (coffee-lounge-508001) | 10h 6634518 (chill-house-579115) | 14h foto 34313658 | 16h 5642529 (jazz-midnight-club-556242) | 18h 6003772 (nu-disco-590512) | 20h 4790492 (smooth-jazz-lounge-650291)
 - Feed: 10h carrossel 6633584,29475793,4058794,7162250,7200818,39325416,14778609,15282037 | 13h Reel 5277922,7570671,5979935,5479754,4729790 (fashion-house-283179) | 17h foto 8517039 | 20h Reel 5137574,4035239,7223711 (sensual-beat-643483; reprovadas 351574, 131701, 166528, 177562, 582891, 210451)
 - Testados e não usados: 6898230, 30090297 (reprovada), 16807322
+
+## 22/12
+- Stories: 08h 37121410 (upbeat-lounge-house-314576) | 10h 35585215 (soft-house-white-mirror-ambient-chill-house-509138) | 14h foto 28003131 | 16h 41076749 (modern-jazz-saxophone-jazz-sunny-cafe-568170) | 18h 34528663 (disco-carefree-disco-groove-upbeat-619611) | 20h 30912266 (beats-sensual-soul-151626)
+- Feed: 10h carrossel 11582029,10731699,6660822,38718545,11896894,6628843,13865402,10707195 | 13h Reel 6689829,7265758,4156325 (house-deep-house-fashion-623615) | 17h foto 5221398 | 20h Reel 6541172,6940831 (beats-sinful-desire-316306)

@@ -1014,7 +1014,7 @@
   "arquivos": [
    "2026-12-22/08h-story.mp4"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-22-10h-story",
@@ -1023,7 +1023,7 @@
   "arquivos": [
    "2026-12-22/10h-story.mp4"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-22-10h-feed",
@@ -1059,7 +1059,7 @@
   "arquivos": [
    "2026-12-22/14h-story.jpg"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-22-16h-story",
@@ -1068,7 +1068,7 @@
   "arquivos": [
    "2026-12-22/16h-story.mp4"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-22-17h-feed",
@@ -1087,7 +1087,7 @@
   "arquivos": [
    "2026-12-22/18h-story.mp4"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-22-20h-story",
@@ -1096,7 +1096,7 @@
   "arquivos": [
    "2026-12-22/20h-story.mp4"
   ],
-  "aprovado": false
+  "aprovado": true
  },
  {
   "id": "2026-12-22-20h-feed",

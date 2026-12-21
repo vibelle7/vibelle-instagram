@@ -53,3 +53,8 @@ Arquivo base em /tmp/fotos/prep (ID Pexels quando conhecido)
 - Stories: 08h 5983662 (house-house-lounge-version-7-635965) | 10h 4747791 (instrumental-upbeat-acoustic-593084) | 14h foto 15655688 | 16h 18947595 (ambient-floating-620532) | 18h 4057312 (funk-fashion-house-468930) | 20h 3352871 (traditional-jazz-lofi-jazz-582886)
 - Feed: 11h carrossel 17224323,6598909,4834160,693419,4473863,5709914 | 15h Reel 5419056,5418727,3800049 (afrobeat-sunset-afro-house-music-open-skies-524210) | 19h foto 33359326
 - Testados e reprovados (não reutilizar no feed): 5264557, 16478025, 10537068, 10192350, 7866513, 37129604. Reel 15h v1 (3525673, 8032930) guardado para o TikTok.
+
+## 21/12
+- Stories: 08h 7505758 (coffee-lounge-508001) | 10h 6634518 (chill-house-579115) | 14h foto 34313658 | 16h 5642529 (jazz-midnight-club-556242) | 18h 6003772 (nu-disco-590512) | 20h 4790492 (smooth-jazz-lounge-650291)
+- Feed: 10h carrossel 6633584,29475793,4058794,7162250,7200818,39325416,14778609,15282037 | 13h Reel 5277922,7570671,5979935,5479754,4729790 (fashion-house-283179) | 17h foto 8517039 | 20h Reel 5137574,4035239,7223711 (trilha em escolha; reprovadas 351574, 131701)
+- Testados e não usados: 6898230, 30090297 (reprovada), 16807322

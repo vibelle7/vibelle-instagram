@@ -1,1111 +1,1161 @@
 [
- {
-  "id": "2026-12-08-08h-story",
-  "quando": "2026-12-08T08:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-08/08h-story.jpg"
-  ],
-  "aprovado": false
- },
- {
-  "id": "2026-12-08-10h-story",
-  "quando": "2026-12-08T10:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-08/10h-story.jpg"
-  ],
-  "aprovado": false
- },
- {
-  "id": "2026-12-08-11h-feed",
-  "quando": "2026-12-08T13:00",
-  "tipo": "foto",
-  "arquivos": [
-   "2026-12-08/11h-espelho.jpg"
-  ],
-  "legenda": "Você se olha todo dia. Mas quando foi a última vez que se viu de verdade?\n\n#SejaVibelle",
-  "aprovado": true
- },
- {
-  "id": "2026-12-08-13h-story",
-  "quando": "2026-12-08T13:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-08/13h-story.jpg"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-08-14h-feed",
-  "quando": "2026-12-08T14:00",
-  "tipo": "carrossel",
-  "arquivos": [
-   "2026-12-08/14h-carrossel-1.jpg",
-   "2026-12-08/14h-carrossel-2.jpg",
-   "2026-12-08/14h-carrossel-3.jpg",
-   "2026-12-08/14h-carrossel-4.jpg",
-   "2026-12-08/14h-carrossel-5.jpg",
-   "2026-12-08/14h-carrossel-6.jpg",
-   "2026-12-08/14h-carrossel-7.jpg"
-  ],
-  "legenda": "Quantos desses você marcou? Salva para lembrar no fim de semana.\n\n#SejaVibelle",
-  "aprovado": true
- },
- {
-  "id": "2026-12-08-15h-story",
-  "quando": "2026-12-08T15:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-08/15h-story.jpg"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-08-17h-feed",
-  "quando": "2026-12-08T17:00",
-  "tipo": "foto",
-  "arquivos": [
-   "2026-12-08/17h-vela.jpg"
-  ],
-  "legenda": "Uma vela acesa já muda o clima da noite. Qual é o seu pequeno ritual?\n\n#SejaVibelle",
-  "aprovado": true
- },
- {
-  "id": "2026-12-08-18h-story",
-  "quando": "2026-12-08T18:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-08/18h-story.jpg"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-08-20h-story",
-  "quando": "2026-12-08T20:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-08/20h-story.jpg"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-08-21h-feed",
-  "quando": "2026-12-08T21:00",
-  "tipo": "reel",
-  "arquivos": [
-   "2026-12-08/21h-reel.mp4"
-  ],
-  "legenda": "Assiste de novo quando a luz baixar hoje.\n\n#SejaVibelle",
-  "aprovado": true
- },
- {
-  "id": "2026-12-09-08h-story",
-  "quando": "2026-12-09T08:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-09/08h-story.jpg"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-09-10h-story",
-  "quando": "2026-12-09T10:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-09/10h-story-video.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-09-11h-feed",
-  "quando": "2026-12-09T11:00",
-  "tipo": "foto",
-  "arquivos": [
-   "2026-12-09/11h-banheira.jpg"
-  ],
-  "aprovado": true,
-  "legenda": "Porta fechada, água quente, celular longe. O que mais entra no seu ritual perfeito?\n\n#SejaVibelle"
- },
- {
-  "id": "2026-12-09-13h-story",
-  "quando": "2026-12-09T13:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-09/13h-story.jpg"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-09-14h-feed",
-  "quando": "2026-12-09T14:00",
-  "tipo": "carrossel",
-  "arquivos": [
-   "2026-12-09/14h-carrossel-1.jpg",
-   "2026-12-09/14h-carrossel-2.jpg",
-   "2026-12-09/14h-carrossel-3.jpg",
-   "2026-12-09/14h-carrossel-4.jpg",
-   "2026-12-09/14h-carrossel-5.jpg",
-   "2026-12-09/14h-carrossel-6.jpg",
-   "2026-12-09/14h-carrossel-7.jpg"
-  ],
-  "aprovado": true,
-  "legenda": "Qual desses você ainda não faz? Salva para testar.\n\n#SejaVibelle"
- },
- {
-  "id": "2026-12-09-15h-story",
-  "quando": "2026-12-09T15:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-09/15h-story-video.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-09-17h-feed",
-  "quando": "2026-12-09T17:00",
-  "tipo": "reel",
-  "arquivos": [
-   "2026-12-09/17h-reel.mp4"
-  ],
-  "aprovado": true,
-  "legenda": "Tem coisas que você não precisa contar para ninguém. Só viver.\n\n#SejaVibelle"
- },
- {
-  "id": "2026-12-09-18h-story",
-  "quando": "2026-12-09T18:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-09/18h-story.jpg"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-09-20h-story",
-  "quando": "2026-12-09T20:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-09/20h-story.jpg"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-09-21h-feed",
-  "quando": "2026-12-09T21:00",
-  "tipo": "reel",
-  "arquivos": [
-   "2026-12-09/21h-reel.mp4"
-  ],
-  "aprovado": true,
-  "legenda": "Qual é o seu pequeno prazer da noite? Conta aqui.\n\n#SejaVibelle"
- },
- {
-  "id": "2026-12-10-08h-story",
-  "quando": "2026-12-10T08:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-10/08h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-10-09h-feed",
-  "quando": "2026-12-10T09:00",
-  "tipo": "reel",
-  "arquivos": [
-   "2026-12-10/09h-reel-anuncio.mp4"
-  ],
-  "aprovado": true,
-  "legenda": "O que você faz quando ninguém está olhando?\n\n#SejaVibelle"
- },
- {
-  "id": "2026-12-10-10h-story",
-  "quando": "2026-12-10T10:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-10/10h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-10-11h-feed",
-  "quando": "2026-12-10T11:00",
-  "tipo": "foto",
-  "arquivos": [
-   "2026-12-10/11h-foto.jpg"
-  ],
-  "aprovado": true,
-  "legenda": "Qual é o seu ritual sem plateia?\n\n#SejaVibelle"
- },
- {
-  "id": "2026-12-10-14h-story",
-  "quando": "2026-12-10T14:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-10/14h-story-foto.jpg"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-10-15h-feed",
-  "quando": "2026-12-10T15:00",
-  "tipo": "reel",
-  "arquivos": [
-   "2026-12-10/15h-reel.mp4"
-  ],
-  "aprovado": true,
-  "legenda": "Para quem você se arruma? Conta aqui.\n\n#SejaVibelle"
- },
- {
-  "id": "2026-12-10-16h-story",
-  "quando": "2026-12-10T16:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-10/16h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-10-17h-feed",
-  "quando": "2026-12-10T17:00",
-  "tipo": "carrossel",
-  "arquivos": [
-   "2026-12-10/17h-carrossel-1.jpg",
-   "2026-12-10/17h-carrossel-2.jpg",
-   "2026-12-10/17h-carrossel-3.jpg",
-   "2026-12-10/17h-carrossel-4.jpg",
-   "2026-12-10/17h-carrossel-5.jpg",
-   "2026-12-10/17h-carrossel-6.jpg",
-   "2026-12-10/17h-carrossel-7.jpg"
-  ],
-  "aprovado": true,
-  "legenda": "Qual desses você vai fazer primeiro? Salva para lembrar.\n\n#SejaVibelle"
- },
- {
-  "id": "2026-12-10-18h-story",
-  "quando": "2026-12-10T18:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-10/18h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-10-20h-story",
-  "quando": "2026-12-10T20:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-10/20h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-10-21h-feed",
-  "quando": "2026-12-10T21:00",
-  "tipo": "reel",
-  "arquivos": [
-   "2026-12-10/21h-reel.mp4"
-  ],
-  "aprovado": true,
-  "legenda": "Com quem foi o seu melhor encontro? Conta aqui.\n\n#SejaVibelle"
- },
- {
-  "id": "2026-12-11-08h-story",
-  "quando": "2026-12-11T08:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-11/08h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-11-09h-feed",
-  "quando": "2026-12-11T09:00",
-  "tipo": "reel",
-  "arquivos": [
-   "2026-12-11/09h-reel.mp4"
-  ],
-  "aprovado": true,
-  "legenda": "Qual pequeno prazer abre o seu dia? Conta aqui.\n\n#SejaVibelle"
- },
- {
-  "id": "2026-12-11-10h-story",
-  "quando": "2026-12-11T10:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-11/10h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-11-11h-feed",
-  "quando": "2026-12-11T11:00",
-  "tipo": "foto",
-  "arquivos": [
-   "2026-12-11/11h-foto.jpg"
-  ],
-  "aprovado": true,
-  "legenda": "Qual é a sua pausa favorita no meio do dia? Conta aqui.\n\n#SejaVibelle"
- },
- {
-  "id": "2026-12-11-15h-feed",
-  "quando": "2026-12-11T15:00",
-  "tipo": "reel",
-  "arquivos": [
-   "2026-12-11/15h-reel.mp4"
-  ],
-  "aprovado": true,
-  "legenda": "Complete aqui: acho chique a mulher que…\n\nE envie para aquela amiga que é assim.\n\n#SejaVibelle"
- },
- {
-  "id": "2026-12-11-16h-story",
-  "quando": "2026-12-11T16:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-11/16h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-11-17h-feed",
-  "quando": "2026-12-11T17:00",
-  "tipo": "carrossel",
-  "arquivos": [
-   "2026-12-11/17h-carrossel-1.jpg",
-   "2026-12-11/17h-carrossel-2.jpg",
-   "2026-12-11/17h-carrossel-3.jpg",
-   "2026-12-11/17h-carrossel-4.jpg",
-   "2026-12-11/17h-carrossel-5.jpg",
-   "2026-12-11/17h-carrossel-6.jpg",
-   "2026-12-11/17h-carrossel-7.jpg"
-  ],
-  "aprovado": true,
-  "legenda": "Qual desses encontros você marca primeiro? Salva para lembrar.\n\n#SejaVibelle"
- },
- {
-  "id": "2026-12-11-18h-story",
-  "quando": "2026-12-11T18:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-11/18h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-11-20h-story",
-  "quando": "2026-12-11T20:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-11/20h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-11-21h-feed",
-  "quando": "2026-12-11T21:00",
-  "tipo": "reel",
-  "arquivos": [
-   "2026-12-11/21h-reel.mp4"
-  ],
-  "aprovado": true,
-  "legenda": "Envie para a amiga que precisa ler isso.\n\n#SejaVibelle"
- },
- {
-  "id": "2026-12-17-08h-story",
-  "quando": "2026-12-17T08:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-17/08h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-17-09h-feed",
-  "quando": "2026-12-17T09:00",
-  "tipo": "reel",
-  "arquivos": [
-   "2026-12-17/09h-reel.mp4"
-  ],
-  "aprovado": true,
-  "legenda": "Tem manhã que é só sua.\n\nSem pressa, sem tela, sem ninguém pedindo nada. Só você, o café e o tempo que você decidiu guardar para si.\n\nSalve para lembrar disso na próxima manhã corrida. #SejaVibelle"
- },
- {
-  "id": "2026-12-17-10h-story",
-  "quando": "2026-12-17T10:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-17/10h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-17-11h-feed",
-  "quando": "2026-12-17T11:00",
-  "tipo": "foto",
-  "arquivos": [
-   "2026-12-17/11h-foto.jpg"
-  ],
-  "aprovado": true,
-  "legenda": "Não precisa ser grande. Uma música alta, um banho demorado, um doce no meio da tarde.\n\nQuando foi a última vez que você fez algo só porque te dá prazer?\n\nConta nos comentários. A gente lê todas. #SejaVibelle"
- },
- {
-  "id": "2026-12-17-13h-feed",
-  "quando": "2026-12-17T13:00",
-  "tipo": "foto",
-  "arquivos": [
-   "2026-12-17/13h-foto.jpg"
-  ],
-  "aprovado": true,
-  "legenda": "No meio do dia, um minuto só seu já muda tudo.\n\nFeche os olhos, respire e não peça desculpa por isso.\n\nSalve este post para lembrar quando o dia apertar. #SejaVibelle"
- },
- {
-  "id": "2026-12-17-14h-story",
-  "quando": "2026-12-17T14:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-17/14h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-17-15h-feed",
-  "quando": "2026-12-17T15:00",
-  "tipo": "reel",
-  "arquivos": [
-   "2026-12-17/15h-reel.mp4"
-  ],
-  "aprovado": true,
-  "legenda": "Tem mulher que já entendeu.\n\nEla fecha o computador, enche a banheira, coloca a música dela e se dá um tempo. Sem culpa e sem esperar ninguém.\n\nEnvie para a amiga que é assim. #SejaVibelle"
- },
- {
-  "id": "2026-12-17-16h-story",
-  "quando": "2026-12-17T16:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-17/16h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-17-17h-feed",
-  "quando": "2026-12-17T17:00",
-  "tipo": "carrossel",
-  "arquivos": [
-   "2026-12-17/17h-carrossel-1.jpg",
-   "2026-12-17/17h-carrossel-2.jpg",
-   "2026-12-17/17h-carrossel-3.jpg",
-   "2026-12-17/17h-carrossel-4.jpg",
-   "2026-12-17/17h-carrossel-5.jpg",
-   "2026-12-17/17h-carrossel-6.jpg",
-   "2026-12-17/17h-carrossel-7.jpg"
-  ],
-  "aprovado": true,
-  "legenda": "Bem-estar não é luxo. É cuidado, e a ciência já explica: sono, movimento, pausa, toque e respiração fazem diferença no humor e no estresse.\n\nQual desses você já faz?\n\nSalve e envie para uma amiga. #SejaVibelle"
- },
- {
-  "id": "2026-12-17-18h-story",
-  "quando": "2026-12-17T18:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-17/18h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-17-19h-feed",
-  "quando": "2026-12-17T19:00",
-  "tipo": "reel",
-  "arquivos": [
-   "2026-12-17/19h-reel.mp4"
-  ],
-  "aprovado": true,
-  "legenda": "Já fez isso? Se arrumar, escolher o lugar e jantar sozinha, sem pressa e sem explicar nada a ninguém.\n\nÀs vezes a melhor companhia é a sua.\n\nCompartilhe nos seus Stories se você também é dessas. #SejaVibelle"
- },
- {
-  "id": "2026-12-17-20h-story",
-  "quando": "2026-12-17T20:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-17/20h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-17-21h-feed",
-  "quando": "2026-12-17T21:00",
-  "tipo": "reel",
-  "arquivos": [
-   "2026-12-17/21h-reel.mp4"
-  ],
-  "aprovado": true,
-  "legenda": "Nem toda noite precisa de plano.\n\nUm livro, o lençol macio, a luz baixa e um tempo só seu antes de dormir.\n\nSiga @sejavibelle para ter mais momentos assim no seu feed. #SejaVibelle"
- },
- {
-  "id": "2026-12-18-08h-story",
-  "quando": "2026-12-18T08:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-18/08h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-18-09h-feed",
-  "quando": "2026-12-18T09:00",
-  "tipo": "reel",
-  "arquivos": [
-   "2026-12-18/09h-reel.mp4"
-  ],
-  "aprovado": true,
-  "legenda": "Cuidar de si sem pressa é um carinho que a gente esquece de se dar.\n\nUm creme que você escolheu, as mãos devagar, a luz entrando pela janela. O toque também é cuidado, e começa em você.\n\nSalve para lembrar de se dar esse tempo. #SejaVibelle"
- },
- {
-  "id": "2026-12-18-10h-story",
-  "quando": "2026-12-18T10:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-18/10h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-18-11h-feed",
-  "quando": "2026-12-18T11:00",
-  "tipo": "foto",
-  "arquivos": [
-   "2026-12-18/11h-foto.jpg"
-  ],
-  "aprovado": true,
-  "legenda": "Ninguém nasce sabendo do que gosta. Vale para o café, para a música e também para o prazer.\n\nSe conhecer é prática: prestar atenção, experimentar com curiosidade e sem pressa, perceber o que te faz bem.\n\nO que você descobriu sobre si mesma este ano? Conta aqui nos comentários. #SejaVibelle"
- },
- {
-  "id": "2026-12-18-13h-feed",
-  "quando": "2026-12-18T13:00",
-  "tipo": "foto",
-  "arquivos": [
-   "2026-12-18/13h-foto.jpg"
-  ],
-  "aprovado": true,
-  "legenda": "Acho chique a mulher que sabe o que gosta. Que escolhe o vinho, a música e o próprio ritmo sem pedir licença.\n\nEnvie para a amiga que é exatamente assim. #SejaVibelle"
- },
- {
-  "id": "2026-12-18-14h-story",
-  "quando": "2026-12-18T14:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-18/14h-story.jpg"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-18-15h-feed",
-  "quando": "2026-12-18T15:00",
-  "tipo": "reel",
-  "arquivos": [
-   "2026-12-18/15h-reel.mp4"
-  ],
-  "aprovado": true,
-  "legenda": "O que a gente veste por baixo é um segredo só nosso.\n\nA lingerie bonita num dia comum não é para ninguém ver. É para você se sentir bem na própria pele, e o bem-estar íntimo começa exatamente aí.\n\nSalve e envie para a amiga que guarda a lingerie para depois. #SejaVibelle"
- },
- {
-  "id": "2026-12-18-16h-story",
-  "quando": "2026-12-18T16:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-18/16h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-18-17h-feed",
-  "quando": "2026-12-18T17:00",
-  "tipo": "carrossel",
-  "arquivos": [
-   "2026-12-18/17h-carrossel-1.jpg",
-   "2026-12-18/17h-carrossel-2.jpg",
-   "2026-12-18/17h-carrossel-3.jpg",
-   "2026-12-18/17h-carrossel-4.jpg",
-   "2026-12-18/17h-carrossel-5.jpg",
-   "2026-12-18/17h-carrossel-6.jpg",
-   "2026-12-18/17h-carrossel-7.jpg"
-  ],
-  "aprovado": true,
-  "legenda": "O bem-estar íntimo feminino também é ciência. Prazer, descanso e autoconhecimento fazem bem ao humor, ao sono e à forma como você se sente.\n\nQual desses você não sabia?\n\nSalve para ler de novo e envie para uma amiga. #SejaVibelle"
- },
- {
-  "id": "2026-12-18-18h-story",
-  "quando": "2026-12-18T18:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-18/18h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-18-19h-feed",
-  "quando": "2026-12-18T19:00",
-  "tipo": "reel",
-  "arquivos": [
-   "2026-12-18/19h-reel.mp4"
-  ],
-  "aprovado": true,
-  "legenda": "Cinema, uma exposição, uma viagem, o mar, um hotel bonito. Tem coisa que fica ainda melhor quando é só sua.\n\nQual dessas você já fez sozinha? Conta aqui nos comentários. #SejaVibelle"
- },
- {
-  "id": "2026-12-18-20h-story",
-  "quando": "2026-12-18T20:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-18/20h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-18-21h-feed",
-  "quando": "2026-12-18T21:00",
-  "tipo": "reel",
-  "arquivos": [
-   "2026-12-18/21h-reel.mp4"
-  ],
-  "aprovado": true,
-  "legenda": "Algumas noites pedem só você.\n\nUm banho demorado, as velas acesas, a pele macia e o lençol limpo esperando. Sem pressa e sem plateia.\n\nSiga @sejavibelle para ter mais noites assim no seu feed. #SejaVibelle"
- },
- {
-  "id": "2026-12-19-08h-story",
-  "quando": "2026-12-19T08:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-19/08h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-19-09h-feed",
-  "quando": "2026-12-19T09:00",
-  "tipo": "reel",
-  "arquivos": [
-   "2026-12-19/09h-reel.mp4"
-  ],
-  "aprovado": true,
-  "legenda": "Você trata as pessoas que ama com paciência e carinho. E a você mesma?\n\nOlhar para si com gentileza também é um jeito de se cuidar.\n\nSalve para lembrar disso no próximo espelho. #SejaVibelle"
- },
- {
-  "id": "2026-12-19-10h-story",
-  "quando": "2026-12-19T10:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-19/10h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-19-11h-feed",
-  "quando": "2026-12-19T11:00",
-  "tipo": "foto",
-  "arquivos": [
-   "2026-12-19/11h-foto.jpg"
-  ],
-  "aprovado": true,
-  "legenda": "Prazer não tem idade. O bem-estar íntimo acompanha a mulher em todas as fases da vida: muda, amadurece e continua sendo seu.\n\nVocê se sente mais à vontade consigo mesma agora do que há dez anos? Conta aqui nos comentários. #SejaVibelle"
- },
- {
-  "id": "2026-12-19-13h-feed",
-  "quando": "2026-12-19T13:00",
-  "tipo": "foto",
-  "arquivos": [
-   "2026-12-19/13h-foto.jpg"
-  ],
-  "aprovado": false,
-  "legenda": "Querida eu, você não precisa merecer o descanso. Não precisa terminar tudo nem provar nada para ninguém antes de parar.\n\nEnvie para a amiga que precisa ler isso. #SejaVibelle"
- },
- {
-  "id": "2026-12-19-14h-story",
-  "quando": "2026-12-19T14:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-19/14h-story.jpg"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-19-15h-feed",
-  "quando": "2026-12-19T15:00",
-  "tipo": "reel",
-  "arquivos": [
-   "2026-12-19/15h-reel.mp4"
-  ],
-  "aprovado": true,
-  "legenda": "Tem tecido que é carinho. A seda na pele, a camisola escolhida só para você, o toque leve de um tecido macio.\n\nO bem-estar também mora nos detalhes que ninguém vê.\n\nSalve e envie para a amiga que merece mais seda na vida. #SejaVibelle"
- },
- {
-  "id": "2026-12-19-16h-story",
-  "quando": "2026-12-19T16:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-19/16h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-19-17h-feed",
-  "quando": "2026-12-19T17:00",
-  "tipo": "carrossel",
-  "arquivos": [
-   "2026-12-19/17h-carrossel-1.jpg",
-   "2026-12-19/17h-carrossel-2.jpg",
-   "2026-12-19/17h-carrossel-3.jpg",
-   "2026-12-19/17h-carrossel-4.jpg",
-   "2026-12-19/17h-carrossel-5.jpg",
-   "2026-12-19/17h-carrossel-6.jpg",
-   "2026-12-19/17h-carrossel-7.jpg"
-  ],
-  "aprovado": false,
-  "legenda": "Ainda existe muito mito sobre o prazer feminino, e cada um deles afasta a mulher do próprio bem-estar.\n\nQual desses você já ouviu?\n\nSalve e envie para uma amiga. #SejaVibelle"
- },
- {
-  "id": "2026-12-19-18h-story",
-  "quando": "2026-12-19T18:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-19/18h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-19-18h-feed-manifesto",
-  "quando": "2026-12-19T18:00",
-  "tipo": "carrossel",
-  "arquivos": [
-   "2026-12-19/18h-manifesto-1.jpg",
-   "2026-12-19/18h-manifesto-2.jpg",
-   "2026-12-19/18h-manifesto-3.jpg",
-   "2026-12-19/18h-manifesto-4.jpg",
-   "2026-12-19/18h-manifesto-5.jpg",
-   "2026-12-19/18h-manifesto-6.jpg",
-   "2026-12-19/18h-manifesto-7.jpg",
-   "2026-12-19/18h-manifesto-8.jpg"
-  ],
-  "aprovado": true,
-  "legenda": "Você cuida de tanta coisa. De tantas pessoas.\nMas quando foi a última vez que cuidou de si?\n\nA Vibelle nasceu para lembrar que você também merece sentir, descobrir e viver sua intimidade com liberdade.\n\nSem pressa. Sem vulgaridade. Sem culpa.\n\nSe esta conversa fez sentido para você, comente DESCOBRIR — queremos saber quem mais está nessa descoberta. ✨\n\nSalve para voltar quando precisar, e envie para uma mulher que merece ler isso hoje.\n\nSiga @sejavibelle e entre na lista VIP do lançamento pelo link da bio.\n\n#SejaVibelle"
- },
- {
-  "id": "2026-12-19-20h-story",
-  "quando": "2026-12-19T20:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-19/20h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-19-19h-feed",
-  "quando": "2026-12-19T21:00",
-  "tipo": "reel",
-  "arquivos": [
-   "2026-12-19/19h-reel.mp4"
-  ],
-  "aprovado": true,
-  "legenda": "Lençol limpo, andar descalça, a luz do fim do dia, um vestido leve, silêncio. Os melhores luxos não custam nada.\n\nQual é o seu? Conta aqui nos comentários. #SejaVibelle"
- },
- {
-  "id": "2026-12-19-21h-feed",
-  "quando": "2026-12-19T21:00",
-  "tipo": "reel",
-  "arquivos": [
-   "2026-12-19/21h-reel.mp4"
-  ],
-  "aprovado": false,
-  "legenda": "A noite fica mais bonita quando você está nela.\n\nUma taça, a vista, a música baixa e nenhuma pressa de ir a lugar nenhum.\n\nSiga @sejavibelle para ter mais noites assim no seu feed. #SejaVibelle"
- },
- {
-  "id": "2026-12-20-08h-story",
-  "quando": "2026-12-20T08:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-20/08h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-20-10h-story",
-  "quando": "2026-12-20T10:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-20/10h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-20-11h-feed",
-  "quando": "2026-12-20T11:00",
-  "tipo": "carrossel",
-  "arquivos": [
-   "2026-12-20/11h-carrossel-1.jpg",
-   "2026-12-20/11h-carrossel-2.jpg",
-   "2026-12-20/11h-carrossel-3.jpg",
-   "2026-12-20/11h-carrossel-4.jpg",
-   "2026-12-20/11h-carrossel-5.jpg",
-   "2026-12-20/11h-carrossel-6.jpg"
-  ],
-  "aprovado": true,
-  "legenda": "Prazer não é só sensação: é também química do bem-estar. Dopamina, ocitocina e endorfina trabalham juntas para acalmar, aliviar e melhorar o sono.\n\nQual desses efeitos você já percebeu em você?\n\nSalve para consultar depois. #SejaVibelle"
- },
- {
-  "id": "2026-12-20-14h-story",
-  "quando": "2026-12-20T14:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-20/14h-story.jpg"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-20-15h-feed",
-  "quando": "2026-12-20T15:00",
-  "tipo": "reel",
-  "arquivos": [
-   "2026-12-20/15h-reel.mp4"
-  ],
-  "aprovado": true,
-  "legenda": "Liberdade também é sair sem precisar explicar para onde. Janela aberta, a estrada na frente e a música que você escolheu.\n\nEnvie para a amiga que merece um dia assim. #SejaVibelle"
- },
- {
-  "id": "2026-12-20-16h-story",
-  "quando": "2026-12-20T16:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-20/16h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-20-18h-story",
-  "quando": "2026-12-20T18:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-20/18h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-20-19h-feed",
-  "quando": "2026-12-20T19:00",
-  "tipo": "foto",
-  "arquivos": [
-   "2026-12-20/19h-foto.jpg"
-  ],
-  "aprovado": true,
-  "legenda": "Tem coisas sobre você que nenhum livro, nenhuma escola e nenhuma conversa ensinou. Você descobriu sozinha, no seu tempo.\n\nO que foi? Conta aqui nos comentários. #SejaVibelle"
- },
- {
-  "id": "2026-12-20-20h-story",
-  "quando": "2026-12-20T20:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-20/20h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-21-08h-story",
-  "quando": "2026-12-21T08:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-21/08h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-21-10h-story",
-  "quando": "2026-12-21T10:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-21/10h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-21-10h-feed",
-  "quando": "2026-12-21T10:00",
-  "tipo": "carrossel",
-  "arquivos": [
-   "2026-12-21/10h-carrossel-1.jpg",
-   "2026-12-21/10h-carrossel-2.jpg",
-   "2026-12-21/10h-carrossel-3.jpg",
-   "2026-12-21/10h-carrossel-4.jpg",
-   "2026-12-21/10h-carrossel-5.jpg",
-   "2026-12-21/10h-carrossel-6.jpg",
-   "2026-12-21/10h-carrossel-7.jpg",
-   "2026-12-21/10h-carrossel-8.jpg"
-  ],
-  "aprovado": true,
-  "legenda": "Seu desejo não sumiu.\n\nÀs vezes ele só está esperando um estímulo: uma história, um cheiro, uma luz mais baixa, um toque sem pressa, um olhar para você mesma.\n\nNem toda mulher sente desejo do nada. Para muitas, ele nasce da imaginação, da pele e do tempo que ela se permite ter.\n\nHoje, escolha um estímulo só. Sem culpa. Sem pressa. Sem precisar dar conta de tudo.\n\nComente DESPERTAR que eu te envio 3 leituras curtas para começar.\nSalve este post para voltar nele quando a rotina tentar te apagar.\n\nVibelle. A liberdade de sentir.\nSiga @sejavibelle para lembrar, toda semana, que você também merece sentir.\n\n#SejaVibelle #BemEstarIntimoFeminino #AutoconhecimentoFeminino #LiberdadeDeSentir"
- },
- {
-  "id": "2026-12-21-13h-feed",
-  "quando": "2026-12-21T13:00",
-  "tipo": "reel",
-  "arquivos": [
-   "2026-12-21/13h-reel.mp4"
-  ],
-  "aprovado": true,
-  "legenda": "Tem respostas sobre você que ninguém pode dar no seu lugar.\n\nQual dessas você não soube responder? Conta aqui nos comentários. #SejaVibelle"
- },
- {
-  "id": "2026-12-21-14h-story",
-  "quando": "2026-12-21T14:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-21/14h-story.jpg"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-21-16h-story",
-  "quando": "2026-12-21T16:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-21/16h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-21-17h-feed",
-  "quando": "2026-12-21T17:00",
-  "tipo": "foto",
-  "arquivos": [
-   "2026-12-21/17h-foto.jpg"
-  ],
-  "aprovado": true,
-  "legenda": "A Vibelle nasceu para falar de bem-estar íntimo feminino do jeito que ele merece: com cuidado, informação e sem tabu. Aqui, a conversa é sobre você e sobre a sua liberdade de sentir.\n\nSe isso faz sentido para você, siga @sejavibelle e entre na Lista VIP pelo link da bio. #SejaVibelle"
- },
- {
-  "id": "2026-12-21-18h-story",
-  "quando": "2026-12-21T18:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-21/18h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-21-20h-story",
-  "quando": "2026-12-21T20:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-21/20h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-21-20h-feed",
-  "quando": "2026-12-21T20:00",
-  "tipo": "reel",
-  "arquivos": [
-   "2026-12-21/20h-reel.mp4"
-  ],
-  "aprovado": true,
-  "legenda": "Um creme sem pressa, a roupa que você gosta, um café antes de sair. Num dia comum, sem ocasião especial.\n\nNão para alguém notar. Para você se notar.\n\nQuando foi a última vez que você se arrumou só para você? Conta aqui nos comentários. #SejaVibelle"
- },
- {
-  "id": "2026-12-22-08h-story",
-  "quando": "2026-12-22T08:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-22/08h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-22-10h-story",
-  "quando": "2026-12-22T10:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-22/10h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-22-10h-feed",
-  "quando": "2026-12-22T10:00",
-  "tipo": "carrossel",
-  "arquivos": [
-   "2026-12-22/10h-carrossel-1.jpg",
-   "2026-12-22/10h-carrossel-2.jpg",
-   "2026-12-22/10h-carrossel-3.jpg",
-   "2026-12-22/10h-carrossel-4.jpg",
-   "2026-12-22/10h-carrossel-5.jpg",
-   "2026-12-22/10h-carrossel-6.jpg",
-   "2026-12-22/10h-carrossel-7.jpg",
-   "2026-12-22/10h-carrossel-8.jpg"
-  ],
-  "aprovado": true,
-  "legenda": "O desejo não é uma linha reta. Ao longo do mês ele muda de ritmo, acompanhando os hormônios, e isso é natural.\n\nCada mulher sente de um jeito, e quem usa anticoncepcional hormonal pode perceber menos essas fases. O convite é observar o seu.\n\nEm qual fase você mais se reconhece? Conta aqui nos comentários e salve para observar no próximo mês. #SejaVibelle"
- },
- {
-  "id": "2026-12-22-13h-feed",
-  "quando": "2026-12-22T13:00",
-  "tipo": "reel",
-  "arquivos": [
-   "2026-12-22/13h-reel.mp4"
-  ],
-  "aprovado": true,
-  "legenda": "Tem dia que pesa: cobrança, pressa, gente pedindo coisa o tempo todo. Ele não precisa entrar com você.\n\nTirar o anel, acender uma luz baixa, encher a banheira. Pequenos gestos que dizem: agora é comigo.\n\nEnvie para a amiga que precisa deixar o dia do lado de fora. #SejaVibelle"
- },
- {
-  "id": "2026-12-22-14h-story",
-  "quando": "2026-12-22T14:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-22/14h-story.jpg"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-22-16h-story",
-  "quando": "2026-12-22T16:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-22/16h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-22-17h-feed",
-  "quando": "2026-12-22T17:00",
-  "tipo": "foto",
-  "arquivos": [
-   "2026-12-22/17h-foto.jpg"
-  ],
-  "aprovado": true,
-  "legenda": "Não o que você deveria sentir. Nem o que esperam de você. O que você gostaria de sentir mais vezes.\n\nResponda com uma palavra aqui nos comentários. A gente lê todas. #SejaVibelle"
- },
- {
-  "id": "2026-12-22-18h-story",
-  "quando": "2026-12-22T18:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-22/18h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-22-20h-story",
-  "quando": "2026-12-22T20:00",
-  "tipo": "story",
-  "arquivos": [
-   "2026-12-22/20h-story.mp4"
-  ],
-  "aprovado": true
- },
- {
-  "id": "2026-12-22-20h-feed",
-  "quando": "2026-12-22T20:00",
-  "tipo": "reel",
-  "arquivos": [
-   "2026-12-22/20h-reel.mp4"
-  ],
-  "aprovado": true,
-  "legenda": "Uma luz baixa, um caderno, uma página só sua. O que você deseja, o que te faz bem, o que ainda quer descobrir.\n\nNinguém vai ler. É exatamente por isso que vale.\n\nSalve para lembrar de escrever para você esta semana. #SejaVibelle"
- }
+  {
+    "id": "2026-12-08-08h-story",
+    "quando": "2026-12-08T08:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-08/08h-story.jpg"
+    ],
+    "aprovado": false
+  },
+  {
+    "id": "2026-12-08-10h-story",
+    "quando": "2026-12-08T10:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-08/10h-story.jpg"
+    ],
+    "aprovado": false
+  },
+  {
+    "id": "2026-12-08-11h-feed",
+    "quando": "2026-12-08T13:00",
+    "tipo": "foto",
+    "arquivos": [
+      "2026-12-08/11h-espelho.jpg"
+    ],
+    "legenda": "Você se olha todo dia. Mas quando foi a última vez que se viu de verdade?\n\n#SejaVibelle",
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-08-13h-story",
+    "quando": "2026-12-08T13:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-08/13h-story.jpg"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-08-14h-feed",
+    "quando": "2026-12-08T14:00",
+    "tipo": "carrossel",
+    "arquivos": [
+      "2026-12-08/14h-carrossel-1.jpg",
+      "2026-12-08/14h-carrossel-2.jpg",
+      "2026-12-08/14h-carrossel-3.jpg",
+      "2026-12-08/14h-carrossel-4.jpg",
+      "2026-12-08/14h-carrossel-5.jpg",
+      "2026-12-08/14h-carrossel-6.jpg",
+      "2026-12-08/14h-carrossel-7.jpg"
+    ],
+    "legenda": "Quantos desses você marcou? Salva para lembrar no fim de semana.\n\n#SejaVibelle",
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-08-15h-story",
+    "quando": "2026-12-08T15:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-08/15h-story.jpg"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-08-17h-feed",
+    "quando": "2026-12-08T17:00",
+    "tipo": "foto",
+    "arquivos": [
+      "2026-12-08/17h-vela.jpg"
+    ],
+    "legenda": "Uma vela acesa já muda o clima da noite. Qual é o seu pequeno ritual?\n\n#SejaVibelle",
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-08-18h-story",
+    "quando": "2026-12-08T18:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-08/18h-story.jpg"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-08-20h-story",
+    "quando": "2026-12-08T20:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-08/20h-story.jpg"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-08-21h-feed",
+    "quando": "2026-12-08T21:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-08/21h-reel.mp4"
+    ],
+    "legenda": "Assiste de novo quando a luz baixar hoje.\n\n#SejaVibelle",
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-09-08h-story",
+    "quando": "2026-12-09T08:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-09/08h-story.jpg"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-09-10h-story",
+    "quando": "2026-12-09T10:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-09/10h-story-video.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-09-11h-feed",
+    "quando": "2026-12-09T11:00",
+    "tipo": "foto",
+    "arquivos": [
+      "2026-12-09/11h-banheira.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "Porta fechada, água quente, celular longe. O que mais entra no seu ritual perfeito?\n\n#SejaVibelle"
+  },
+  {
+    "id": "2026-12-09-13h-story",
+    "quando": "2026-12-09T13:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-09/13h-story.jpg"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-09-14h-feed",
+    "quando": "2026-12-09T14:00",
+    "tipo": "carrossel",
+    "arquivos": [
+      "2026-12-09/14h-carrossel-1.jpg",
+      "2026-12-09/14h-carrossel-2.jpg",
+      "2026-12-09/14h-carrossel-3.jpg",
+      "2026-12-09/14h-carrossel-4.jpg",
+      "2026-12-09/14h-carrossel-5.jpg",
+      "2026-12-09/14h-carrossel-6.jpg",
+      "2026-12-09/14h-carrossel-7.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "Qual desses você ainda não faz? Salva para testar.\n\n#SejaVibelle"
+  },
+  {
+    "id": "2026-12-09-15h-story",
+    "quando": "2026-12-09T15:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-09/15h-story-video.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-09-17h-feed",
+    "quando": "2026-12-09T17:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-09/17h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Tem coisas que você não precisa contar para ninguém. Só viver.\n\n#SejaVibelle"
+  },
+  {
+    "id": "2026-12-09-18h-story",
+    "quando": "2026-12-09T18:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-09/18h-story.jpg"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-09-20h-story",
+    "quando": "2026-12-09T20:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-09/20h-story.jpg"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-09-21h-feed",
+    "quando": "2026-12-09T21:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-09/21h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Qual é o seu pequeno prazer da noite? Conta aqui.\n\n#SejaVibelle"
+  },
+  {
+    "id": "2026-12-10-08h-story",
+    "quando": "2026-12-10T08:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-10/08h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-10-09h-feed",
+    "quando": "2026-12-10T09:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-10/09h-reel-anuncio.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "O que você faz quando ninguém está olhando?\n\n#SejaVibelle"
+  },
+  {
+    "id": "2026-12-10-10h-story",
+    "quando": "2026-12-10T10:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-10/10h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-10-11h-feed",
+    "quando": "2026-12-10T11:00",
+    "tipo": "foto",
+    "arquivos": [
+      "2026-12-10/11h-foto.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "Qual é o seu ritual sem plateia?\n\n#SejaVibelle"
+  },
+  {
+    "id": "2026-12-10-14h-story",
+    "quando": "2026-12-10T14:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-10/14h-story-foto.jpg"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-10-15h-feed",
+    "quando": "2026-12-10T15:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-10/15h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Para quem você se arruma? Conta aqui.\n\n#SejaVibelle"
+  },
+  {
+    "id": "2026-12-10-16h-story",
+    "quando": "2026-12-10T16:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-10/16h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-10-17h-feed",
+    "quando": "2026-12-10T17:00",
+    "tipo": "carrossel",
+    "arquivos": [
+      "2026-12-10/17h-carrossel-1.jpg",
+      "2026-12-10/17h-carrossel-2.jpg",
+      "2026-12-10/17h-carrossel-3.jpg",
+      "2026-12-10/17h-carrossel-4.jpg",
+      "2026-12-10/17h-carrossel-5.jpg",
+      "2026-12-10/17h-carrossel-6.jpg",
+      "2026-12-10/17h-carrossel-7.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "Qual desses você vai fazer primeiro? Salva para lembrar.\n\n#SejaVibelle"
+  },
+  {
+    "id": "2026-12-10-18h-story",
+    "quando": "2026-12-10T18:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-10/18h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-10-20h-story",
+    "quando": "2026-12-10T20:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-10/20h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-10-21h-feed",
+    "quando": "2026-12-10T21:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-10/21h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Com quem foi o seu melhor encontro? Conta aqui.\n\n#SejaVibelle"
+  },
+  {
+    "id": "2026-12-11-08h-story",
+    "quando": "2026-12-11T08:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-11/08h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-11-09h-feed",
+    "quando": "2026-12-11T09:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-11/09h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Qual pequeno prazer abre o seu dia? Conta aqui.\n\n#SejaVibelle"
+  },
+  {
+    "id": "2026-12-11-10h-story",
+    "quando": "2026-12-11T10:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-11/10h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-11-11h-feed",
+    "quando": "2026-12-11T11:00",
+    "tipo": "foto",
+    "arquivos": [
+      "2026-12-11/11h-foto.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "Qual é a sua pausa favorita no meio do dia? Conta aqui.\n\n#SejaVibelle"
+  },
+  {
+    "id": "2026-12-11-15h-feed",
+    "quando": "2026-12-11T15:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-11/15h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Complete aqui: acho chique a mulher que…\n\nE envie para aquela amiga que é assim.\n\n#SejaVibelle"
+  },
+  {
+    "id": "2026-12-11-16h-story",
+    "quando": "2026-12-11T16:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-11/16h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-11-17h-feed",
+    "quando": "2026-12-11T17:00",
+    "tipo": "carrossel",
+    "arquivos": [
+      "2026-12-11/17h-carrossel-1.jpg",
+      "2026-12-11/17h-carrossel-2.jpg",
+      "2026-12-11/17h-carrossel-3.jpg",
+      "2026-12-11/17h-carrossel-4.jpg",
+      "2026-12-11/17h-carrossel-5.jpg",
+      "2026-12-11/17h-carrossel-6.jpg",
+      "2026-12-11/17h-carrossel-7.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "Qual desses encontros você marca primeiro? Salva para lembrar.\n\n#SejaVibelle"
+  },
+  {
+    "id": "2026-12-11-18h-story",
+    "quando": "2026-12-11T18:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-11/18h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-11-20h-story",
+    "quando": "2026-12-11T20:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-11/20h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-11-21h-feed",
+    "quando": "2026-12-11T21:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-11/21h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Envie para a amiga que precisa ler isso.\n\n#SejaVibelle"
+  },
+  {
+    "id": "2026-12-17-08h-story",
+    "quando": "2026-12-17T08:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-17/08h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-17-09h-feed",
+    "quando": "2026-12-17T09:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-17/09h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Tem manhã que é só sua.\n\nSem pressa, sem tela, sem ninguém pedindo nada. Só você, o café e o tempo que você decidiu guardar para si.\n\nSalve para lembrar disso na próxima manhã corrida. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-17-10h-story",
+    "quando": "2026-12-17T10:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-17/10h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-17-11h-feed",
+    "quando": "2026-12-17T11:00",
+    "tipo": "foto",
+    "arquivos": [
+      "2026-12-17/11h-foto.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "Não precisa ser grande. Uma música alta, um banho demorado, um doce no meio da tarde.\n\nQuando foi a última vez que você fez algo só porque te dá prazer?\n\nConta nos comentários. A gente lê todas. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-17-13h-feed",
+    "quando": "2026-12-17T13:00",
+    "tipo": "foto",
+    "arquivos": [
+      "2026-12-17/13h-foto.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "No meio do dia, um minuto só seu já muda tudo.\n\nFeche os olhos, respire e não peça desculpa por isso.\n\nSalve este post para lembrar quando o dia apertar. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-17-14h-story",
+    "quando": "2026-12-17T14:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-17/14h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-17-15h-feed",
+    "quando": "2026-12-17T15:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-17/15h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Tem mulher que já entendeu.\n\nEla fecha o computador, enche a banheira, coloca a música dela e se dá um tempo. Sem culpa e sem esperar ninguém.\n\nEnvie para a amiga que é assim. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-17-16h-story",
+    "quando": "2026-12-17T16:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-17/16h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-17-17h-feed",
+    "quando": "2026-12-17T17:00",
+    "tipo": "carrossel",
+    "arquivos": [
+      "2026-12-17/17h-carrossel-1.jpg",
+      "2026-12-17/17h-carrossel-2.jpg",
+      "2026-12-17/17h-carrossel-3.jpg",
+      "2026-12-17/17h-carrossel-4.jpg",
+      "2026-12-17/17h-carrossel-5.jpg",
+      "2026-12-17/17h-carrossel-6.jpg",
+      "2026-12-17/17h-carrossel-7.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "Bem-estar não é luxo. É cuidado, e a ciência já explica: sono, movimento, pausa, toque e respiração fazem diferença no humor e no estresse.\n\nQual desses você já faz?\n\nSalve e envie para uma amiga. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-17-18h-story",
+    "quando": "2026-12-17T18:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-17/18h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-17-19h-feed",
+    "quando": "2026-12-17T19:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-17/19h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Já fez isso? Se arrumar, escolher o lugar e jantar sozinha, sem pressa e sem explicar nada a ninguém.\n\nÀs vezes a melhor companhia é a sua.\n\nCompartilhe nos seus Stories se você também é dessas. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-17-20h-story",
+    "quando": "2026-12-17T20:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-17/20h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-17-21h-feed",
+    "quando": "2026-12-17T21:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-17/21h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Nem toda noite precisa de plano.\n\nUm livro, o lençol macio, a luz baixa e um tempo só seu antes de dormir.\n\nSiga @sejavibelle para ter mais momentos assim no seu feed. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-18-08h-story",
+    "quando": "2026-12-18T08:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-18/08h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-18-09h-feed",
+    "quando": "2026-12-18T09:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-18/09h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Cuidar de si sem pressa é um carinho que a gente esquece de se dar.\n\nUm creme que você escolheu, as mãos devagar, a luz entrando pela janela. O toque também é cuidado, e começa em você.\n\nSalve para lembrar de se dar esse tempo. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-18-10h-story",
+    "quando": "2026-12-18T10:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-18/10h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-18-11h-feed",
+    "quando": "2026-12-18T11:00",
+    "tipo": "foto",
+    "arquivos": [
+      "2026-12-18/11h-foto.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "Ninguém nasce sabendo do que gosta. Vale para o café, para a música e também para o prazer.\n\nSe conhecer é prática: prestar atenção, experimentar com curiosidade e sem pressa, perceber o que te faz bem.\n\nO que você descobriu sobre si mesma este ano? Conta aqui nos comentários. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-18-13h-feed",
+    "quando": "2026-12-18T13:00",
+    "tipo": "foto",
+    "arquivos": [
+      "2026-12-18/13h-foto.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "Acho chique a mulher que sabe o que gosta. Que escolhe o vinho, a música e o próprio ritmo sem pedir licença.\n\nEnvie para a amiga que é exatamente assim. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-18-14h-story",
+    "quando": "2026-12-18T14:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-18/14h-story.jpg"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-18-15h-feed",
+    "quando": "2026-12-18T15:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-18/15h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "O que a gente veste por baixo é um segredo só nosso.\n\nA lingerie bonita num dia comum não é para ninguém ver. É para você se sentir bem na própria pele, e o bem-estar íntimo começa exatamente aí.\n\nSalve e envie para a amiga que guarda a lingerie para depois. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-18-16h-story",
+    "quando": "2026-12-18T16:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-18/16h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-18-17h-feed",
+    "quando": "2026-12-18T17:00",
+    "tipo": "carrossel",
+    "arquivos": [
+      "2026-12-18/17h-carrossel-1.jpg",
+      "2026-12-18/17h-carrossel-2.jpg",
+      "2026-12-18/17h-carrossel-3.jpg",
+      "2026-12-18/17h-carrossel-4.jpg",
+      "2026-12-18/17h-carrossel-5.jpg",
+      "2026-12-18/17h-carrossel-6.jpg",
+      "2026-12-18/17h-carrossel-7.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "O bem-estar íntimo feminino também é ciência. Prazer, descanso e autoconhecimento fazem bem ao humor, ao sono e à forma como você se sente.\n\nQual desses você não sabia?\n\nSalve para ler de novo e envie para uma amiga. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-18-18h-story",
+    "quando": "2026-12-18T18:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-18/18h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-18-19h-feed",
+    "quando": "2026-12-18T19:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-18/19h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Cinema, uma exposição, uma viagem, o mar, um hotel bonito. Tem coisa que fica ainda melhor quando é só sua.\n\nQual dessas você já fez sozinha? Conta aqui nos comentários. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-18-20h-story",
+    "quando": "2026-12-18T20:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-18/20h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-18-21h-feed",
+    "quando": "2026-12-18T21:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-18/21h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Algumas noites pedem só você.\n\nUm banho demorado, as velas acesas, a pele macia e o lençol limpo esperando. Sem pressa e sem plateia.\n\nSiga @sejavibelle para ter mais noites assim no seu feed. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-19-08h-story",
+    "quando": "2026-12-19T08:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-19/08h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-19-09h-feed",
+    "quando": "2026-12-19T09:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-19/09h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Você trata as pessoas que ama com paciência e carinho. E a você mesma?\n\nOlhar para si com gentileza também é um jeito de se cuidar.\n\nSalve para lembrar disso no próximo espelho. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-19-10h-story",
+    "quando": "2026-12-19T10:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-19/10h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-19-11h-feed",
+    "quando": "2026-12-19T11:00",
+    "tipo": "foto",
+    "arquivos": [
+      "2026-12-19/11h-foto.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "Prazer não tem idade. O bem-estar íntimo acompanha a mulher em todas as fases da vida: muda, amadurece e continua sendo seu.\n\nVocê se sente mais à vontade consigo mesma agora do que há dez anos? Conta aqui nos comentários. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-19-13h-feed",
+    "quando": "2026-12-19T13:00",
+    "tipo": "foto",
+    "arquivos": [
+      "2026-12-19/13h-foto.jpg"
+    ],
+    "aprovado": false,
+    "legenda": "Querida eu, você não precisa merecer o descanso. Não precisa terminar tudo nem provar nada para ninguém antes de parar.\n\nEnvie para a amiga que precisa ler isso. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-19-14h-story",
+    "quando": "2026-12-19T14:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-19/14h-story.jpg"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-19-15h-feed",
+    "quando": "2026-12-19T15:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-19/15h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Tem tecido que é carinho. A seda na pele, a camisola escolhida só para você, o toque leve de um tecido macio.\n\nO bem-estar também mora nos detalhes que ninguém vê.\n\nSalve e envie para a amiga que merece mais seda na vida. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-19-16h-story",
+    "quando": "2026-12-19T16:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-19/16h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-19-17h-feed",
+    "quando": "2026-12-19T17:00",
+    "tipo": "carrossel",
+    "arquivos": [
+      "2026-12-19/17h-carrossel-1.jpg",
+      "2026-12-19/17h-carrossel-2.jpg",
+      "2026-12-19/17h-carrossel-3.jpg",
+      "2026-12-19/17h-carrossel-4.jpg",
+      "2026-12-19/17h-carrossel-5.jpg",
+      "2026-12-19/17h-carrossel-6.jpg",
+      "2026-12-19/17h-carrossel-7.jpg"
+    ],
+    "aprovado": false,
+    "legenda": "Ainda existe muito mito sobre o prazer feminino, e cada um deles afasta a mulher do próprio bem-estar.\n\nQual desses você já ouviu?\n\nSalve e envie para uma amiga. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-19-18h-story",
+    "quando": "2026-12-19T18:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-19/18h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-19-18h-feed-manifesto",
+    "quando": "2026-12-19T18:00",
+    "tipo": "carrossel",
+    "arquivos": [
+      "2026-12-19/18h-manifesto-1.jpg",
+      "2026-12-19/18h-manifesto-2.jpg",
+      "2026-12-19/18h-manifesto-3.jpg",
+      "2026-12-19/18h-manifesto-4.jpg",
+      "2026-12-19/18h-manifesto-5.jpg",
+      "2026-12-19/18h-manifesto-6.jpg",
+      "2026-12-19/18h-manifesto-7.jpg",
+      "2026-12-19/18h-manifesto-8.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "Você cuida de tanta coisa. De tantas pessoas.\nMas quando foi a última vez que cuidou de si?\n\nA Vibelle nasceu para lembrar que você também merece sentir, descobrir e viver sua intimidade com liberdade.\n\nSem pressa. Sem vulgaridade. Sem culpa.\n\nSe esta conversa fez sentido para você, comente DESCOBRIR — queremos saber quem mais está nessa descoberta. ✨\n\nSalve para voltar quando precisar, e envie para uma mulher que merece ler isso hoje.\n\nSiga @sejavibelle e entre na lista VIP do lançamento pelo link da bio.\n\n#SejaVibelle"
+  },
+  {
+    "id": "2026-12-19-20h-story",
+    "quando": "2026-12-19T20:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-19/20h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-19-19h-feed",
+    "quando": "2026-12-19T21:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-19/19h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Lençol limpo, andar descalça, a luz do fim do dia, um vestido leve, silêncio. Os melhores luxos não custam nada.\n\nQual é o seu? Conta aqui nos comentários. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-19-21h-feed",
+    "quando": "2026-12-19T21:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-19/21h-reel.mp4"
+    ],
+    "aprovado": false,
+    "legenda": "A noite fica mais bonita quando você está nela.\n\nUma taça, a vista, a música baixa e nenhuma pressa de ir a lugar nenhum.\n\nSiga @sejavibelle para ter mais noites assim no seu feed. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-20-08h-story",
+    "quando": "2026-12-20T08:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-20/08h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-20-10h-story",
+    "quando": "2026-12-20T10:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-20/10h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-20-11h-feed",
+    "quando": "2026-12-20T11:00",
+    "tipo": "carrossel",
+    "arquivos": [
+      "2026-12-20/11h-carrossel-1.jpg",
+      "2026-12-20/11h-carrossel-2.jpg",
+      "2026-12-20/11h-carrossel-3.jpg",
+      "2026-12-20/11h-carrossel-4.jpg",
+      "2026-12-20/11h-carrossel-5.jpg",
+      "2026-12-20/11h-carrossel-6.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "Prazer não é só sensação: é também química do bem-estar. Dopamina, ocitocina e endorfina trabalham juntas para acalmar, aliviar e melhorar o sono.\n\nQual desses efeitos você já percebeu em você?\n\nSalve para consultar depois. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-20-14h-story",
+    "quando": "2026-12-20T14:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-20/14h-story.jpg"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-20-15h-feed",
+    "quando": "2026-12-20T15:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-20/15h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Liberdade também é sair sem precisar explicar para onde. Janela aberta, a estrada na frente e a música que você escolheu.\n\nEnvie para a amiga que merece um dia assim. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-20-16h-story",
+    "quando": "2026-12-20T16:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-20/16h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-20-18h-story",
+    "quando": "2026-12-20T18:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-20/18h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-20-19h-feed",
+    "quando": "2026-12-20T19:00",
+    "tipo": "foto",
+    "arquivos": [
+      "2026-12-20/19h-foto.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "Tem coisas sobre você que nenhum livro, nenhuma escola e nenhuma conversa ensinou. Você descobriu sozinha, no seu tempo.\n\nO que foi? Conta aqui nos comentários. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-20-20h-story",
+    "quando": "2026-12-20T20:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-20/20h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-21-08h-story",
+    "quando": "2026-12-21T08:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-21/08h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-21-10h-story",
+    "quando": "2026-12-21T10:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-21/10h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-21-10h-feed",
+    "quando": "2026-12-21T10:00",
+    "tipo": "carrossel",
+    "arquivos": [
+      "2026-12-21/10h-carrossel-1.jpg",
+      "2026-12-21/10h-carrossel-2.jpg",
+      "2026-12-21/10h-carrossel-3.jpg",
+      "2026-12-21/10h-carrossel-4.jpg",
+      "2026-12-21/10h-carrossel-5.jpg",
+      "2026-12-21/10h-carrossel-6.jpg",
+      "2026-12-21/10h-carrossel-7.jpg",
+      "2026-12-21/10h-carrossel-8.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "Seu desejo não sumiu.\n\nÀs vezes ele só está esperando um estímulo: uma história, um cheiro, uma luz mais baixa, um toque sem pressa, um olhar para você mesma.\n\nNem toda mulher sente desejo do nada. Para muitas, ele nasce da imaginação, da pele e do tempo que ela se permite ter.\n\nHoje, escolha um estímulo só. Sem culpa. Sem pressa. Sem precisar dar conta de tudo.\n\nComente DESPERTAR que eu te envio 3 leituras curtas para começar.\nSalve este post para voltar nele quando a rotina tentar te apagar.\n\nVibelle. A liberdade de sentir.\nSiga @sejavibelle para lembrar, toda semana, que você também merece sentir.\n\n#SejaVibelle #BemEstarIntimoFeminino #AutoconhecimentoFeminino #LiberdadeDeSentir"
+  },
+  {
+    "id": "2026-12-21-13h-feed",
+    "quando": "2026-12-21T13:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-21/13h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Tem respostas sobre você que ninguém pode dar no seu lugar.\n\nQual dessas você não soube responder? Conta aqui nos comentários. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-21-14h-story",
+    "quando": "2026-12-21T14:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-21/14h-story.jpg"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-21-16h-story",
+    "quando": "2026-12-21T16:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-21/16h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-21-17h-feed",
+    "quando": "2026-12-21T17:00",
+    "tipo": "foto",
+    "arquivos": [
+      "2026-12-21/17h-foto.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "A Vibelle nasceu para falar de bem-estar íntimo feminino do jeito que ele merece: com cuidado, informação e sem tabu. Aqui, a conversa é sobre você e sobre a sua liberdade de sentir.\n\nSe isso faz sentido para você, siga @sejavibelle e entre na Lista VIP pelo link da bio. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-21-18h-story",
+    "quando": "2026-12-21T18:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-21/18h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-21-20h-story",
+    "quando": "2026-12-21T20:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-21/20h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-21-20h-feed",
+    "quando": "2026-12-21T20:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-21/20h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Um creme sem pressa, a roupa que você gosta, um café antes de sair. Num dia comum, sem ocasião especial.\n\nNão para alguém notar. Para você se notar.\n\nQuando foi a última vez que você se arrumou só para você? Conta aqui nos comentários. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-22-08h-story",
+    "quando": "2026-12-22T08:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-22/08h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-22-10h-story",
+    "quando": "2026-12-22T10:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-22/10h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-22-10h-feed",
+    "quando": "2026-12-22T10:00",
+    "tipo": "carrossel",
+    "arquivos": [
+      "2026-12-22/10h-carrossel-1.jpg",
+      "2026-12-22/10h-carrossel-2.jpg",
+      "2026-12-22/10h-carrossel-3.jpg",
+      "2026-12-22/10h-carrossel-4.jpg",
+      "2026-12-22/10h-carrossel-5.jpg",
+      "2026-12-22/10h-carrossel-6.jpg",
+      "2026-12-22/10h-carrossel-7.jpg",
+      "2026-12-22/10h-carrossel-8.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "O desejo não é uma linha reta. Ao longo do mês ele muda de ritmo, acompanhando os hormônios, e isso é natural.\n\nCada mulher sente de um jeito, e quem usa anticoncepcional hormonal pode perceber menos essas fases. O convite é observar o seu.\n\nEm qual fase você mais se reconhece? Conta aqui nos comentários e salve para observar no próximo mês. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-22-13h-feed",
+    "quando": "2026-12-22T13:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-22/13h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Tem dia que pesa: cobrança, pressa, gente pedindo coisa o tempo todo. Ele não precisa entrar com você.\n\nTirar o anel, acender uma luz baixa, encher a banheira. Pequenos gestos que dizem: agora é comigo.\n\nEnvie para a amiga que precisa deixar o dia do lado de fora. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-22-14h-story",
+    "quando": "2026-12-22T14:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-22/14h-story.jpg"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-22-16h-story",
+    "quando": "2026-12-22T16:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-22/16h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-22-17h-feed",
+    "quando": "2026-12-22T17:00",
+    "tipo": "foto",
+    "arquivos": [
+      "2026-12-22/17h-foto.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "Não o que você deveria sentir. Nem o que esperam de você. O que você gostaria de sentir mais vezes.\n\nResponda com uma palavra aqui nos comentários. A gente lê todas. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-22-18h-story",
+    "quando": "2026-12-22T18:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-22/18h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-22-20h-story",
+    "quando": "2026-12-22T20:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-22/20h-story.mp4"
+    ],
+    "aprovado": true
+  },
+  {
+    "id": "2026-12-22-20h-feed",
+    "quando": "2026-12-22T20:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-22/20h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Uma luz baixa, um caderno, uma página só sua. O que você deseja, o que te faz bem, o que ainda quer descobrir.\n\nNinguém vai ler. É exatamente por isso que vale.\n\nSalve para lembrar de escrever para você esta semana. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-23-16h-story",
+    "quando": "2026-12-23T16:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-23/16h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-23-17h-feed",
+    "quando": "2026-12-23T17:00",
+    "tipo": "foto",
+    "arquivos": [
+      "2026-12-23/17h-foto.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "Não porque alguém pediu. Não porque era o certo. Só porque você quis.\n\nConta aqui nos comentários: qual foi a última vez? #SejaVibelle"
+  },
+  {
+    "id": "2026-12-23-18h-story",
+    "quando": "2026-12-23T18:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-23/18h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-23-20h-story",
+    "quando": "2026-12-23T20:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-23/20h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-23-20h-feed",
+    "quando": "2026-12-23T20:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-23/20h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Acender as velas, encher a banheira, deixar a música no ritmo da noite.\n\nO devagar também é um jeito de se conhecer. É nele que muita coisa se revela.\n\nSalve para a sua próxima noite sem pressa. #SejaVibelle"
+  }
 ]

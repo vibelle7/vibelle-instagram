@@ -62,3 +62,8 @@ Arquivo base em /tmp/fotos/prep (ID Pexels quando conhecido)
 ## 22/12
 - Stories: 08h 37121410 (upbeat-lounge-house-314576) | 10h 35585215 (soft-house-white-mirror-ambient-chill-house-509138) | 14h foto 28003131 | 16h 41076749 (modern-jazz-saxophone-jazz-sunny-cafe-568170) | 18h 34528663 (disco-carefree-disco-groove-upbeat-619611) | 20h 30912266 (beats-sensual-soul-151626)
 - Feed: 10h carrossel 11582029,10731699,6660822,38718545,11896894,6628843,13865402,10707195 | 13h Reel 6689829,7265758,4156325 (house-deep-house-fashion-623615) | 17h foto 5221398 | 20h Reel 6541172,6940831 (beats-sinful-desire-316306)
+
+## 23/12 (aprovada; saíram só 16h, 17h, 18h e 20h; as peças da manhã ficaram de fora porque a aprovação chegou tarde)
+- 16h 7643853 | 17h foto 15488422 | 18h 5120416 | 20h Story 8089914 | 20h Reel 6811826, 6581963
+- Trilhas: 16h 582891 | 18h 351574 | 20h Story 210451 | 20h Reel 292139
+- Reservadas e ainda não publicadas: carrossel 35524798, 41470383, 4255494, 8672939, 29646627, 31169787, 38540875, 19458596 | 13h Reel 8447485, 10069288, 5385819, 6691069 (562924) | 08h 8045182 (494159) | 10h 8143135 | 14h 7903175

@@ -1,9 +1,7 @@
 {
- "gerado_em": "2026-12-21T20:08:32.658880-03:00",
+ "gerado_em": "2026-12-23T16:10:05.995090-03:00",
  "serie": {
   "follower_count": {
-   "2026-12-09": 114,
-   "2026-12-10": 73,
    "2026-12-11": 80,
    "2026-12-12": 23,
    "2026-12-13": 46,
@@ -13,11 +11,11 @@
    "2026-12-17": 11,
    "2026-12-18": 23,
    "2026-12-19": 19,
-   "2026-12-20": 14
+   "2026-12-20": 14,
+   "2026-12-21": 19,
+   "2026-12-22": 12
   },
   "reach": {
-   "2026-12-09": 293,
-   "2026-12-10": 749,
    "2026-12-11": 720,
    "2026-12-12": 1333,
    "2026-12-13": 939,
@@ -27,76 +25,12 @@
    "2026-12-17": 348,
    "2026-12-18": 685,
    "2026-12-19": 695,
-   "2026-12-20": 506
+   "2026-12-20": 506,
+   "2026-12-21": 576,
+   "2026-12-22": 592
   }
  },
  "total": {
-  "2026-12-09": {
-   "reach": 293,
-   "views": 819,
-   "profile_views": 159,
-   "accounts_engaged": 23,
-   "total_interactions": 142,
-   "follows_and_unfollows": null,
-   "follows_and_unfollows_detalhe": [
-    {
-     "dimension_keys": [
-      "follow_type"
-     ],
-     "results": [
-      {
-       "dimension_values": [
-        "FOLLOWER"
-       ],
-       "value": 114
-      },
-      {
-       "dimension_values": [
-        "NON_FOLLOWER"
-       ],
-       "value": 0
-      }
-     ]
-    }
-   ],
-   "website_clicks": 0,
-   "likes": 123,
-   "saves": 1,
-   "shares": 4
-  },
-  "2026-12-10": {
-   "reach": 749,
-   "views": 1166,
-   "profile_views": 151,
-   "accounts_engaged": 19,
-   "total_interactions": 62,
-   "follows_and_unfollows": null,
-   "follows_and_unfollows_detalhe": [
-    {
-     "dimension_keys": [
-      "follow_type"
-     ],
-     "results": [
-      {
-       "dimension_values": [
-        "FOLLOWER"
-       ],
-       "value": 73
-      },
-      {
-       "dimension_values": [
-        "NON_FOLLOWER"
-       ],
-       "value": 0
-      }
-     ]
-    }
-   ],
-   "website_clicks": 3,
-   "likes": 43,
-   "saves": 2,
-   "shares": 1
-  },
   "2026-12-11": {
    "reach": 720,
    "views": 1363,
@@ -426,9 +360,159 @@
    "likes": 18,
    "saves": 1,
    "shares": 0
+  },
+  "2026-12-21": {
+   "reach": 576,
+   "views": 766,
+   "profile_views": 20,
+   "accounts_engaged": 44,
+   "total_interactions": 51,
+   "follows_and_unfollows": null,
+   "follows_and_unfollows_detalhe": [
+    {
+     "dimension_keys": [
+      "follow_type"
+     ],
+     "results": [
+      {
+       "dimension_values": [
+        "FOLLOWER"
+       ],
+       "value": 19
+      },
+      {
+       "dimension_values": [
+        "NON_FOLLOWER"
+       ],
+       "value": 1
+      }
+     ]
+    }
+   ],
+   "website_clicks": 1,
+   "likes": 39,
+   "saves": 3,
+   "shares": 0
+  },
+  "2026-12-22": {
+   "reach": 592,
+   "views": 872,
+   "profile_views": 32,
+   "accounts_engaged": 41,
+   "total_interactions": 69,
+   "follows_and_unfollows": null,
+   "follows_and_unfollows_detalhe": [
+    {
+     "dimension_keys": [
+      "follow_type"
+     ],
+     "results": [
+      {
+       "dimension_values": [
+        "FOLLOWER"
+       ],
+       "value": 12
+      },
+      {
+       "dimension_values": [
+        "NON_FOLLOWER"
+       ],
+       "value": 2
+      }
+     ]
+    }
+   ],
+   "website_clicks": 2,
+   "likes": 49,
+   "saves": 8,
+   "shares": 1
   }
  },
  "midias": [
+  {
+   "timestamp": "2026-12-23T17:32:09+0000",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhTK53TxJkN/",
+   "like_count": 0,
+   "comments_count": 0,
+   "legenda": "Tem encontros que a gente marca na agenda.\nE tem um que muda tudo: aquele com você mesma.\n\nSem pedir licença. Sem espera",
+   "reach": 2,
+   "views": 2,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
+  {
+   "timestamp": "2026-12-23T13:42:15+0000",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "permalink": "https://www.instagram.com/p/DhSwqYGkf3K/",
+   "like_count": 0,
+   "comments_count": 0,
+   "legenda": "Algumas frases a gente ouve tantas vezes que começa a acreditar nelas.\n\nQue sentir desejo é exagero. Que se conhecer é e",
+   "reach": 7,
+   "views": 15,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
+  {
+   "timestamp": "2026-12-23T01:35:46+0000",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhRddlSPfcL/",
+   "like_count": 0,
+   "comments_count": 0,
+   "legenda": "Uma luz baixa, um caderno, uma página só sua. O que você deseja, o que te faz bem, o que ainda quer descobrir.\n\nNinguém ",
+   "reach": 32,
+   "views": 39,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
+  {
+   "timestamp": "2026-12-22T21:28:31+0000",
+   "media_type": "IMAGE",
+   "media_product_type": "FEED",
+   "permalink": "https://www.instagram.com/p/DhRBN05D9An/",
+   "like_count": 0,
+   "comments_count": 0,
+   "legenda": "Não o que você deveria sentir. Nem o que esperam de você. O que você gostaria de sentir mais vezes.\n\nResponda com uma pa",
+   "reach": 10,
+   "views": 22,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
+  {
+   "timestamp": "2026-12-22T16:05:27+0000",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DhQcMe9Id6V/",
+   "like_count": 0,
+   "comments_count": 0,
+   "legenda": "Tem dia que pesa: cobrança, pressa, gente pedindo coisa o tempo todo. Ele não precisa entrar com você.\n\nTirar o anel, ac",
+   "reach": 10,
+   "views": 14,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
+  {
+   "timestamp": "2026-12-22T16:04:01+0000",
+   "media_type": "CAROUSEL_ALBUM",
+   "media_product_type": "FEED",
+   "permalink": "https://www.instagram.com/p/DhQcDcLGlc2/",
+   "like_count": 0,
+   "comments_count": 0,
+   "legenda": "O desejo não é uma linha reta. Ao longo do mês ele muda de ritmo, acompanhando os hormônios, e isso é natural.\n\nCada mul",
+   "reach": 6,
+   "views": 16,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
   {
    "timestamp": "2026-12-21T23:03:53+0000",
    "media_type": "VIDEO",
@@ -437,8 +521,8 @@
    "like_count": 0,
    "comments_count": 0,
    "legenda": "Um creme sem pressa, a roupa que você gosta, um café antes de sair. Num dia comum, sem ocasião especial.\n\nNão para algué",
-   "reach": 0,
-   "views": 0,
+   "reach": 15,
+   "views": 22,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -451,8 +535,8 @@
    "like_count": 0,
    "comments_count": 0,
    "legenda": "A Vibelle nasceu para falar de bem-estar íntimo feminino do jeito que ele merece: com cuidado, informação e sem tabu. Aq",
-   "reach": 9,
-   "views": 16,
+   "reach": 21,
+   "views": 36,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -462,42 +546,42 @@
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "permalink": "https://www.instagram.com/reel/DhN3HVuMRQz/",
-   "like_count": 1,
+   "like_count": 2,
    "comments_count": 0,
    "legenda": "Tem respostas sobre você que ninguém pode dar no seu lugar.\n\nQual dessas você não soube responder? Conta aqui nos coment",
-   "reach": 3,
-   "views": 4,
+   "reach": 9,
+   "views": 14,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 1
+   "total_interactions": 2
   },
   {
    "timestamp": "2026-12-21T13:03:38+0000",
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
    "permalink": "https://www.instagram.com/p/DhNipY5EWb-/",
-   "like_count": 0,
+   "like_count": 1,
    "comments_count": 0,
    "legenda": "Seu desejo não sumiu.\n\nÀs vezes ele só está esperando um estímulo: uma história, um cheiro, uma luz mais baixa, um toque",
-   "reach": 7,
-   "views": 24,
+   "reach": 13,
+   "views": 31,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 0
+   "total_interactions": 1
   },
   {
    "timestamp": "2026-12-20T22:02:15+0000",
    "media_type": "IMAGE",
    "media_product_type": "FEED",
    "permalink": "https://www.instagram.com/p/DhL7fBnmCUG/",
-   "like_count": 1,
+   "like_count": 0,
    "comments_count": 0,
    "legenda": "Tem coisas sobre você que nenhum livro, nenhuma escola e nenhuma conversa ensinou. Você descobriu sozinha, no seu tempo.",
-   "reach": 9,
-   "views": 20,
+   "reach": 12,
+   "views": 24,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 1
+   "total_interactions": 0
   },
   {
    "timestamp": "2026-12-20T18:02:32+0000",
@@ -507,8 +591,8 @@
    "like_count": 0,
    "comments_count": 0,
    "legenda": "Liberdade também é sair sem precisar explicar para onde. Janela aberta, a estrada na frente e a música que você escolheu",
-   "reach": 59,
-   "views": 66,
+   "reach": 61,
+   "views": 69,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -518,14 +602,14 @@
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
    "permalink": "https://www.instagram.com/p/DhLEmuUDAAD/",
-   "like_count": 1,
+   "like_count": 0,
    "comments_count": 0,
    "legenda": "Prazer não é só sensação: é também química do bem-estar. Dopamina, ocitocina e endorfina trabalham juntas para acalmar, ",
-   "reach": 5,
-   "views": 11,
+   "reach": 6,
+   "views": 14,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 2
+   "total_interactions": 1
   },
   {
    "timestamp": "2026-12-20T00:03:10+0000",
@@ -535,8 +619,8 @@
    "like_count": 1,
    "comments_count": 0,
    "legenda": "Lençol limpo, andar descalça, a luz do fim do dia, um vestido leve, silêncio. Os melhores luxos não custam nada.\n\nQual é",
-   "reach": 116,
-   "views": 124,
+   "reach": 117,
+   "views": 126,
    "saved": 0,
    "shares": 0,
    "total_interactions": 1
@@ -546,13 +630,13 @@
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
    "permalink": "https://www.instagram.com/p/DhJQEurJE8y/",
-   "like_count": 1,
+   "like_count": 0,
    "comments_count": 1,
    "legenda": "Você cuida de tanta coisa. De tantas pessoas.\nMas quando foi a última vez que cuidou de si?\n\nA Vibelle nasceu para lembr",
-   "reach": 16,
-   "views": 35,
+   "reach": 21,
+   "views": 42,
    "saved": 0,
-   "shares": 0,
+   "shares": 1,
    "total_interactions": 2
   },
   {
@@ -563,8 +647,8 @@
    "like_count": 0,
    "comments_count": 0,
    "legenda": "Tem tecido que é carinho. A seda na pele, a camisola escolhida só para você, o toque leve de um tecido macio.\n\nO bem-est",
-   "reach": 26,
-   "views": 33,
+   "reach": 29,
+   "views": 40,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -577,8 +661,8 @@
    "like_count": 0,
    "comments_count": 0,
    "legenda": "Prazer não tem idade. O bem-estar íntimo acompanha a mulher em todas as fases da vida: muda, amadurece e continua sendo ",
-   "reach": 15,
-   "views": 29,
+   "reach": 17,
+   "views": 36,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -591,8 +675,8 @@
    "like_count": 0,
    "comments_count": 0,
    "legenda": "Você trata as pessoas que ama com paciência e carinho. E a você mesma?\n\nOlhar para si com gentileza também é um jeito de",
-   "reach": 25,
-   "views": 30,
+   "reach": 26,
+   "views": 31,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -605,8 +689,8 @@
    "like_count": 0,
    "comments_count": 0,
    "legenda": "Algumas noites pedem só você.\n\nUm banho demorado, as velas acesas, a pele macia e o lençol limpo esperando. Sem pressa e",
-   "reach": 7,
-   "views": 8,
+   "reach": 8,
+   "views": 9,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -619,8 +703,8 @@
    "like_count": 7,
    "comments_count": 0,
    "legenda": "Cinema, uma exposição, uma viagem, o mar, um hotel bonito. Tem coisa que fica ainda melhor quando é só sua.\n\nQual dessas",
-   "reach": 178,
-   "views": 200,
+   "reach": 180,
+   "views": 202,
    "saved": 0,
    "shares": 0,
    "total_interactions": 7
@@ -633,8 +717,8 @@
    "like_count": 0,
    "comments_count": 0,
    "legenda": "O bem-estar íntimo feminino também é ciência. Prazer, descanso e autoconhecimento fazem bem ao humor, ao sono e à forma ",
-   "reach": 16,
-   "views": 30,
+   "reach": 18,
+   "views": 32,
    "saved": 1,
    "shares": 0,
    "total_interactions": 1
@@ -647,8 +731,8 @@
    "like_count": 0,
    "comments_count": 0,
    "legenda": "O que a gente veste por baixo é um segredo só nosso.\n\nA lingerie bonita num dia comum não é para ninguém ver. É para voc",
-   "reach": 5,
-   "views": 5,
+   "reach": 9,
+   "views": 8,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -661,8 +745,8 @@
    "like_count": 2,
    "comments_count": 0,
    "legenda": "Acho chique a mulher que sabe o que gosta. Que escolhe o vinho, a música e o próprio ritmo sem pedir licença.\n\nEnvie par",
-   "reach": 40,
-   "views": 65,
+   "reach": 44,
+   "views": 72,
    "saved": 1,
    "shares": 0,
    "total_interactions": 3
@@ -675,8 +759,8 @@
    "like_count": 0,
    "comments_count": 0,
    "legenda": "Ninguém nasce sabendo do que gosta. Vale para o café, para a música e também para o prazer.\n\nSe conhecer é prática: pres",
-   "reach": 15,
-   "views": 23,
+   "reach": 16,
+   "views": 24,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -689,8 +773,8 @@
    "like_count": 0,
    "comments_count": 0,
    "legenda": "Cuidar de si sem pressa é um carinho que a gente esquece de se dar.\n\nUm creme que você escolheu, as mãos devagar, a luz ",
-   "reach": 6,
-   "views": 5,
+   "reach": 8,
+   "views": 7,
    "saved": 0,
    "shares": 0,
    "total_interactions": 0
@@ -700,126 +784,126 @@
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "permalink": "https://www.instagram.com/reel/DhEa2AUhEos/",
-   "like_count": 5,
+   "like_count": 2,
    "comments_count": 0,
    "legenda": "Nem toda noite precisa de plano.\n\nUm livro, o lençol macio, a luz baixa e um tempo só seu antes de dormir.\n\nSiga @sejavi",
-   "reach": 27,
-   "views": 36,
+   "reach": 30,
+   "views": 42,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 5
+   "total_interactions": 2
   },
   {
    "timestamp": "2026-12-17T22:02:22+0000",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "permalink": "https://www.instagram.com/reel/DhENEYTBCPe/",
-   "like_count": 5,
+   "like_count": 1,
    "comments_count": 0,
    "legenda": "Já fez isso? Se arrumar, escolher o lugar e jantar sozinha, sem pressa e sem explicar nada a ninguém.\n\nÀs vezes a melhor",
-   "reach": 74,
+   "reach": 75,
    "views": 37,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 5
+   "total_interactions": 1
   },
   {
    "timestamp": "2026-12-17T20:02:20+0000",
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
    "permalink": "https://www.instagram.com/p/DhD_YYXnT7Z/",
-   "like_count": 3,
+   "like_count": 1,
    "comments_count": 0,
    "legenda": "Bem-estar não é luxo. É cuidado, e a ciência já explica: sono, movimento, pausa, toque e respiração fazem diferença no h",
-   "reach": 18,
-   "views": 37,
+   "reach": 19,
+   "views": 39,
    "saved": 1,
    "shares": 0,
-   "total_interactions": 4
+   "total_interactions": 2
   },
   {
    "timestamp": "2026-12-17T18:02:24+0000",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "permalink": "https://www.instagram.com/reel/DhDxm3SQrqj/",
-   "like_count": 4,
+   "like_count": 0,
    "comments_count": 0,
    "legenda": "Tem mulher que já entendeu.\n\nEla fecha o computador, enche a banheira, coloca a música dela e se dá um tempo. Sem culpa ",
    "reach": 11,
    "views": 13,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 4
+   "total_interactions": 0
   },
   {
    "timestamp": "2026-12-17T16:01:59+0000",
    "media_type": "IMAGE",
    "media_product_type": "FEED",
    "permalink": "https://www.instagram.com/p/DhDj3_ojyeQ/",
-   "like_count": 1,
+   "like_count": 0,
    "comments_count": 0,
    "legenda": "No meio do dia, um minuto só seu já muda tudo.\n\nFeche os olhos, respire e não peça desculpa por isso.\n\nSalve este post p",
    "reach": 13,
    "views": 20,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 1
+   "total_interactions": 0
   },
   {
    "timestamp": "2026-12-17T14:01:55+0000",
    "media_type": "IMAGE",
    "media_product_type": "FEED",
    "permalink": "https://www.instagram.com/p/DhDWIoHjzWE/",
-   "like_count": 3,
+   "like_count": 0,
    "comments_count": 0,
    "legenda": "Não precisa ser grande. Uma música alta, um banho demorado, um doce no meio da tarde.\n\nQuando foi a última vez que você ",
    "reach": 23,
    "views": 31,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 3
+   "total_interactions": 0
   },
   {
    "timestamp": "2026-12-17T12:02:28+0000",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "permalink": "https://www.instagram.com/reel/DhDIabphuu0/",
-   "like_count": 5,
+   "like_count": 0,
    "comments_count": 0,
    "legenda": "Tem manhã que é só sua.\n\nSem pressa, sem tela, sem ninguém pedindo nada. Só você, o café e o tempo que você decidiu guar",
    "reach": 15,
    "views": 20,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 5
+   "total_interactions": 0
   },
   {
    "timestamp": "2026-12-15T19:52:21+0000",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "permalink": "https://www.instagram.com/reel/Dg-0n9XBURd/",
-   "like_count": 2,
+   "like_count": 0,
    "comments_count": 0,
    "legenda": "Uma pausa só sua.\n\nSem celular. Sem pressa. Sem precisar ser nada para ninguém.\n\nSó você, o seu corpo e a liberdade de s",
-   "reach": 48,
-   "views": 65,
+   "reach": 49,
+   "views": 69,
    "saved": 1,
    "shares": 0,
-   "total_interactions": 3
+   "total_interactions": 1
   },
   {
    "timestamp": "2026-12-15T12:44:37+0000",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "permalink": "https://www.instagram.com/reel/Dg-Dog_xDXN/",
-   "like_count": 1,
+   "like_count": 0,
    "comments_count": 0,
    "legenda": "Porque o dia também é seu.\n\nNão só a noite. Não só quando sobra tempo.\n\nO seu tempo, o seu desejo e a sua liberdade de s",
-   "reach": 26,
-   "views": 47,
+   "reach": 27,
+   "views": 48,
    "saved": 1,
    "shares": 0,
-   "total_interactions": 2
+   "total_interactions": 1
   },
   {
    "timestamp": "2026-12-15T00:25:04+0000",
@@ -829,7 +913,7 @@
    "like_count": 0,
    "comments_count": 0,
    "legenda": "Existe um tempo que é só seu.\n\nNão é o tempo que sobra no fim do dia. É o tempo que você escolhe guardar para si.\n\nSem c",
-   "reach": 24,
+   "reach": 25,
    "views": 39,
    "saved": 0,
    "shares": 0,
@@ -840,84 +924,84 @@
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "permalink": "https://www.instagram.com/reel/Dg8fm2Zp7ay/",
-   "like_count": 3,
+   "like_count": 0,
    "comments_count": 1,
    "legenda": "Uma mesa para uma, por favor.\n\nNão por falta de companhia. Por escolha.\n\nHá um prazer silencioso em se sentar consigo me",
    "reach": 26,
    "views": 41,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 4
+   "total_interactions": 1
   },
   {
    "timestamp": "2026-12-14T17:23:57+0000",
    "media_type": "IMAGE",
    "media_product_type": "FEED",
    "permalink": "https://www.instagram.com/p/Dg7-28Txe5m/",
-   "like_count": 2,
+   "like_count": 0,
    "comments_count": 0,
    "legenda": "Luz baixa e nenhuma pressa.\n\nVocê sente antes de pensar: quando o ritmo diminui, o desejo aparece com mais clareza.\n\nNem",
    "reach": 24,
    "views": 36,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 2
+   "total_interactions": 0
   },
   {
    "timestamp": "2026-12-14T14:07:15+0000",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "permalink": "https://www.instagram.com/reel/Dg7oQeERFKG/",
-   "like_count": 3,
+   "like_count": 0,
    "comments_count": 0,
    "legenda": "O dia pode esperar um pouco.\n\nAntes das mensagens, das tarefas e de todo mundo, existe um minuto que é só seu.\n\nComece p",
    "reach": 36,
    "views": 55,
    "saved": 0,
    "shares": 1,
-   "total_interactions": 4
+   "total_interactions": 1
   },
   {
    "timestamp": "2026-12-14T12:37:47+0000",
    "media_type": "IMAGE",
    "media_product_type": "FEED",
    "permalink": "https://www.instagram.com/p/Dg7eF2-xwoM/",
-   "like_count": 1,
+   "like_count": 0,
    "comments_count": 0,
    "legenda": "Acender uma vela só para você.\n\nSem visita, sem ocasião especial, sem motivo além do seu próprio desejo de estar present",
    "reach": 25,
    "views": 35,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 1
+   "total_interactions": 0
   },
   {
    "timestamp": "2026-12-13T19:23:50+0000",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "permalink": "https://www.instagram.com/reel/Dg5nvvbRUbV/",
-   "like_count": 3,
+   "like_count": 2,
    "comments_count": 0,
    "legenda": "Escolha um pequeno prazer.\n\nUm banho mais demorado. Um perfume que você ama. Uma música que muda o corpo. Dez minutos se",
-   "reach": 35,
-   "views": 54,
+   "reach": 36,
+   "views": 55,
    "saved": 2,
    "shares": 0,
-   "total_interactions": 5
+   "total_interactions": 4
   },
   {
    "timestamp": "2026-12-13T17:00:32+0000",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "permalink": "https://www.instagram.com/reel/Dg5XSdLR8Vk/",
-   "like_count": 3,
+   "like_count": 1,
    "comments_count": 0,
    "legenda": "Água morna, cabeça leve.\n\nO resto fica do lado de fora: a pressa, a cobrança, o barulho do dia.\n\nNo banho, o corpo volta",
    "reach": 32,
    "views": 50,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 3
+   "total_interactions": 1
   },
   {
    "timestamp": "2026-12-13T13:07:43+0000",
@@ -927,8 +1011,8 @@
    "like_count": 3,
    "comments_count": 1,
    "legenda": "Os melhores luxos são os seus.\n\nTempo sem pressa. Privacidade. Um objeto bonito, pensado para o seu corpo e para o seu m",
-   "reach": 49,
-   "views": 73,
+   "reach": 51,
+   "views": 79,
    "saved": 0,
    "shares": 0,
    "total_interactions": 4
@@ -955,8 +1039,8 @@
    "like_count": 2,
    "comments_count": 0,
    "legenda": "Fim de tarde. O que fica para amanhã?\n\nNem tudo precisa ser resolvido hoje. Algumas coisas pedem só um respiro, um banho",
-   "reach": 68,
-   "views": 117,
+   "reach": 69,
+   "views": 118,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2
@@ -966,56 +1050,56 @@
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "permalink": "https://www.instagram.com/reel/Dg20F1wBesJ/",
-   "like_count": 3,
+   "like_count": 2,
    "comments_count": 0,
    "legenda": "Uma chama já muda tudo.\n\nA luz fica mais baixa, o tempo fica mais lento e você entende o convite: agora é com você.\n\nPeq",
    "reach": 30,
    "views": 25,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 3
+   "total_interactions": 2
   },
   {
    "timestamp": "2026-12-12T12:38:48+0000",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "permalink": "https://www.instagram.com/reel/Dg2UiQ9xYxG/",
-   "like_count": 3,
+   "like_count": 2,
    "comments_count": 1,
    "legenda": "Um café na cama, sem hora para levantar.\n\nÉ assim que a gente imagina o seu domingo — e também a sua relação com o própr",
-   "reach": 34,
-   "views": 41,
+   "reach": 35,
+   "views": 42,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 4
+   "total_interactions": 3
   },
   {
    "timestamp": "2026-12-12T02:08:09+0000",
    "media_type": "VIDEO",
    "media_product_type": "REELS",
    "permalink": "https://www.instagram.com/reel/Dg1MaXbKadi/",
-   "like_count": 2,
+   "like_count": 1,
    "comments_count": 0,
    "legenda": "Envie para a amiga que precisa ler isso.\n\n#SejaVibelle",
-   "reach": 88,
-   "views": 89,
+   "reach": 89,
+   "views": 90,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 2
+   "total_interactions": 1
   },
   {
    "timestamp": "2026-12-11T20:17:43+0000",
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
    "permalink": "https://www.instagram.com/p/Dg0kYYGo1na/",
-   "like_count": 4,
+   "like_count": 2,
    "comments_count": 0,
    "legenda": "Marque um encontro com você.\n#SejaVibelle",
-   "reach": 54,
-   "views": 85,
+   "reach": 55,
+   "views": 86,
    "saved": 1,
    "shares": 0,
-   "total_interactions": 5
+   "total_interactions": 3
   },
   {
    "timestamp": "2026-12-11T18:24:10+0000",
@@ -1041,90 +1125,6 @@
    "legenda": "Qual é a sua pausa favorita no meio do dia? Conta aqui.\n\n#SejaVibelle",
    "reach": 42,
    "views": 63,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 3
-  },
-  {
-   "timestamp": "2026-12-11T12:02:35+0000",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgzrqOPIKZq/",
-   "like_count": 4,
-   "comments_count": 0,
-   "legenda": "Qual pequeno prazer abre o seu dia? Conta aqui.\n\n#SejaVibelle",
-   "reach": 38,
-   "views": 34,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 5
-  },
-  {
-   "timestamp": "2026-12-11T00:02:19+0000",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgyZOqrBk_A/",
-   "like_count": 5,
-   "comments_count": 1,
-   "legenda": "Com quem foi o seu melhor encontro? Conta aqui.\n\n#SejaVibelle",
-   "reach": 54,
-   "views": 59,
-   "saved": 0,
-   "shares": 1,
-   "total_interactions": 7
-  },
-  {
-   "timestamp": "2026-12-10T20:02:43+0000",
-   "media_type": "CAROUSEL_ALBUM",
-   "media_product_type": "FEED",
-   "permalink": "https://www.instagram.com/p/Dgx91PRITTu/",
-   "like_count": 4,
-   "comments_count": 0,
-   "legenda": "Qual desses você vai fazer primeiro? Salva para lembrar.\n\n#SejaVibelle",
-   "reach": 36,
-   "views": 62,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 4
-  },
-  {
-   "timestamp": "2026-12-10T18:03:20+0000",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgxwKjhgYr5/",
-   "like_count": 1,
-   "comments_count": 0,
-   "legenda": "Para quem você se arruma? Conta aqui.\n\n#SejaVibelle",
-   "reach": 39,
-   "views": 44,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 1
-  },
-  {
-   "timestamp": "2026-12-10T14:02:01+0000",
-   "media_type": "IMAGE",
-   "media_product_type": "FEED",
-   "permalink": "https://www.instagram.com/p/DgxUlFdkSRb/",
-   "like_count": 1,
-   "comments_count": 0,
-   "legenda": "Qual é o seu ritual sem plateia?\n\n#SejaVibelle",
-   "reach": 31,
-   "views": 41,
-   "saved": 1,
-   "shares": 0,
-   "total_interactions": 2
-  },
-  {
-   "timestamp": "2026-12-10T12:02:28+0000",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/DgxG2JSgcDm/",
-   "like_count": 3,
-   "comments_count": 0,
-   "legenda": "O que você faz quando ninguém está olhando?\n\n#SejaVibelle",
-   "reach": 47,
-   "views": 60,
    "saved": 0,
    "shares": 0,
    "total_interactions": 3

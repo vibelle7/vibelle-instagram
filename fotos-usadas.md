@@ -70,4 +70,4 @@ Arquivo base em /tmp/fotos/prep (ID Pexels quando conhecido)
 
 ## 24/12 (aprovada, sem trilha)
 - 10h carrossel 7405438, 15346508, 10097199, 30624961, 10061459, 15957843, 6758033, 10257103 | 20h Reel 8956114, 8733248 | 08h 6628155 | 10h 8143135 | 14h 7273418 | 16h 18899013 | 18h 10544199 | 20h 6561360
-- 24/12 trilhas Stories: 10h upbeat-chill-deep-house-295875 | 16h jazz-cocktail-bar-567548 | 18h commercial-nu-disco-620247 | 20h smooth-jazz-589997 (8h saiu sem trilha)
+- 24/12 trilhas Stories: 10h upbeat-chill-deep-house-295875 | 16h jazz-cocktail-bar-567548 | 18h commercial-nu-disco-620247 | 20h smooth-jazz-589997 | 20h Reel jazz-rainy-night-567549 (8h saiu sem trilha)

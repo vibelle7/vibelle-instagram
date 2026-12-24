@@ -7,7 +7,7 @@ nem para arquivo aberto. O workflow cifra a saída antes de guardá-la.
 import json, sys
 from datetime import datetime, timedelta, timezone
 
-from publish import ME, call
+from publish import ME, TOKEN, call
 
 DIAS = 7
 FIXOS = {
@@ -41,7 +41,17 @@ def posts():
     return achados.values()
 
 
+def permissoes():
+    """Nomes das permissões do token (sem dados pessoais), para diagnóstico."""
+    try:
+        d = call("GET", "debug_token", input_token=TOKEN)["data"]
+        return sorted(d.get("scopes", []))
+    except Exception as e:
+        return [f"não deu para conferir: {str(e)[:150]}"]
+
+
 def main(destino):
+    print("permissões do token:", ", ".join(permissoes()))
     saida = {"gerado_em": datetime.now(timezone.utc).isoformat(), "posts": []}
     for m in posts():
         m["fixo"] = FIXOS.get(m["id"])

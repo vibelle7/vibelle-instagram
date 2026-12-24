@@ -1244,5 +1244,15 @@
     ],
     "aprovado": true,
     "legenda": "Não é sobre a roupa, nem sobre a ocasião. É sobre como você se olha.\n\nO desejo também mora aí: na forma como você se reconhece.\n\nEm uma palavra: quando você se sente mais bonita? #SejaVibelle"
+  },
+  {
+    "id": "2026-12-24-21h30-story",
+    "quando": "2026-12-24T21:30",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-24/21h30-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
   }
 ]

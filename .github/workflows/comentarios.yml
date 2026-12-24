@@ -1,0 +1,27 @@
+name: Comentarios
+run-name: Comentarios ${{ inputs.pedido }}
+on:
+  workflow_dispatch:
+    inputs:
+      pedido:
+        description: Identificador da leitura
+        required: false
+        default: manual
+permissions:
+  contents: read
+jobs:
+  comentarios:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 comentarios.py "$RUNNER_TEMP/comentarios.json"
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      - name: Cifrar (o repositório é público)
+        run: openssl cms -encrypt -binary -aes256 -outform DER -in "$RUNNER_TEMP/comentarios.json" -out comentarios.cms comentarios-publica.pem
+      - uses: actions/upload-artifact@v4
+        with:
+          name: comentarios
+          path: comentarios.cms
+          retention-days: 1
+          if-no-files-found: error

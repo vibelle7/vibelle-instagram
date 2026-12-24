@@ -1157,5 +1157,92 @@
     ],
     "aprovado": true,
     "legenda": "Acender as velas, encher a banheira, deixar a música no ritmo da noite.\n\nO devagar também é um jeito de se conhecer. É nele que muita coisa se revela.\n\nSalve para a sua próxima noite sem pressa. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-24-08h-story",
+    "quando": "2026-12-24T08:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-24/08h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-24-10h-story",
+    "quando": "2026-12-24T10:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-24/10h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-24-10h-feed",
+    "quando": "2026-12-24T10:00",
+    "tipo": "carrossel",
+    "arquivos": [
+      "2026-12-24/10h-carrossel-1.jpg",
+      "2026-12-24/10h-carrossel-2.jpg",
+      "2026-12-24/10h-carrossel-3.jpg",
+      "2026-12-24/10h-carrossel-4.jpg",
+      "2026-12-24/10h-carrossel-5.jpg",
+      "2026-12-24/10h-carrossel-6.jpg",
+      "2026-12-24/10h-carrossel-7.jpg",
+      "2026-12-24/10h-carrossel-8.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "Muita coisa sobre o prazer feminino ficou de fora das conversas. E faz diferença saber.\n\nNão é sobre regra. É sobre se conhecer com mais leveza e menos culpa.\n\nQual dessas você não sabia? Diga o número aqui nos comentários. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-24-14h-story",
+    "quando": "2026-12-24T14:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-24/14h-story.jpg"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-24-16h-story",
+    "quando": "2026-12-24T16:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-24/16h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-24-18h-story",
+    "quando": "2026-12-24T18:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-24/18h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-24-20h-story",
+    "quando": "2026-12-24T20:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-24/20h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-24-20h-feed",
+    "quando": "2026-12-24T20:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-24/20h-reel.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Não é sobre a roupa, nem sobre a ocasião. É sobre como você se olha.\n\nO desejo também mora aí: na forma como você se reconhece.\n\nEm uma palavra: quando você se sente mais bonita? #SejaVibelle"
   }
 ]

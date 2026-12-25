@@ -1324,5 +1324,15 @@
     ],
     "aprovado": true,
     "legenda": "Abrir os braços, sentir o vento, ir até onde der vontade.\n\nLiberdade não é um lugar. É um jeito de se tratar.\n\nMar ou campo: onde você se sente mais livre? #SejaVibelle"
+  },
+  {
+    "id": "2026-12-25-20h-story",
+    "quando": "2026-12-25T20:00",
+    "tipo": "story",
+    "arquivos": [
+      "media/2026-12-25/20h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
   }
 ]

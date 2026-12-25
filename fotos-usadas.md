@@ -73,6 +73,6 @@ Arquivo base em /tmp/fotos/prep (ID Pexels quando conhecido)
 - 24/12 trilhas Stories: 10h upbeat-chill-deep-house-295875 | 16h jazz-cocktail-bar-567548 | 18h commercial-nu-disco-620247 | 20h smooth-jazz-589997 | 20h Reel jazz-rainy-night-567549 (8h saiu sem trilha)
 - 24/12 21h30 Story Natal (aprovado): Pexels 3402883, 3402880 | trilha Pixabay audio_5d92794406 (Jingle Bells Swinging Jazz)
 
-## Grade 25/12 (aprovada e programada; Story 20h aguardando)
-- Pexels 5411976, 4729764, 3127074, 15251211, 9001925, 4463159, 7683712, 5201403; coverr woman-spinning-around-in-a-jungle-5593; reservado Story 20h: coverr a-woman-quietly-reading-a-book-near-a-lamp-at-home-8499
+## Grade 25/12 (aprovada e programada; Story 20h incluído)
+- Pexels 5411976, 4729764, 3127074, 15251211, 9001925, 4463159, 7683712, 5201403; coverr woman-spinning-around-in-a-jungle-5593; Story 20h: coverr a-woman-quietly-reading-a-book-near-a-lamp-at-home-8499
 - Trilhas: audio_2258ca39af, 291448, 570198, 640136, 538107; Story 20h audio_071ba34a22

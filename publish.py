@@ -38,11 +38,12 @@ def call(method, path, **params):
 
 def wait_ready(cid, tries=40):
     for _ in range(tries):
-        st = call("GET", cid, fields="status_code").get("status_code")
+        st = call("GET", cid, fields="status_code,status")
+        st, detalhe = st.get("status_code"), st.get("status")
         if st == "FINISHED":
             return
         if st in ("ERROR", "EXPIRED"):
-            raise RuntimeError(f"container {cid}: {st}")
+            raise RuntimeError(f"container {cid}: {st} {detalhe}")
         time.sleep(15)
     raise RuntimeError(f"container {cid}: timeout")
 

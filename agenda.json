@@ -1254,5 +1254,75 @@
     ],
     "aprovado": true,
     "legenda": ""
+  },
+  {
+    "id": "2026-12-25-08h-story",
+    "quando": "2026-12-25T08:00",
+    "tipo": "story",
+    "arquivos": [
+      "media/2026-12-25/08h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-25-10h-story",
+    "quando": "2026-12-25T10:00",
+    "tipo": "story",
+    "arquivos": [
+      "media/2026-12-25/10h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-25-10h-feed",
+    "quando": "2026-12-25T10:00",
+    "tipo": "foto",
+    "arquivos": [
+      "media/2026-12-25/10h-feed.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "Um lugar, uma música, um ritual, uma companhia. Às vezes é coisa pequena.\n\nO que te faz sentir mais você? Conta aqui nos comentários. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-25-14h-story",
+    "quando": "2026-12-25T14:00",
+    "tipo": "story",
+    "arquivos": [
+      "media/2026-12-25/14h-story.jpg"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-25-16h-story",
+    "quando": "2026-12-25T16:00",
+    "tipo": "story",
+    "arquivos": [
+      "media/2026-12-25/16h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-25-18h-story",
+    "quando": "2026-12-25T18:00",
+    "tipo": "story",
+    "arquivos": [
+      "media/2026-12-25/18h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-25-20h-feed",
+    "quando": "2026-12-25T20:00",
+    "tipo": "reel",
+    "arquivos": [
+      "media/2026-12-25/20h-feed.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Abrir os braços, sentir o vento, ir até onde der vontade.\n\nLiberdade não é um lugar. É um jeito de se tratar.\n\nMar ou campo: onde você se sente mais livre? #SejaVibelle"
   }
 ]

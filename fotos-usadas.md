@@ -76,3 +76,7 @@ Arquivo base em /tmp/fotos/prep (ID Pexels quando conhecido)
 ## Grade 25/12 (aprovada e programada; Story 20h incluído)
 - Pexels 5411976, 4729764, 3127074, 15251211, 9001925, 4463159, 7683712, 5201403; coverr woman-spinning-around-in-a-jungle-5593; Story 20h: coverr a-woman-quietly-reading-a-book-near-a-lamp-at-home-8499
 - Trilhas: audio_2258ca39af, 291448, 570198, 640136, 538107; Story 20h audio_071ba34a22
+
+## Grade 26/12 (aprovada e programada)
+- Carrossel 30253433, 8725244, 16734445, 14297005, 5380058, 35627674, 35090172, 10794812 | Reel 11999586, mixkit 41524, 8047525 | 08h 8091366 | 10h 4524595 | 14h 4596337 | 16h 8045149 | 18h 5966354 | 20h 8588884
+- Trilhas: Reel 10039 (audio_99ed1626ee) | 08h 176565 (audio_5422728366) | 10h 265423 (audio_2b3e625293) | 14h 5732 (audio_81a4a9bc2a) | 16h 253950 (audio_5b87be5f9b) | 18h 584761 | 20h 380103 (audio_a2492b5635)

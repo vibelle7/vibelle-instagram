@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-27T16:14:19.920039-03:00",
+ "gerado_em": "2026-12-27T20:25:48.387318-03:00",
  "serie": {
   "follower_count": {
    "2026-12-15": 10,
@@ -430,6 +430,20 @@
  },
  "midias": [
   {
+   "timestamp": "2026-12-27T23:04:39+0000",
+   "media_type": "VIDEO",
+   "media_product_type": "REELS",
+   "permalink": "https://www.instagram.com/reel/DheEITTKO0R/",
+   "like_count": 0,
+   "comments_count": 0,
+   "legenda": "Tem pergunta que ninguém costuma fazer para a gente. E tem resposta que só aparece quando a gente se escuta com calma.\n\n",
+   "reach": 0,
+   "views": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0
+  },
+  {
    "timestamp": "2026-12-27T13:02:46+0000",
    "media_type": "IMAGE",
    "media_product_type": "FEED",
@@ -437,8 +451,8 @@
    "like_count": 3,
    "comments_count": 0,
    "legenda": "A Vibelle fala de bem-estar íntimo feminino com cuidado, sem tabu e sem pressa. E esse espaço também se constrói com voc",
-   "reach": 16,
-   "views": 30,
+   "reach": 21,
+   "views": 48,
    "saved": 0,
    "shares": 0,
    "total_interactions": 3
@@ -462,14 +476,14 @@
    "media_type": "CAROUSEL_ALBUM",
    "media_product_type": "FEED",
    "permalink": "https://www.instagram.com/p/DhaapGVFFmH/",
-   "like_count": 3,
+   "like_count": 4,
    "comments_count": 1,
    "legenda": "Tem frase que a gente ouve tantas vezes que passa a achar que é verdade.\n\nSobre desejo, então, quase ninguém explicou di",
-   "reach": 36,
-   "views": 89,
+   "reach": 39,
+   "views": 97,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 4
+   "total_interactions": 5
   },
   {
    "timestamp": "2026-12-25T23:03:12+0000",
@@ -549,7 +563,7 @@
    "like_count": 0,
    "comments_count": 0,
    "legenda": "Não porque alguém pediu. Não porque era o certo. Só porque você quis.\n\nConta aqui nos comentários: qual foi a última vez",
-   "reach": 37,
+   "reach": 38,
    "views": 63,
    "saved": 0,
    "shares": 0,
@@ -759,8 +773,8 @@
    "like_count": 0,
    "comments_count": 2,
    "legenda": "Você cuida de tanta coisa. De tantas pessoas.\nMas quando foi a última vez que cuidou de si?\n\nA Vibelle nasceu para lembr",
-   "reach": 33,
-   "views": 73,
+   "reach": 35,
+   "views": 74,
    "saved": 0,
    "shares": 1,
    "total_interactions": 3
@@ -871,8 +885,8 @@
    "like_count": 2,
    "comments_count": 0,
    "legenda": "Acho chique a mulher que sabe o que gosta. Que escolhe o vinho, a música e o próprio ritmo sem pedir licença.\n\nEnvie par",
-   "reach": 48,
-   "views": 76,
+   "reach": 49,
+   "views": 77,
    "saved": 1,
    "shares": 0,
    "total_interactions": 3
@@ -1114,20 +1128,6 @@
    "saved": 2,
    "shares": 0,
    "total_interactions": 4
-  },
-  {
-   "timestamp": "2026-12-13T17:00:32+0000",
-   "media_type": "VIDEO",
-   "media_product_type": "REELS",
-   "permalink": "https://www.instagram.com/reel/Dg5XSdLR8Vk/",
-   "like_count": 1,
-   "comments_count": 0,
-   "legenda": "Água morna, cabeça leve.\n\nO resto fica do lado de fora: a pressa, a cobrança, o barulho do dia.\n\nNo banho, o corpo volta",
-   "reach": 32,
-   "views": 50,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 1
   }
  ]
 }

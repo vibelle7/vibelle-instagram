@@ -1,0 +1,11 @@
+{
+ "ligado": false,
+ "desde": null,
+ "posts": ["18130743442931021", "17919223719563959"],
+ "comentario_publico": "Despertar é um bom começo, @{usuario}. Te escrevi no direct, com carinho. A porta está aberta.",
+ "abertura": "Que bom que você chegou. Escrevi três cartas para você, para ler uma por vez. A porta está aberta.",
+ "convite": "Quando quiser abrir a primeira, me responda aqui: quero.",
+ "convite_aprovado": false,
+ "cartas": ["despertar/carta-1.jpg", "despertar/carta-2.jpg", "despertar/carta-3.jpg"],
+ "fechamento": "Qual dessas cartas falou com você? Pode me contar por aqui, só entre nós. A porta continua aberta.\n\nVibelle. A liberdade de sentir."
+}

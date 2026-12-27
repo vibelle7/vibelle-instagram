@@ -1,0 +1,22 @@
+name: Despertar
+# DESLIGADO: sem agendamento. Para ligar (só com o ok final da Vibelle): despertar.json
+# ("ligado", "convite_aprovado" e "desde") e acrescentar um schedule aqui.
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        type: choice
+        options: [conferir, rodar]
+        default: conferir
+permissions:
+  contents: write
+concurrency: despertar
+jobs:
+  despertar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 despertar.py ${{ inputs.modo == 'conferir' && '--conferir' || '' }}
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          MEDIA_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/main/media

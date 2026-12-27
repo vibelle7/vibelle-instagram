@@ -1,11 +1,10 @@
-"""Teste controlado: a resposta privada a um comentário aceita texto junto das cartas?
+"""Teste controlado: a resposta privada a um comentário aceita as cartas em PDF?
 
 A documentação da Meta não diz. Só age sobre UM comentário cujo texto seja exatamente o
-código combinado, feito nas últimas 24 horas por uma conta de teste da Vibelle. Ordem:
-1. o texto de abertura e as três cartas em imagem, numa única mensagem;
-2. só se a Meta recusar, quatro cartões deslizantes com imagem, título e apoio, sem botão.
-Capa + três cartas sem texto já foi aceito em 27/12/2026.
-Para no primeiro aceite. Uso: testar_direct.py CODIGO (seis dígitos ou mais)
+código combinado, feito nas últimas 24 horas por uma conta de teste da Vibelle. Envia um
+PDF de quatro páginas: a abertura e as três cartas. Pedido da Vibelle em 27/12/2026.
+Quatro imagens sem texto já foram aceitas no mesmo dia.
+Uso: testar_direct.py CODIGO (seis dígitos ou mais)
 Com --localizar depois do código, só diz se o comentário chega ao robô: não envia nada
 e não depende do acesso ao direct.
 Com --responder, publica a resposta aprovada nesse comentário, só se o direct já saiu.
@@ -15,26 +14,13 @@ import json, re, sys
 from datetime import datetime, timedelta, timezone
 
 import publish
-from despertar import Estado, IMAGENS, ME, NOS, enviar, paginas, passo, quando
+from despertar import Estado, ME, NOS, enviar, paginas, passo, quando
 
-ABERTURA = "Que bom que você chegou. Escrevi três cartas para você, para ler uma por vez. A porta está aberta."
-CARTOES = [
-    ("Que bom que você chegou", "Escrevi três cartas para você, para ler uma por vez."),
-    ("Carta 1: O desejo também chega depois", "Comece por aqui, com calma."),
-    ("Carta 2: O que acende e o que apaga você", "Siga para esta quando quiser."),
-    ("Carta 3: A janela", "Deixe esta para o fim. A porta está aberta."),
-]
-
-
-def imagem(arquivo):
-    return publish.url(f"despertar/{arquivo}")
-
+# O GitHub entrega PDF sem o tipo certo; o site da Vibelle entrega application/pdf.
+PDF = "https://sejavibelle.com.br/despertar/tres-cartas-para-voce.pdf"
 
 TENTATIVAS = [
-    ("texto_e_cartas", {"text": ABERTURA, "attachments": [
-        {"type": "image", "payload": {"url": imagem(a)}} for a in IMAGENS[1:]]}),
-    ("cartoes", {"attachment": {"type": "template", "payload": {"template_type": "generic", "elements": [
-        {"title": titulo, "subtitle": apoio, "image_url": imagem(a)} for a, (titulo, apoio) in zip(IMAGENS, CARTOES)]}}}),
+    ("pdf", {"attachment": {"type": "file", "payload": {"url": PDF}}}),
 ]
 
 
@@ -61,7 +47,7 @@ def testar(codigo, estado, agora):
         if ficha[nome] == "incerto":
             print(f"sem confirmação em {nome}: conferir no celular antes de tentar de novo")
             return None
-    print("a Meta recusou as duas formas")
+    print("a Meta recusou")
     return None
 
 

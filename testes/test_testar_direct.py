@@ -31,18 +31,14 @@ class Teste(unittest.TestCase):
         return {"id": id, "text": texto, "username": quem,
                 "timestamp": (AGORA - timedelta(minutes=minutos)).strftime("%Y-%m-%dT%H:%M:%S+0000")}
 
-    def test_texto_e_cartas_aceitos(self):
+    def test_pdf_aceito(self):
         r, e = self.rodar([self.c(), self.c("Despertar", "outra", id="C2")], [None])
-        self.assertEqual((r, len(e), e[0]["message"]["text"], len(e[0]["message"]["attachments"])), ("texto_e_cartas", 1, t.ABERTURA, 3))
-        self.assertEqual(e[0]["recipient"], {"comment_id": "C1"})
+        self.assertEqual((r, e), ("pdf", [{"recipient": {"comment_id": "C1"}, "message": {
+            "attachment": {"type": "file", "payload": {"url": t.PDF}}}}]))
 
-    def test_recusa_vai_para_cartoes(self):
-        r, e = self.rodar([self.c()], [d.Recusado("x"), None])
-        cartoes = e[1]["message"]["attachment"]["payload"]["elements"]
-        self.assertEqual((r, len(cartoes)), ("cartoes", 4))
-        for c in cartoes:
-            self.assertEqual(set(c), {"title", "subtitle", "image_url"})  # sem botão nem link
-            self.assertLessEqual(max(len(c["title"]), len(c["subtitle"])), 80)
+    def test_recusa_nao_manda_mais_nada(self):
+        r, e = self.rodar([self.c()], [d.Recusado("x")])
+        self.assertEqual((r, len(e)), (None, 1))
 
     def test_resposta_publica_so_depois_do_direct_e_uma_vez(self):
         estado, envios = d.Estado(), []
@@ -51,7 +47,7 @@ class Teste(unittest.TestCase):
                 mock.patch.object(t, "enviar", lambda *a: envios.append(a)), contextlib.redirect_stdout(io.StringIO()):
             with self.assertRaises(SystemExit):
                 t.responder("482731", "Oi, @{usuario}.", estado, AGORA)
-            estado.dados["testes"] = {"C1": {"texto_e_cartas": "ok"}}
+            estado.dados["testes"] = {"C1": {"pdf": "ok"}}
             for _ in range(2):
                 t.responder("482731", "Oi, @{usuario}.", estado, AGORA)
         self.assertEqual(envios, [("C1/replies", {"message": "Oi, @teste_conta."})])

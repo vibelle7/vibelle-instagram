@@ -6,10 +6,10 @@ on:
     inputs:
       modo:
         type: choice
-        options: [conferir, rodar, testar]
+        options: [conferir, rodar, localizar, testar]
         default: conferir
       codigo:
-        description: Só no modo testar, o código comentado pela conta de teste
+        description: Só nos modos localizar e testar, o código comentado pela conta de teste
         required: false
 permissions:
   contents: write
@@ -23,6 +23,7 @@ jobs:
           case "$MODO" in
             conferir) python3 despertar.py --conferir ;;
             rodar) python3 despertar.py ;;
+            localizar) python3 testar_direct.py "$CODIGO" --localizar ;;
             testar) python3 testar_direct.py "$CODIGO" ;;
           esac
         env:

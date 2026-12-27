@@ -45,7 +45,7 @@ class Teste(unittest.TestCase):
         self.assertEqual((r, len(e)), (None, 1))
 
     def test_nunca_age_sobre_outra_pessoa(self):
-        for cs in ([self.c("Despertar")], [self.c(minutos=90)], [self.c(), self.c(id="C2")], [self.c(quem=d.NOS)]):
+        for cs in ([self.c("Despertar")], [self.c(minutos=25 * 60)], [self.c(), self.c(id="C2")], [self.c(quem=d.NOS)]):
             with self.assertRaises(SystemExit):
                 self.rodar(cs, [])
         with self.assertRaises(SystemExit):

@@ -1,8 +1,9 @@
 """Teste controlado: a resposta privada a um comentário aceita as cartas em PDF?
 
 A documentação da Meta não diz. Só age sobre UM comentário cujo texto seja exatamente o
-código combinado, feito nas últimas 24 horas por uma conta de teste da Vibelle. Envia um
-PDF de quatro páginas: a abertura e as três cartas. Pedido da Vibelle em 27/12/2026.
+código combinado, feito nas últimas 24 horas por uma conta de teste da Vibelle. Pedido
+da Vibelle em 27/12/2026: o PDF (abertura, três cartas, fechamento) com o texto de abertura
+na mesma mensagem; só se a Meta recusar, o PDF sozinho.
 Quatro imagens sem texto já foram aceitas no mesmo dia.
 Uso: testar_direct.py CODIGO (seis dígitos ou mais)
 Com --localizar depois do código, só diz se o comentário chega ao robô: não envia nada
@@ -19,8 +20,12 @@ from despertar import Estado, ME, NOS, enviar, paginas, passo, quando
 # O GitHub entrega PDF sem o tipo certo; o site da Vibelle entrega application/pdf.
 PDF = "https://sejavibelle.com.br/despertar/tres-cartas-para-voce.pdf"
 
+ABERTURA = "Que bom que você chegou. Escrevi três cartas para você, para ler uma por vez. A porta está aberta."
+ARQUIVO = {"type": "file", "payload": {"url": PDF}}
+
 TENTATIVAS = [
-    ("pdf", {"attachment": {"type": "file", "payload": {"url": PDF}}}),
+    ("texto_e_pdf", {"text": ABERTURA, "attachment": ARQUIVO}),
+    ("pdf", {"attachment": ARQUIVO}),
 ]
 
 

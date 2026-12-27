@@ -31,14 +31,14 @@ class Teste(unittest.TestCase):
         return {"id": id, "text": texto, "username": quem,
                 "timestamp": (AGORA - timedelta(minutes=minutos)).strftime("%Y-%m-%dT%H:%M:%S+0000")}
 
-    def test_pdf_aceito(self):
+    def test_texto_e_pdf_aceitos(self):
         r, e = self.rodar([self.c(), self.c("Despertar", "outra", id="C2")], [None])
-        self.assertEqual((r, e), ("pdf", [{"recipient": {"comment_id": "C1"}, "message": {
-            "attachment": {"type": "file", "payload": {"url": t.PDF}}}}]))
+        self.assertEqual((r, e), ("texto_e_pdf", [{"recipient": {"comment_id": "C1"}, "message": {
+            "text": t.ABERTURA, "attachment": {"type": "file", "payload": {"url": t.PDF}}}}]))
 
-    def test_recusa_nao_manda_mais_nada(self):
-        r, e = self.rodar([self.c()], [d.Recusado("x")])
-        self.assertEqual((r, len(e)), (None, 1))
+    def test_recusa_vai_para_pdf_sozinho(self):
+        r, e = self.rodar([self.c()], [d.Recusado("x"), None])
+        self.assertEqual((r, len(e), set(e[1]["message"])), ("pdf", 2, {"attachment"}))
 
     def test_resposta_publica_so_depois_do_direct_e_uma_vez(self):
         estado, envios = d.Estado(), []

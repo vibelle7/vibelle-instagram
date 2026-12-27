@@ -1,11 +1,12 @@
-"""Fluxo DESPERTAR do @sejavibelle: comentário -> direct -> cartas.
+"""Fluxo DESPERTAR do @sejavibelle: comentário -> uma única mensagem no direct.
 
 1. Alguém comenta "Despertar" num dos posts de despertar.json.
-2. O robô manda a abertura no direct e só então responde ao comentário em público.
-3. A Meta permite UMA mensagem a quem só comentou. Quando a pessoa responde ao direct,
-   abre-se a janela de 24 h e saem as três cartas e o fechamento.
+2. O robô manda no direct a abertura com o botão que abre a página das três cartas.
+   A Meta permite UMA mensagem a quem só comentou, então tudo vai nela.
+3. Só depois de o direct sair, responde ao comentário em público.
+O robô nunca lê nem responde conversas: quem escreve de volta fala com a Vibelle.
 
-Uso: despertar.py             roda (só envia com "ligado" e "convite_aprovado" true)
+Uso: despertar.py             roda (só envia com "ligado" e "pagina_no_ar" true)
      despertar.py --conferir  só leitura: diz o que a Meta deixa ler
 
 Repositório PÚBLICO: nada de nomes, usuários, ids ou textos de terceiros no log nem em
@@ -13,7 +14,7 @@ arquivo aberto. O estado vai cifrado (chave derivada do IG_TOKEN) para o ramo "d
 Cada envio é registrado ANTES de acontecer: se algo cair no meio, o robô prefere não
 repetir, e o caso fica para conferência humana.
 """
-import json, os, re, subprocess, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
+import json, os, re, subprocess, sys, unicodedata, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 
 import publish
@@ -22,14 +23,12 @@ from publish import ME, call
 NOS = "sejavibelle"
 RAMO = "despertar-estado"
 JANELA_COMENTARIO = timedelta(days=6, hours=20)  # a Meta aceita 7 dias
-JANELA_CONVERSA = timedelta(hours=23)            # a Meta aceita 24 h
 MAX_POR_RODADA = 20
 
 # Só palavras que acompanham o pedido. Qualquer outra (crítica, pergunta, spam, @) fica para revisão.
 CORTESIA = set("""oi ola bom boa dia tarde noite eu quero queria gostaria de receber sim por favor pfv pf me envia
     envie enviar manda mande mandar as os cartas carta leituras leitura obrigada obrigado amei linda lindo
     aqui tambem tb vibelle sejavibelle a o e""".split())
-ACEITE = set("quero sim manda mande envia envie claro pode aceito despertar gostaria queria".split())
 
 
 def palavras(texto):
@@ -44,11 +43,6 @@ def suspeito(texto):
 def eh_despertar(texto):
     p = palavras(texto)
     return "despertar" in p and not suspeito(texto) and set(p) <= CORTESIA | {"despertar"}
-
-
-def aceitou(texto):
-    p = palavras(texto)
-    return bool(ACEITE & set(p)) and not suspeito(texto) and set(p) <= CORTESIA | ACEITE | {"primeira", "ler", "abrir"}
 
 
 def quando(s):
@@ -83,10 +77,10 @@ def enviar(caminho, corpo):
 
 
 class Estado:
-    """{"comentarios": {id: situação}, "pessoas": {id: {...}}}, cifrado no ramo RAMO."""
+    """{"comentarios": {id: situação}, "pessoas": [usuários já atendidos]}, cifrado no ramo RAMO."""
 
     def __init__(self):
-        self.dados = {"comentarios": {}, "pessoas": {}}
+        self.dados = {"comentarios": {}, "pessoas": []}
 
     def _git(self, *a, **k):
         return subprocess.run(["git", *a], check=True, capture_output=True, **k).stdout
@@ -142,6 +136,18 @@ def passo(estado, ficha, chave, acao):
     return ficha[chave] == "ok"
 
 
+def abrir(cfg, comentario):
+    destino = {"comment_id": comentario}
+    try:
+        enviar(f"{ME}/messages", {"recipient": destino, "message": {"attachment": {"type": "template", "payload": {
+            "template_type": "button", "text": cfg["abertura"],
+            "buttons": [{"type": "web_url", "url": cfg["pagina"], "title": cfg["botao"]}]}}}})
+    except Recusado as e:
+        # A Meta só documenta texto aqui. Recusa não gasta a mensagem: vai com o link escrito.
+        print(f"botão recusado ({e}); tentando com link")
+        enviar(f"{ME}/messages", {"recipient": destino, "message": {"text": f"{cfg['abertura']}\n\n{cfg['pagina']}"}})
+
+
 def comentarios(cfg, estado, agora, n):
     vistos, pessoas = estado.dados["comentarios"], estado.dados["pessoas"]
     desde = quando(cfg["desde"])
@@ -159,8 +165,8 @@ def comentarios(cfg, estado, agora, n):
                 if any(r.get("username") == NOS for r in c.get("replies", {}).get("data", [])):
                     vistos[c["id"]] = {"respondido_por_ela": True}
                     continue
-                # Uma sequência por pessoa, mesmo que comente de novo ou em outro post.
-                if any(p["usuario"] == usuario for p in pessoas.values()):
+                # Uma mensagem por pessoa, mesmo que comente de novo ou em outro post.
+                if usuario in pessoas:
                     vistos[c["id"]] = {"repetido": True}
                     continue
                 if n["novos"] >= MAX_POR_RODADA:
@@ -171,54 +177,18 @@ def comentarios(cfg, estado, agora, n):
             if any(f.get(k) for k in ("revisar", "respondido_por_ela", "repetido")):
                 continue
 
-            def abrir():
-                r = enviar(f"{ME}/messages", {"recipient": {"comment_id": c["id"]},
-                                              "message": {"text": cfg["abertura"] + "\n\n" + cfg["convite"]}})
-                pessoas[r["recipient_id"]] = {"usuario": usuario, "aberto": agora.isoformat()}
-
-            # O comentário diz "te escrevi no direct": só sai se o direct saiu.
-            if passo(estado, f, "direct", abrir):
+            if passo(estado, f, "direct", lambda: abrir(cfg, c["id"])):
+                if usuario not in pessoas:
+                    pessoas.append(usuario)
+                # O comentário diz "te escrevi no direct": só sai se o direct saiu.
                 passo(estado, f, "publico", lambda: enviar(
                     f"{c['id']}/replies", {"message": cfg["comentario_publico"].format(usuario=usuario)}))
 
 
-def conversas(cfg, estado, agora, n):
-    for pid, p in estado.dados["pessoas"].items():
-        if p.get("fechamento") or p.get("humano") or agora - quando(p["aberto"]) > timedelta(days=30):
-            continue
-        r = call("GET", f"{ME}/conversations", platform="instagram", user_id=pid,
-                 fields="messages.limit(20){created_time,from,message}")
-        if not r.get("data"):
-            continue
-        dela = [m for m in r["data"][0].get("messages", {}).get("data", [])
-                if m.get("from", {}).get("id") == pid and quando(m["created_time"]) >= quando(p["aberto"])]
-        if not dela:
-            continue
-        ultima = max(dela, key=lambda m: quando(m["created_time"]))
-        if not aceitou(ultima.get("message")) or agora - quando(ultima["created_time"]) > JANELA_CONVERSA:
-            p["humano"] = True  # escreveu outra coisa: quem responde é a Vibelle
-            n["revisar"] += 1
-            continue
-        for i, arq in enumerate(cfg["cartas"], 1):
-            if not passo(estado, p, f"carta{i}", lambda: enviar(f"{ME}/messages", {
-                    "recipient": {"id": pid},
-                    "message": {"attachment": {"type": "image", "payload": {"url": publish.url(arq)}}}})):
-                break
-            time.sleep(PAUSA)
-        else:
-            if passo(estado, p, "fechamento", lambda: enviar(
-                    f"{ME}/messages", {"recipient": {"id": pid}, "message": {"text": cfg["fechamento"]}})):
-                n["concluidos"] += 1
-
-
-PAUSA = 4
-
-
 def rodar(cfg, estado, agora):
-    n = {"novos": 0, "concluidos": 0, "revisar": 0}
+    n = {"novos": 0, "revisar": 0}
     try:
         comentarios(cfg, estado, agora, n)
-        conversas(cfg, estado, agora, n)
     finally:
         estado.salvar()
     print(json.dumps(n))
@@ -244,7 +214,7 @@ def main():
     cfg = json.load(open("despertar.json", encoding="utf-8"))
     if "--conferir" in sys.argv:
         return conferir(cfg)
-    if not (cfg["ligado"] is True and cfg["convite_aprovado"] is True and cfg["desde"]):
+    if not (cfg["ligado"] is True and cfg["pagina_no_ar"] is True and cfg["desde"]):
         print("DESPERTAR desligado: nada lido, nada enviado")
         return
     rodar(cfg, Estado().carregar(), datetime.now(timezone.utc))

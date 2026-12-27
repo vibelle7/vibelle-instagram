@@ -9,7 +9,6 @@ import despertar as d
 RAIZ = os.path.join(os.path.dirname(__file__), "..")
 AGORA = datetime(2027, 1, 10, 12, tzinfo=timezone.utc)
 ts = lambda **k: (AGORA - timedelta(**k)).strftime("%Y-%m-%dT%H:%M:%S+0000")
-d.PAUSA = 0
 
 
 class Falso(d.Estado):
@@ -24,7 +23,7 @@ class Fluxo(unittest.TestCase):
     def setUp(self):
         self.cfg = json.load(open(os.path.join(RAIZ, "despertar.json"), encoding="utf-8"))
         self.cfg.update(desde=ts(days=30), posts=["P"])
-        self.coment, self.msgs, self.envios, self.erro = [], [], [], {}
+        self.coment, self.envios, self.erro = [], [], {}
         self.estado = Falso()
         for alvo, f in (("call", self.ler), ("enviar", self.enviar)):
             p = mock.patch.object(d, alvo, f); p.start(); self.addCleanup(p.stop)
@@ -33,7 +32,7 @@ class Fluxo(unittest.TestCase):
         self.assertEqual(metodo, "GET")
         if caminho.endswith("/comments"):
             return {"data": self.coment}
-        return {"data": [{"messages": {"data": self.msgs}}]}
+        self.fail("o robô não pode ler conversas")
 
     def enviar(self, caminho, corpo):
         self.envios.append((caminho, corpo))
@@ -44,13 +43,9 @@ class Fluxo(unittest.TestCase):
     def comenta(self, texto, id="C1", quem="ana", **k):
         self.coment.append({"id": id, "text": texto, "username": quem, "timestamp": ts(**(k or {"hours": 1}))})
 
-    def responde(self, texto, **k):
-        t = (AGORA + timedelta(minutes=1)).isoformat() if not k else ts(**k)
-        self.msgs.insert(0, {"from": {"id": "IG1"}, "message": texto, "created_time": t})
-
-    def rodar(self, depois=0):
+    def rodar(self):
         with contextlib.redirect_stdout(io.StringIO()) as s:
-            d.rodar(self.cfg, self.estado, AGORA + timedelta(minutes=depois))
+            d.rodar(self.cfg, self.estado, AGORA)
         for proibido in ("ana", "IG1", "C1"):
             self.assertNotIn(proibido, s.getvalue())
 
@@ -60,12 +55,16 @@ class Fluxo(unittest.TestCase):
         self.assertEqual(len(self.envios), 2)
         self.assertEqual(self.envios[0][1]["recipient"], {"comment_id": "C1"})
         self.assertEqual(self.envios[1], ("C1/replies", {"message": "Despertar é um bom começo, @ana. Te escrevi no direct, com carinho. A porta está aberta."}))
-        self.responde("Quero!")
-        self.rodar(2); self.rodar(3)
-        self.assertEqual(len(self.envios), 6)
-        urls = [e[1]["message"]["attachment"]["payload"]["url"][-11:] for e in self.envios[2:5]]
-        self.assertEqual(urls, ["carta-1.jpg", "carta-2.jpg", "carta-3.jpg"])
-        self.assertEqual(self.envios[5][1]["message"]["text"], self.cfg["fechamento"])
+        msg = self.envios[0][1]["message"]["attachment"]["payload"]
+        self.assertEqual(msg["text"], self.cfg["abertura"])
+        self.assertEqual(msg["buttons"], [{"type": "web_url", "url": self.cfg["pagina"], "title": "Abrir as cartas"}])
+
+    def test_botao_recusado_vai_com_link(self):
+        self.comenta("despertar"); self.erro = {1: d.Recusado("x")}
+        self.rodar(); self.rodar()
+        self.assertEqual(len(self.envios), 3)
+        self.assertIn(self.cfg["pagina"], self.envios[1][1]["message"]["text"])
+        self.assertEqual(self.envios[2][0], "C1/replies")
 
     def test_mesma_pessoa_duas_vezes(self):
         self.comenta("despertar"); self.comenta("Despertar", id="C2")
@@ -80,20 +79,14 @@ class Fluxo(unittest.TestCase):
         self.assertEqual(self.envios, [])
 
     def test_direct_recusado_nao_responde_em_publico(self):
-        self.comenta("despertar"); self.erro = {1: d.Recusado("x")}
+        self.comenta("despertar"); self.erro = {1: d.Recusado("x"), 2: d.Recusado("x")}
+        self.rodar(); self.rodar()
+        self.assertEqual(len(self.envios), 2)
+
+    def test_direct_incerto_nao_repete_nem_responde(self):
+        self.comenta("despertar"); self.erro = {1: d.Incerto("timeout")}
         self.rodar(); self.rodar()
         self.assertEqual(len(self.envios), 1)
-
-    def test_carta_incerta_nao_repete(self):
-        self.comenta("despertar"); self.rodar(); self.responde("sim")
-        self.erro = {4: d.Incerto("timeout")}
-        self.rodar(2); self.rodar(3)
-        self.assertEqual(len(self.envios), 4)
-
-    def test_resposta_livre_vai_para_ela(self):
-        self.comenta("despertar"); self.rodar(); self.responde("não quero, parem")
-        self.rodar(2); self.rodar(3)
-        self.assertEqual(len(self.envios), 2)
 
     def test_palavra(self):
         for t in ("Despertar", "despertar!!", "DESPERTAR ❤️", "Oi, quero despertar", "Despertár por favor"):
@@ -114,7 +107,7 @@ class EstadoCifrado(unittest.TestCase):
             subprocess.run(["git", "init", "-q", "--bare", f"{t}/o"], check=True)
             subprocess.run(["git", "clone", "-q", f"{t}/o", f"{t}/c"], check=True, capture_output=True)
             with contextlib.chdir(f"{t}/c"):
-                e = d.Estado().carregar(); e.dados["pessoas"]["1"] = {"usuario": "ana"}; e.salvar(); e.salvar()
+                e = d.Estado().carregar(); e.dados["pessoas"].append("ana"); e.salvar(); e.salvar()
                 self.assertEqual(d.Estado().carregar().dados, e.dados)
                 bruto = subprocess.run(["git", "show", f"FETCH_HEAD:estado.enc"], capture_output=True).stdout
                 self.assertNotIn(b"ana", bruto)

@@ -11,4 +11,4 @@ Robô que publica o @sejavibelle no horário da grade, pela API oficial do Insta
 Só sai o que tiver `"aprovado": true` no agenda.json. Tudo entra como `false` até o Pereira aprovar.
 
 ## Fluxo DESPERTAR (desligado)
-`despertar.py` + `despertar.json`: quem comenta "Despertar" recebe a abertura no direct e uma resposta pública; quando responde ao direct, recebe as três cartas e o fechamento. O estado fica cifrado no ramo `despertar-estado`. Testes sem rede: `python3 -m unittest discover testes`.
+`despertar.py` + `despertar.json`: quem comenta "Despertar" recebe no direct uma única mensagem, com o botão da página das três cartas, e uma resposta pública. O estado fica cifrado no ramo `despertar-estado`. Testes sem rede: `python3 -m unittest discover testes`.

@@ -1,6 +1,6 @@
 name: Despertar
-# DESLIGADO: sem agendamento. Para ligar (só com o ok final da Vibelle): despertar.json
-# ("ligado", "pagina_no_ar" e "desde") e acrescentar um schedule aqui.
+# DESLIGADO. Para ligar (só com o ok final da Vibelle): "ligado" e "desde" em despertar.json
+# e o disparo de disparo.gs. O schedule do GitHub atrasa horas, por isso não é usado aqui.
 on:
   workflow_dispatch:
     inputs:

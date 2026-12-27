@@ -1,10 +1,6 @@
 {
  "ligado": false,
  "desde": null,
- "pagina_no_ar": false,
  "posts": ["18130743442931021", "17919223719563959"],
- "comentario_publico": "Despertar é um bom começo, @{usuario}. Te escrevi no direct, com carinho. A porta está aberta.",
- "abertura": "Que bom que você chegou. Escrevi três cartas para você, para ler uma por vez. A porta está aberta.",
- "botao": "Abrir as cartas",
- "pagina": "https://sejavibelle.com.br/despertar/"
+ "comentario_publico": "Despertar é um bom começo, @{usuario}. Te escrevi no direct, com carinho. A porta está aberta."
 }

@@ -13,10 +13,7 @@ import re, sys
 from datetime import datetime, timedelta, timezone
 
 import publish
-from despertar import Estado, ME, NOS, enviar, paginas, passo, quando
-
-IMAGENS = ["capa.jpg", "carta-1.jpg", "carta-2.jpg", "carta-3.jpg"]
-
+from despertar import Estado, IMAGENS, ME, NOS, enviar, paginas, passo, quando
 
 # O GitHub entrega PDF sem o tipo certo; o site da Vibelle entrega application/pdf.
 PDF = "https://sejavibelle.com.br/despertar/tres-cartas.pdf"

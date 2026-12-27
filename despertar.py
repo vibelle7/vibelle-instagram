@@ -1,12 +1,12 @@
 """Fluxo DESPERTAR do @sejavibelle: comentário -> uma única mensagem no direct.
 
 1. Alguém comenta "Despertar" num dos posts de despertar.json.
-2. O robô manda no direct a abertura com o botão que abre a página das três cartas.
+2. O robô manda no direct a capa e as três cartas, quatro imagens, sem link.
    A Meta permite UMA mensagem a quem só comentou, então tudo vai nela.
 3. Só depois de o direct sair, responde ao comentário em público.
 O robô nunca lê nem responde conversas: quem escreve de volta fala com a Vibelle.
 
-Uso: despertar.py             roda (só envia com "ligado" e "pagina_no_ar" true)
+Uso: despertar.py             roda (só envia com "ligado" true e "desde" preenchido)
      despertar.py --conferir  só leitura: diz o que a Meta deixa ler
 
 Repositório PÚBLICO: nada de nomes, usuários, ids ou textos de terceiros no log nem em
@@ -24,6 +24,7 @@ NOS = "sejavibelle"
 RAMO = "despertar-estado"
 JANELA_COMENTARIO = timedelta(days=6, hours=20)  # a Meta aceita 7 dias
 MAX_POR_RODADA = 20
+IMAGENS = ["capa.jpg", "carta-1.jpg", "carta-2.jpg", "carta-3.jpg"]
 
 # Só palavras que acompanham o pedido. Qualquer outra (crítica, pergunta, spam, @) fica para revisão.
 CORTESIA = set("""oi ola bom boa dia tarde noite eu quero queria gostaria de receber sim por favor pfv pf me envia
@@ -136,16 +137,10 @@ def passo(estado, ficha, chave, acao):
     return ficha[chave] == "ok"
 
 
-def abrir(cfg, comentario):
-    destino = {"comment_id": comentario}
-    try:
-        enviar(f"{ME}/messages", {"recipient": destino, "message": {"attachment": {"type": "template", "payload": {
-            "template_type": "button", "text": cfg["abertura"],
-            "buttons": [{"type": "web_url", "url": cfg["pagina"], "title": cfg["botao"]}]}}}})
-    except Recusado as e:
-        # A Meta só documenta texto aqui. Recusa não gasta a mensagem: vai com o link escrito.
-        print(f"botão recusado ({e}); tentando com link")
-        enviar(f"{ME}/messages", {"recipient": destino, "message": {"text": f"{cfg['abertura']}\n\n{cfg['pagina']}"}})
+def cartas(comentario):
+    """Capa + três cartas, quatro imagens numa só mensagem (aceito pela Meta no teste de 27/12/2026)."""
+    enviar(f"{ME}/messages", {"recipient": {"comment_id": comentario}, "message": {"attachments": [
+        {"type": "image", "payload": {"url": publish.url(f"despertar/{a}")}} for a in IMAGENS]}})
 
 
 def comentarios(cfg, estado, agora, n):
@@ -177,20 +172,24 @@ def comentarios(cfg, estado, agora, n):
             if any(f.get(k) for k in ("revisar", "respondido_por_ela", "repetido")):
                 continue
 
-            if passo(estado, f, "direct", lambda: abrir(cfg, c["id"])):
+            antes = dict(f)
+            if passo(estado, f, "direct", lambda: cartas(c["id"])):
                 if usuario not in pessoas:
                     pessoas.append(usuario)
                 # O comentário diz "te escrevi no direct": só sai se o direct saiu.
                 passo(estado, f, "publico", lambda: enviar(
                     f"{c['id']}/replies", {"message": cfg["comentario_publico"].format(usuario=usuario)}))
+            n["falhas"] += f != antes and any(v != "ok" for v in f.values())
 
 
 def rodar(cfg, estado, agora):
-    n = {"novos": 0, "revisar": 0}
+    n = {"novos": 0, "revisar": 0, "falhas": 0}
+    antes = json.dumps(estado.dados)
     try:
         comentarios(cfg, estado, agora, n)
     finally:
-        estado.salvar()
+        if json.dumps(estado.dados) != antes:
+            estado.salvar()
     print(json.dumps(n))
     return n
 
@@ -214,10 +213,12 @@ def main():
     cfg = json.load(open("despertar.json", encoding="utf-8"))
     if "--conferir" in sys.argv:
         return conferir(cfg)
-    if not (cfg["ligado"] is True and cfg["pagina_no_ar"] is True and cfg["desde"]):
+    if not (cfg["ligado"] is True and cfg["desde"]):
         print("DESPERTAR desligado: nada lido, nada enviado")
         return
-    rodar(cfg, Estado().carregar(), datetime.now(timezone.utc))
+    if rodar(cfg, Estado().carregar(), datetime.now(timezone.utc))["falhas"]:
+        # Rodada vermelha: o GitHub avisa por e-mail e a Vibelle responde essa pessoa à mão.
+        sys.exit("envio sem confirmação ou recusado: conferir no Instagram")
 
 
 if __name__ == "__main__":

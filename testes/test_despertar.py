@@ -45,9 +45,10 @@ class Fluxo(unittest.TestCase):
 
     def rodar(self):
         with contextlib.redirect_stdout(io.StringIO()) as s:
-            d.rodar(self.cfg, self.estado, AGORA)
+            n = d.rodar(self.cfg, self.estado, AGORA)
         for proibido in ("ana", "IG1", "C1"):
             self.assertNotIn(proibido, s.getvalue())
+        return n
 
     def test_sequencia_inteira_e_sem_duplicar(self):
         self.comenta("DESPERTAR 🤍")
@@ -55,16 +56,16 @@ class Fluxo(unittest.TestCase):
         self.assertEqual(len(self.envios), 2)
         self.assertEqual(self.envios[0][1]["recipient"], {"comment_id": "C1"})
         self.assertEqual(self.envios[1], ("C1/replies", {"message": "Despertar é um bom começo, @ana. Te escrevi no direct, com carinho. A porta está aberta."}))
-        msg = self.envios[0][1]["message"]["attachment"]["payload"]
-        self.assertEqual(msg["text"], self.cfg["abertura"])
-        self.assertEqual(msg["buttons"], [{"type": "web_url", "url": self.cfg["pagina"], "title": "Abrir as cartas"}])
+        anexos = self.envios[0][1]["message"]["attachments"]
+        self.assertEqual([a["payload"]["url"].rsplit("/", 1)[1] for a in anexos],
+                         ["capa.jpg", "carta-1.jpg", "carta-2.jpg", "carta-3.jpg"])
+        self.assertEqual({a["type"] for a in anexos}, {"image"})
 
-    def test_botao_recusado_vai_com_link(self):
-        self.comenta("despertar"); self.erro = {1: d.Recusado("x")}
-        self.rodar(); self.rodar()
-        self.assertEqual(len(self.envios), 3)
-        self.assertIn(self.cfg["pagina"], self.envios[1][1]["message"]["text"])
-        self.assertEqual(self.envios[2][0], "C1/replies")
+    def test_sem_novidade_nao_regrava(self):
+        self.comenta("despertar"); self.rodar()
+        antes = self.estado.salvos
+        self.rodar()
+        self.assertEqual(self.estado.salvos, antes)
 
     def test_mesma_pessoa_duas_vezes(self):
         self.comenta("despertar"); self.comenta("Despertar", id="C2")
@@ -79,9 +80,9 @@ class Fluxo(unittest.TestCase):
         self.assertEqual(self.envios, [])
 
     def test_direct_recusado_nao_responde_em_publico(self):
-        self.comenta("despertar"); self.erro = {1: d.Recusado("x"), 2: d.Recusado("x")}
-        self.rodar(); self.rodar()
-        self.assertEqual(len(self.envios), 2)
+        self.comenta("despertar"); self.erro = {1: d.Recusado("x")}
+        self.assertEqual([self.rodar()["falhas"], self.rodar()["falhas"]], [1, 0])
+        self.assertEqual(len(self.envios), 1)
 
     def test_direct_incerto_nao_repete_nem_responde(self):
         self.comenta("despertar"); self.erro = {1: d.Incerto("timeout")}

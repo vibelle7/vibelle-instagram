@@ -1,0 +1,56 @@
+import contextlib, io, os, sys, unittest
+from datetime import datetime, timedelta, timezone
+from unittest import mock
+
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
+import despertar as d
+import testar_direct as t
+
+AGORA = datetime(2027, 1, 10, 12, tzinfo=timezone.utc)
+
+
+class Teste(unittest.TestCase):
+    def rodar(self, comentarios, respostas, codigo="482731"):
+        envios, fila = [], iter(respostas)
+
+        def enviar(caminho, corpo):
+            envios.append(corpo)
+            r = next(fila)
+            if isinstance(r, Exception):
+                raise r
+
+        estado = d.Estado()
+        estado.salvar = lambda: None
+        with mock.patch.object(t, "paginas", lambda *a, **k: iter(comentarios)), \
+                mock.patch.object(t, "enviar", enviar), contextlib.redirect_stdout(io.StringIO()) as s:
+            r = t.testar(codigo, ["P"], estado, AGORA)
+        self.assertNotIn("teste_conta", s.getvalue())
+        return r, envios
+
+    def c(self, texto="482731", quem="teste_conta", minutos=5, id="C1"):
+        return {"id": id, "text": texto, "username": quem,
+                "timestamp": (AGORA - timedelta(minutes=minutos)).strftime("%Y-%m-%dT%H:%M:%S+0000")}
+
+    def test_imagens_aceitas(self):
+        r, e = self.rodar([self.c(), self.c("Despertar", "outra", id="C2")], [None])
+        self.assertEqual((r, len(e), len(e[0]["message"]["attachments"])), ("quatro_imagens", 1, 4))
+        self.assertEqual(e[0]["recipient"], {"comment_id": "C1"})
+
+    def test_recusa_vai_para_pdf(self):
+        r, e = self.rodar([self.c()], [d.Recusado("x"), None])
+        self.assertEqual((r, e[1]["message"]["attachment"]["type"]), ("pdf", "file"))
+
+    def test_incerto_para(self):
+        r, e = self.rodar([self.c()], [d.Incerto("x")])
+        self.assertEqual((r, len(e)), (None, 1))
+
+    def test_nunca_age_sobre_outra_pessoa(self):
+        for cs in ([self.c("Despertar")], [self.c(minutos=90)], [self.c(), self.c(id="C2")], [self.c(quem=d.NOS)]):
+            with self.assertRaises(SystemExit):
+                self.rodar(cs, [])
+        with self.assertRaises(SystemExit):
+            self.rodar([self.c("despertar")], [], codigo="despertar")
+
+
+if __name__ == "__main__":
+    unittest.main()

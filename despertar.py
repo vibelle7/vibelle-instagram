@@ -235,8 +235,9 @@ def conferir(cfg):
         r = call("GET", f"{ME}/conversations", platform="instagram", fields="id", limit="5")
         print(f"conversas do direct: acesso ok, {len(r.get('data', []))} nesta página")
     except Exception as e:
-        achado = re.search(r'"code":\s*(\d+)(?:.*?"error_subcode":\s*(\d+))?', str(e))
-        print("conversas do direct: recusado, código", achado.groups() if achado else type(e).__name__)
+        # Erro de permissão descreve o app, não pessoas: pode ir para o log.
+        achado = re.search(r'"message":\s*"([^"]*)".*?"code":\s*(\d+)', str(e))
+        print("conversas do direct: recusado,", achado.groups() if achado else type(e).__name__)
 
 
 def main():

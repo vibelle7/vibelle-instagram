@@ -7,7 +7,7 @@ código combinado, feito na última hora por uma conta de teste da Vibelle. Orde
 Para no primeiro aceite. Uso: testar_direct.py CODIGO (seis dígitos ou mais)
 Log público: só códigos de erro, nunca usuário ou texto.
 """
-import json, re, sys
+import re, sys
 from datetime import datetime, timedelta, timezone
 
 import publish
@@ -30,8 +30,10 @@ TENTATIVAS = [
 ]
 
 
-def achar(codigo, posts, agora):
-    achados = [c for p in posts for c in paginas(f"{p}/comments", fields="id,text,timestamp,username", limit="50")
+def achar(codigo, agora):
+    """Procura o código em todos os posts: quem identifica o teste é o código, não o post."""
+    campos = "id,comments.limit(50){id,text,timestamp,username}"
+    achados = [c for m in paginas(f"{ME}/media", fields=campos, limit="50") for c in m.get("comments", {}).get("data", [])
                if (c.get("text") or "").strip() == codigo and c.get("username") != NOS
                and agora - quando(c["timestamp"]) < timedelta(hours=1)]
     if len(achados) != 1:
@@ -39,10 +41,10 @@ def achar(codigo, posts, agora):
     return achados[0]["id"]
 
 
-def testar(codigo, posts, estado, agora):
+def testar(codigo, estado, agora):
     if not re.fullmatch(r"\d{6,}", codigo):
         raise SystemExit("nada enviado: o código precisa ter seis dígitos ou mais")
-    comentario = achar(codigo, posts, agora)
+    comentario = achar(codigo, agora)
     ficha = estado.dados.setdefault("testes", {}).setdefault(comentario, {})
     for nome, mensagem in TENTATIVAS:
         if passo(estado, ficha, nome, lambda: enviar(f"{ME}/messages", {"recipient": {"comment_id": comentario}, "message": mensagem})):
@@ -57,7 +59,6 @@ def testar(codigo, posts, estado, agora):
 
 if __name__ == "__main__":
     try:
-        cfg = json.load(open("despertar.json", encoding="utf-8"))
-        testar(sys.argv[1], cfg["posts"], Estado().carregar(), datetime.now(timezone.utc))
+        testar(sys.argv[1], Estado().carregar(), datetime.now(timezone.utc))
     except Exception as e:
         sys.exit(f"falhou: {type(e).__name__}")

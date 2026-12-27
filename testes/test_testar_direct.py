@@ -21,9 +21,9 @@ class Teste(unittest.TestCase):
 
         estado = d.Estado()
         estado.salvar = lambda: None
-        with mock.patch.object(t, "paginas", lambda *a, **k: iter(comentarios)), \
+        with mock.patch.object(t, "paginas", lambda *a, **k: iter([{"id": "P0"}, {"id": "P", "comments": {"data": comentarios}}])), \
                 mock.patch.object(t, "enviar", enviar), contextlib.redirect_stdout(io.StringIO()) as s:
-            r = t.testar(codigo, ["P"], estado, AGORA)
+            r = t.testar(codigo, estado, AGORA)
         self.assertNotIn("teste_conta", s.getvalue())
         return r, envios
 

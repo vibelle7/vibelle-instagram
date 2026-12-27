@@ -1,9 +1,10 @@
-"""Teste controlado: a resposta privada a um comentário aceita as cartas em imagem?
+"""Teste controlado: a resposta privada a um comentário aceita texto junto das cartas?
 
 A documentação da Meta não diz. Só age sobre UM comentário cujo texto seja exatamente o
 código combinado, feito nas últimas 24 horas por uma conta de teste da Vibelle. Ordem:
-1. capa + três cartas, quatro imagens numa única mensagem;
-2. só se a Meta recusar, um PDF com as três cartas.
+1. o texto de abertura e as três cartas em imagem, numa única mensagem;
+2. só se a Meta recusar, quatro cartões deslizantes com imagem, título e apoio, sem botão.
+Capa + três cartas sem texto já foi aceito em 27/12/2026.
 Para no primeiro aceite. Uso: testar_direct.py CODIGO (seis dígitos ou mais)
 Com --localizar depois do código, só diz se o comentário chega ao robô: não envia nada
 e não depende do acesso ao direct.
@@ -16,17 +17,24 @@ from datetime import datetime, timedelta, timezone
 import publish
 from despertar import Estado, IMAGENS, ME, NOS, enviar, paginas, passo, quando
 
-# O GitHub entrega PDF sem o tipo certo; o site da Vibelle entrega application/pdf.
-PDF = "https://sejavibelle.com.br/despertar/tres-cartas.pdf"
+ABERTURA = "Que bom que você chegou. Escrevi três cartas para você, para ler uma por vez. A porta está aberta."
+CARTOES = [
+    ("Que bom que você chegou", "Escrevi três cartas para você, para ler uma por vez."),
+    ("Carta 1: O desejo também chega depois", "Comece por aqui, com calma."),
+    ("Carta 2: O que acende e o que apaga você", "Siga para esta quando quiser."),
+    ("Carta 3: A janela", "Deixe esta para o fim. A porta está aberta."),
+]
 
 
-def anexo(tipo, url):
-    return {"type": tipo, "payload": {"url": url}}
+def imagem(arquivo):
+    return publish.url(f"despertar/{arquivo}")
 
 
 TENTATIVAS = [
-    ("quatro_imagens", {"attachments": [anexo("image", publish.url(f"despertar/{a}")) for a in IMAGENS]}),
-    ("pdf", {"attachment": anexo("file", PDF)}),
+    ("texto_e_cartas", {"text": ABERTURA, "attachments": [
+        {"type": "image", "payload": {"url": imagem(a)}} for a in IMAGENS[1:]]}),
+    ("cartoes", {"attachment": {"type": "template", "payload": {"template_type": "generic", "elements": [
+        {"title": titulo, "subtitle": apoio, "image_url": imagem(a)} for a, (titulo, apoio) in zip(IMAGENS, CARTOES)]}}}),
 ]
 
 
@@ -60,7 +68,7 @@ def testar(codigo, estado, agora):
 def responder(codigo, texto, estado, agora):
     c = achar(codigo, agora)
     ficha = estado.dados.get("testes", {}).get(c["id"], {})
-    if "ok" not in (ficha.get("quatro_imagens"), ficha.get("pdf")):
+    if not any(ficha.get(nome) == "ok" for nome, _ in TENTATIVAS):
         raise SystemExit("nada publicado: o direct deste comentário não saiu")
     ja = ficha.get("publico")
     if passo(estado, ficha, "publico", lambda: enviar(f"{c['id']}/replies", {"message": texto.format(usuario=c["username"])})):

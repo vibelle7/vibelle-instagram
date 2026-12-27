@@ -197,11 +197,13 @@ def rodar(cfg, estado, agora):
 def conferir(cfg):
     """Só leitura; imprime apenas contagens e códigos de erro."""
     # Compara os dois caminhos de leitura em todo post que o Instagram diz ter comentário.
-    for m in paginas(f"{ME}/media", fields="id,comments_count,comments.limit(50){id}", limit="50"):
+    for m in paginas(f"{ME}/media", fields="id,timestamp,media_product_type,comments_count,comments.limit(50){id,username}", limit="50"):
         if m["id"] in cfg["posts"] or m.get("comments_count"):
             direto = sum(1 for _ in paginas(f"{m['id']}/comments", fields="id", limit="50"))
-            junto = len(m.get("comments", {}).get("data", []))
-            print(f"post {m['id']}: Instagram conta {m.get('comments_count')}, a API entrega {direto} direto e {junto} junto do post")
+            lidos = m.get("comments", {}).get("data", [])
+            nossos = sum(c.get("username") == NOS for c in lidos)
+            print(f"post {m['id']}: Instagram conta {m.get('comments_count')}, a API entrega {direto} direto e {len(lidos)} junto "
+                  f"({nossos} da própria Vibelle); {m['media_product_type']} de {m['timestamp'][:10]}")
     try:
         r = call("GET", f"{ME}/conversations", platform="instagram", fields="id", limit="5")
         print(f"conversas do direct: acesso ok, {len(r.get('data', []))} nesta página")

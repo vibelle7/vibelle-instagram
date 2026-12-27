@@ -16,13 +16,17 @@ from despertar import Estado, ME, NOS, enviar, paginas, passo, quando
 IMAGENS = ["capa.jpg", "carta-1.jpg", "carta-2.jpg", "carta-3.jpg"]
 
 
-def anexo(tipo, arquivo):
-    return {"type": tipo, "payload": {"url": publish.url(f"despertar/{arquivo}")}}
+# O GitHub entrega PDF sem o tipo certo; o site da Vibelle entrega application/pdf.
+PDF = "https://sejavibelle.com.br/despertar/tres-cartas.pdf"
+
+
+def anexo(tipo, url):
+    return {"type": tipo, "payload": {"url": url}}
 
 
 TENTATIVAS = [
-    ("quatro_imagens", {"attachments": [anexo("image", a) for a in IMAGENS]}),
-    ("pdf", {"attachment": anexo("file", "tres-cartas.pdf")}),
+    ("quatro_imagens", {"attachments": [anexo("image", publish.url(f"despertar/{a}")) for a in IMAGENS]}),
+    ("pdf", {"attachment": anexo("file", PDF)}),
 ]
 
 

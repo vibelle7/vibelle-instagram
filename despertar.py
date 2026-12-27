@@ -1,9 +1,9 @@
 """Fluxo DESPERTAR do @sejavibelle: comentário -> uma única mensagem no direct.
 
 1. Alguém comenta "Despertar" num dos posts de despertar.json.
-2. O robô manda no direct a capa e as três cartas, quatro imagens, sem link.
+2. O robô responde ao comentário em público.
+3. Logo em seguida manda no direct a capa e as três cartas, quatro imagens, sem link.
    A Meta permite UMA mensagem a quem só comentou, então tudo vai nela.
-3. Só depois de o direct sair, responde ao comentário em público.
 O robô nunca lê nem responde conversas: quem escreve de volta fala com a Vibelle.
 
 Uso: despertar.py             roda (só envia com "ligado" true e "desde" preenchido)
@@ -173,12 +173,13 @@ def comentarios(cfg, estado, agora, n):
                 continue
 
             antes = dict(f)
-            if passo(estado, f, "direct", lambda: cartas(c["id"])):
-                if usuario not in pessoas:
-                    pessoas.append(usuario)
-                # O comentário diz "te escrevi no direct": só sai se o direct saiu.
-                passo(estado, f, "publico", lambda: enviar(
-                    f"{c['id']}/replies", {"message": cfg["comentario_publico"].format(usuario=usuario)}))
+            passo(estado, f, "publico", lambda: enviar(
+                f"{c['id']}/replies", {"message": cfg["comentario_publico"].format(usuario=usuario)}))
+            # As cartas são a promessa: vão mesmo que a resposta pública falhe.
+            passo(estado, f, "direct", lambda: cartas(c["id"]))
+            # Só quem teve o direct recusado pode tentar com outro comentário.
+            if f["direct"] != "recusado" and usuario not in pessoas:
+                pessoas.append(usuario)
             n["falhas"] += f != antes and any(v != "ok" for v in f.values())
 
 

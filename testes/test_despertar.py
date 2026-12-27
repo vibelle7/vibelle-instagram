@@ -54,9 +54,9 @@ class Fluxo(unittest.TestCase):
         self.comenta("DESPERTAR 🤍")
         self.rodar(); self.rodar()
         self.assertEqual(len(self.envios), 2)
-        self.assertEqual(self.envios[0][1]["recipient"], {"comment_id": "C1"})
-        self.assertEqual(self.envios[1], ("C1/replies", {"message": "Despertar é um bom começo, @ana. Te escrevi no direct, com carinho. A porta está aberta."}))
-        anexos = self.envios[0][1]["message"]["attachments"]
+        self.assertEqual(self.envios[0], ("C1/replies", {"message": "Despertar é um bom começo, @ana. Te escrevi no direct, com carinho. A porta está aberta."}))
+        self.assertEqual(self.envios[1][1]["recipient"], {"comment_id": "C1"})
+        anexos = self.envios[1][1]["message"]["attachments"]
         self.assertEqual([a["payload"]["url"].rsplit("/", 1)[1] for a in anexos],
                          ["capa.jpg", "carta-1.jpg", "carta-2.jpg", "carta-3.jpg"])
         self.assertEqual({a["type"] for a in anexos}, {"image"})
@@ -79,15 +79,20 @@ class Fluxo(unittest.TestCase):
         self.rodar()
         self.assertEqual(self.envios, [])
 
-    def test_direct_recusado_nao_responde_em_publico(self):
-        self.comenta("despertar"); self.erro = {1: d.Recusado("x")}
+    def test_direct_recusado_avisa_e_nao_repete(self):
+        self.comenta("despertar"); self.erro = {2: d.Recusado("x")}
         self.assertEqual([self.rodar()["falhas"], self.rodar()["falhas"]], [1, 0])
-        self.assertEqual(len(self.envios), 1)
+        self.assertEqual(len(self.envios), 2)
 
-    def test_direct_incerto_nao_repete_nem_responde(self):
-        self.comenta("despertar"); self.erro = {1: d.Incerto("timeout")}
+    def test_direct_incerto_nao_repete_nem_com_outro_comentario(self):
+        self.comenta("despertar"); self.comenta("despertar", id="C2"); self.erro = {2: d.Incerto("timeout")}
         self.rodar(); self.rodar()
-        self.assertEqual(len(self.envios), 1)
+        self.assertEqual(len(self.envios), 2)
+
+    def test_resposta_publica_falha_e_cartas_vao(self):
+        self.comenta("despertar"); self.erro = {1: d.Recusado("x")}
+        self.assertEqual(self.rodar()["falhas"], 1); self.rodar()
+        self.assertEqual([c for c, _ in self.envios], ["C1/replies", f"{d.ME}/messages"])
 
     def test_palavra(self):
         for t in ("Despertar", "despertar!!", "DESPERTAR ❤️", "Oi, quero despertar", "Despertár por favor"):

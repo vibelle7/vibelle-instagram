@@ -40,6 +40,18 @@ class Teste(unittest.TestCase):
         r, e = self.rodar([self.c()], [d.Recusado("x"), None])
         self.assertEqual((r, e[1]["message"]["attachment"]["type"]), ("pdf", "file"))
 
+    def test_resposta_publica_so_depois_do_direct_e_uma_vez(self):
+        estado, envios = d.Estado(), []
+        estado.salvar = lambda: None
+        with mock.patch.object(t, "paginas", lambda *a, **k: iter([{"id": "P", "comments": {"data": [self.c()]}}])), \
+                mock.patch.object(t, "enviar", lambda *a: envios.append(a)), contextlib.redirect_stdout(io.StringIO()):
+            with self.assertRaises(SystemExit):
+                t.responder("482731", "Oi, @{usuario}.", estado, AGORA)
+            estado.dados["testes"] = {"C1": {"quatro_imagens": "ok"}}
+            for _ in range(2):
+                t.responder("482731", "Oi, @{usuario}.", estado, AGORA)
+        self.assertEqual(envios, [("C1/replies", {"message": "Oi, @teste_conta."})])
+
     def test_incerto_para(self):
         r, e = self.rodar([self.c()], [d.Incerto("x")])
         self.assertEqual((r, len(e)), (None, 1))

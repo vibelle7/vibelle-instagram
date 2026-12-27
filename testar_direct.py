@@ -7,9 +7,10 @@ código combinado, feito nas últimas 24 horas por uma conta de teste da Vibelle
 Para no primeiro aceite. Uso: testar_direct.py CODIGO (seis dígitos ou mais)
 Com --localizar depois do código, só diz se o comentário chega ao robô: não envia nada
 e não depende do acesso ao direct.
+Com --responder, publica a resposta aprovada nesse comentário, só se o direct já saiu.
 Log público: só códigos de erro, nunca usuário ou texto.
 """
-import re, sys
+import json, re, sys
 from datetime import datetime, timedelta, timezone
 
 import publish
@@ -39,11 +40,11 @@ def achar(codigo, agora):
                and agora - quando(c["timestamp"]) < timedelta(hours=24)]
     if len(achados) != 1:
         raise SystemExit(f"nada enviado: {len(achados)} comentário(s) com o código (precisa ser exatamente 1)")
-    return achados[0]["id"]
+    return achados[0]
 
 
 def testar(codigo, estado, agora):
-    comentario = achar(codigo, agora)
+    comentario = achar(codigo, agora)["id"]
     ficha = estado.dados.setdefault("testes", {}).setdefault(comentario, {})
     for nome, mensagem in TENTATIVAS:
         if passo(estado, ficha, nome, lambda: enviar(f"{ME}/messages", {"recipient": {"comment_id": comentario}, "message": mensagem})):
@@ -56,12 +57,28 @@ def testar(codigo, estado, agora):
     return None
 
 
+def responder(codigo, texto, estado, agora):
+    c = achar(codigo, agora)
+    ficha = estado.dados.get("testes", {}).get(c["id"], {})
+    if "ok" not in (ficha.get("quatro_imagens"), ficha.get("pdf")):
+        raise SystemExit("nada publicado: o direct deste comentário não saiu")
+    ja = ficha.get("publico")
+    if passo(estado, ficha, "publico", lambda: enviar(f"{c['id']}/replies", {"message": texto.format(usuario=c["username"])})):
+        print("resposta pública já estava no ar" if ja else "ACEITO: resposta pública")
+        return True
+    print("resposta pública não confirmada: conferir no Instagram")
+    return False
+
+
 if __name__ == "__main__":
     try:
         agora = datetime.now(timezone.utc)
         if "--localizar" in sys.argv[2:]:
             achar(sys.argv[1], agora)
             print("o comentário CHEGOU ao robô; nada foi enviado")
+        elif "--responder" in sys.argv[2:]:
+            texto = json.load(open("despertar.json", encoding="utf-8"))["comentario_publico"]
+            responder(sys.argv[1], texto, Estado().carregar(), agora)
         else:
             testar(sys.argv[1], Estado().carregar(), agora)
     except Exception as e:

@@ -6,10 +6,10 @@ on:
     inputs:
       modo:
         type: choice
-        options: [conferir, rodar, localizar, testar]
+        options: [conferir, rodar, localizar, testar, responder]
         default: conferir
       codigo:
-        description: Só nos modos localizar e testar, o código comentado pela conta de teste
+        description: Só nos modos localizar, testar e responder, o código comentado pela conta de teste
         required: false
 permissions:
   contents: write
@@ -25,6 +25,7 @@ jobs:
             rodar) python3 despertar.py ;;
             localizar) python3 testar_direct.py "$CODIGO" --localizar ;;
             testar) python3 testar_direct.py "$CODIGO" ;;
+            responder) python3 testar_direct.py "$CODIGO" --responder ;;
           esac
         env:
           MODO: ${{ inputs.modo }}

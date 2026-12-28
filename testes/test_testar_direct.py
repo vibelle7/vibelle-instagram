@@ -10,7 +10,7 @@ AGORA = datetime(2027, 1, 10, 12, tzinfo=timezone.utc)
 
 
 class Teste(unittest.TestCase):
-    def rodar(self, comentarios, erros=None, codigo="Despertar", post=t.POST_TESTE, vezes=1):
+    def rodar(self, comentarios, erros=None, codigo="Despertar", post="P", vezes=1):
         envios, estado = [], d.Estado()
         estado.salvar = lambda: None
 
@@ -22,10 +22,10 @@ class Teste(unittest.TestCase):
         def paginas(caminho, **k):
             if caminho.endswith("/media"):
                 return iter([{"id": "P0", "permalink": "x/p/outro/"},
-                             {"id": "P", "permalink": f"x/p/{post}/", "comments": {"data": comentarios}}])
+                             {"id": "P", "permalink": "x/p/teste/", "comments": {"data": comentarios}}])
             return iter(comentarios)
 
-        with mock.patch.object(t, "paginas", paginas), mock.patch.object(t, "enviar", enviar), \
+        with mock.patch.object(t, "paginas", paginas), mock.patch.object(t, "POST_TESTE", post), mock.patch.object(t, "enviar", enviar), \
                 mock.patch.object(d, "enviar", enviar), contextlib.redirect_stdout(io.StringIO()) as s:
             for _ in range(vezes):
                 r = t.testar(codigo, "Texto aprovado.", estado, AGORA)
@@ -50,7 +50,7 @@ class Teste(unittest.TestCase):
         self.assertEqual((r, len(e)), (False, 2))
 
     def test_nunca_age_sobre_outra_pessoa(self):
-        for cs, k in (([self.c()], {"post": "carrossel"}), ([self.c(minutos=25 * 60)], {}), ([self.c(), self.c(id="C2")], {}),
+        for cs, k in (([self.c()], {"post": "carrossel"}), ([self.c(minutos=100)], {}), ([self.c("482731", minutos=25 * 60)], {"codigo": "482731"}), ([self.c(), self.c(id="C2")], {}),
                       ([self.c(quem=d.NOS)], {}), ([self.c("Despertar é golpe?")], {}), ([self.c("oi")], {"codigo": "oi"})):
             with self.assertRaises(SystemExit):
                 self.rodar(cs, **k)

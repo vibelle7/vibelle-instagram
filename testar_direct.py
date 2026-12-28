@@ -1,9 +1,9 @@
 """Teste controlado do fluxo DESPERTAR em UM comentário de uma conta amiga da Vibelle.
 
 Uso: testar_direct.py CODIGO, em que CODIGO é:
-  DESPERTAR             a própria palavra, só no post antigo POST_TESTE
+  DESPERTAR             a própria palavra, só no post POST_TESTE e na última hora e meia
   seis dígitos ou mais  um código combinado, em qualquer post
-Só age se houver exatamente um comentário assim nas últimas 24 horas. Faz o mesmo que o
+Só age se houver exatamente um comentário assim na janela (24 horas para o código). Faz o mesmo que o
 robô faria: resposta pública e, em seguida, o direct com o link de A Carta. Nunca repete.
 Com --localizar depois do código, só diz se o comentário chega ao robô: não envia nada.
 Log público: só códigos de erro, nunca usuário ou texto.
@@ -13,7 +13,8 @@ from datetime import datetime, timedelta, timezone
 
 from despertar import Estado, ME, NOS, carta, eh_despertar, enviar, paginas, passo, quando
 
-POST_TESTE = "DhDj3_ojyeQ"  # antigo, de baixo movimento; nunca o carrossel impulsionado
+POST_TESTE = "18130743442931021"  # carrossel "Seu desejo não sumiu", escolhido pela Vibelle em 28/12/2026
+JANELA_PALAVRA = timedelta(minutes=90)  # curta: outras pessoas também comentam nesse post
 
 
 def achar(codigo, agora):
@@ -24,20 +25,23 @@ def achar(codigo, agora):
     def serve(texto):
         return eh_despertar(texto) if palavra else (texto or "").strip() == codigo
 
-    achados, viu_post = {}, False
-    for m in paginas(f"{ME}/media", fields="id,permalink,comments.limit(50){id,text,timestamp,username}", limit="50"):
-        do_teste = POST_TESTE in m.get("permalink", "")
+    achados, viu_post = {}, None
+    janela = JANELA_PALAVRA if palavra else timedelta(hours=24)
+    for m in paginas(f"{ME}/media", fields="id,permalink,comments_count,comments.limit(50){id,text,timestamp,username}", limit="50"):
+        do_teste = m["id"] == POST_TESTE
         if palavra and not do_teste:
             continue
-        viu_post |= do_teste
         lidos = list(m.get("comments", {}).get("data", []))
         if do_teste:  # a leitura direta às vezes traz o que a outra não traz
             lidos += paginas(f"{m['id']}/comments", fields="id,text,timestamp,username", limit="50")
+        if do_teste:
+            viu_post = m.get("permalink")
+            print(f"post de teste {viu_post}: Instagram conta {m.get('comments_count')}, chegam {len({c['id'] for c in lidos})}")
         for c in lidos:
-            if serve(c.get("text")) and c.get("username") != NOS and agora - quando(c["timestamp"]) < timedelta(hours=24):
+            if serve(c.get("text")) and c.get("username") != NOS and agora - quando(c["timestamp"]) < janela:
                 achados[c["id"]] = c
     if len(achados) != 1:
-        raise SystemExit(f"nada enviado: {len(achados)} comentário(s) de teste (precisa ser exatamente 1); post de teste {'encontrado' if viu_post else 'NÃO encontrado'}")
+        raise SystemExit(f"nada enviado: {len(achados)} comentário(s) de teste (precisa ser exatamente 1){'' if viu_post else '; post de teste NÃO encontrado'}")
     return next(iter(achados.values()))
 
 
@@ -54,8 +58,8 @@ if __name__ == "__main__":
     try:
         agora = datetime.now(timezone.utc)
         if "--localizar" in sys.argv[2:]:
-            achar(sys.argv[1], agora)
-            print("o comentário CHEGOU ao robô; nada foi enviado")
+            hora = quando(achar(sys.argv[1], agora)["timestamp"]) - timedelta(hours=3)
+            print(f"o comentário CHEGOU ao robô, feito às {hora:%H:%M} de Brasília; nada foi enviado")
         else:
             texto = json.load(open("despertar.json", encoding="utf-8"))["comentario_publico"]
             if not testar(sys.argv[1], texto, Estado().carregar(), agora):

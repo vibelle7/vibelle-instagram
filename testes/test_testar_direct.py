@@ -10,58 +10,50 @@ AGORA = datetime(2027, 1, 10, 12, tzinfo=timezone.utc)
 
 
 class Teste(unittest.TestCase):
-    def rodar(self, comentarios, respostas, codigo="482731"):
-        envios, fila = [], iter(respostas)
+    def rodar(self, comentarios, erros=None, codigo="Despertar", post=t.POST_TESTE, vezes=1):
+        envios, estado = [], d.Estado()
+        estado.salvar = lambda: None
 
         def enviar(caminho, corpo):
-            envios.append(corpo)
-            r = next(fila)
-            if isinstance(r, Exception):
-                raise r
+            envios.append((caminho, corpo))
+            if len(envios) in (erros or {}):
+                raise erros[len(envios)]
 
-        estado = d.Estado()
-        estado.salvar = lambda: None
-        with mock.patch.object(t, "paginas", lambda *a, **k: iter([{"id": "P0"}, {"id": "P", "comments": {"data": comentarios}}])), \
-                mock.patch.object(t, "enviar", enviar), contextlib.redirect_stdout(io.StringIO()) as s:
-            r = t.testar(codigo, estado, AGORA)
+        def paginas(caminho, **k):
+            if caminho.endswith("/media"):
+                return iter([{"id": "P0", "permalink": "x/p/outro/"},
+                             {"id": "P", "permalink": f"x/p/{post}/", "comments": {"data": comentarios}}])
+            return iter(comentarios)
+
+        with mock.patch.object(t, "paginas", paginas), mock.patch.object(t, "enviar", enviar), \
+                mock.patch.object(d, "enviar", enviar), contextlib.redirect_stdout(io.StringIO()) as s:
+            for _ in range(vezes):
+                r = t.testar(codigo, "Texto aprovado.", estado, AGORA)
         self.assertNotIn("teste_conta", s.getvalue())
         return r, envios
 
-    def c(self, texto="482731", quem="teste_conta", minutos=5, id="C1"):
+    def c(self, texto="Despertar", quem="teste_conta", minutos=5, id="C1"):
         return {"id": id, "text": texto, "username": quem,
                 "timestamp": (AGORA - timedelta(minutes=minutos)).strftime("%Y-%m-%dT%H:%M:%S+0000")}
 
-    def test_texto_e_pdf_aceitos(self):
-        r, e = self.rodar([self.c(), self.c("Despertar", "outra", id="C2")], [None])
-        self.assertEqual((r, e), ("texto_e_pdf", [{"recipient": {"comment_id": "C1"}, "message": {
-            "text": t.ABERTURA, "attachment": t.ARQUIVO}}]))
+    ESPERADO = [("C1/replies", {"message": "Texto aprovado."}),
+                (f"{d.ME}/messages", {"recipient": {"comment_id": "C1"}, "message": {"text": d.CONVITE}})]
 
-    def test_recusa_vai_para_pdf_sozinho(self):
-        r, e = self.rodar([self.c()], [d.Recusado("x"), None])
-        self.assertEqual((r, len(e), set(e[1]["message"])), ("pdf", 2, {"attachment"}))
+    def test_palavra_no_post_de_teste_uma_vez_so(self):
+        self.assertEqual(self.rodar([self.c()], vezes=2), (True, self.ESPERADO))
 
-    def test_resposta_publica_so_depois_do_direct_e_uma_vez(self):
-        estado, envios = d.Estado(), []
-        estado.salvar = lambda: None
-        with mock.patch.object(t, "paginas", lambda *a, **k: iter([{"id": "P", "comments": {"data": [self.c()]}}])), \
-                mock.patch.object(t, "enviar", lambda *a: envios.append(a)), contextlib.redirect_stdout(io.StringIO()):
-            with self.assertRaises(SystemExit):
-                t.responder("482731", "Oi, @{usuario}.", estado, AGORA)
-            estado.dados["testes"] = {"C1": {"pdf": "ok"}}
-            for _ in range(2):
-                t.responder("482731", "Oi, @{usuario}.", estado, AGORA)
-        self.assertEqual(envios, [("C1/replies", {"message": "Oi, @teste_conta."})])
+    def test_codigo_em_qualquer_post(self):
+        self.assertEqual(self.rodar([self.c("482731"), self.c(id="C2")], codigo="482731", post="qualquer"), (True, self.ESPERADO))
 
-    def test_incerto_para(self):
-        r, e = self.rodar([self.c()], [d.Incerto("x")])
-        self.assertEqual((r, len(e)), (None, 1))
+    def test_incerto_nao_repete(self):
+        r, e = self.rodar([self.c()], {2: d.Incerto("x")}, vezes=2)
+        self.assertEqual((r, len(e)), (False, 2))
 
     def test_nunca_age_sobre_outra_pessoa(self):
-        for cs in ([self.c("Despertar")], [self.c(minutos=25 * 60)], [self.c(), self.c(id="C2")], [self.c(quem=d.NOS)]):
+        for cs, k in (([self.c()], {"post": "carrossel"}), ([self.c(minutos=25 * 60)], {}), ([self.c(), self.c(id="C2")], {}),
+                      ([self.c(quem=d.NOS)], {}), ([self.c("Despertar é golpe?")], {}), ([self.c("oi")], {"codigo": "oi"})):
             with self.assertRaises(SystemExit):
-                self.rodar(cs, [])
-        with self.assertRaises(SystemExit):
-            self.rodar([self.c("despertar")], [], codigo="despertar")
+                self.rodar(cs, **k)
 
 
 if __name__ == "__main__":

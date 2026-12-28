@@ -56,13 +56,7 @@ class Fluxo(unittest.TestCase):
         self.assertEqual(len(self.envios), 2)
         self.assertEqual(self.envios[0], ("C1/replies", {"message": "Texto aprovado."}))
         self.assertEqual(self.envios[1][1]["recipient"], {"comment_id": "C1"})
-        self.assertEqual(self.envios[1][1]["message"], {"text": d.ABERTURA, "attachment": d.ARQUIVO})
-
-    def test_texto_com_pdf_recusado_vai_so_o_pdf(self):
-        self.comenta("despertar"); self.erro = {2: d.Recusado("x")}
-        self.assertEqual(self.rodar()["falhas"], 0); self.rodar()
-        self.assertEqual([c["message"] for _, c in self.envios[1:]], [
-            {"text": d.ABERTURA, "attachment": d.ARQUIVO}, {"attachment": d.ARQUIVO}])
+        self.assertEqual(self.envios[1][1]["message"], {"text": d.CONVITE})
 
     def test_sem_novidade_nao_regrava(self):
         self.comenta("despertar"); self.rodar()
@@ -83,16 +77,16 @@ class Fluxo(unittest.TestCase):
         self.assertEqual(self.envios, [])
 
     def test_direct_recusado_avisa_e_nao_repete(self):
-        self.comenta("despertar"); self.erro = {2: d.Recusado("x"), 3: d.Recusado("x")}
+        self.comenta("despertar"); self.erro = {2: d.Recusado("x")}
         self.assertEqual([self.rodar()["falhas"], self.rodar()["falhas"]], [1, 0])
-        self.assertEqual(len(self.envios), 3)
+        self.assertEqual(len(self.envios), 2)
 
     def test_direct_incerto_nao_repete_nem_com_outro_comentario(self):
         self.comenta("despertar"); self.comenta("despertar", id="C2"); self.erro = {2: d.Incerto("timeout")}
         self.rodar(); self.rodar()
         self.assertEqual(len(self.envios), 2)
 
-    def test_resposta_publica_falha_e_cartas_vao(self):
+    def test_resposta_publica_falha_e_carta_vai(self):
         self.comenta("despertar"); self.erro = {1: d.Recusado("x")}
         self.assertEqual(self.rodar()["falhas"], 1); self.rodar()
         self.assertEqual([c for c, _ in self.envios], ["C1/replies", f"{d.ME}/messages"])

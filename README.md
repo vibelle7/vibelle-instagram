@@ -11,4 +11,4 @@ Robô que publica o @sejavibelle no horário da grade, pela API oficial do Insta
 Só sai o que tiver `"aprovado": true` no agenda.json. Tudo entra como `false` até o Pereira aprovar.
 
 ## Fluxo DESPERTAR (desligado)
-`despertar.py` + `despertar.json`: quem comenta "Despertar" recebe no direct uma única mensagem, com o texto de abertura e o PDF das três cartas, e uma resposta pública. `disparo.gs` (Google Apps Script) chama o robô a cada 5 minutos. O estado fica cifrado no ramo `despertar-estado`. Testes sem rede: `python3 -m unittest discover testes`.
+`despertar.py` + `despertar.json`: quem comenta "Despertar" recebe no direct uma única mensagem, com o link de A Carta (sejavibelle.com.br/acarta), e uma resposta pública. `disparo.gs` (Google Apps Script) chama o robô a cada 5 minutos. O estado fica cifrado no ramo `despertar-estado`. Testes sem rede: `python3 -m unittest discover testes`.

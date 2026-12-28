@@ -1,65 +1,52 @@
-"""Teste controlado: a resposta privada a um comentário aceita as cartas em PDF?
+"""Teste controlado do fluxo DESPERTAR em UM comentário de uma conta amiga da Vibelle.
 
-A documentação da Meta não diz. Só age sobre UM comentário cujo texto seja exatamente o
-código combinado, feito nas últimas 24 horas por uma conta de teste da Vibelle. Pedido
-da Vibelle em 27/12/2026: o PDF (abertura, três cartas, fechamento) com o texto de abertura
-na mesma mensagem; só se a Meta recusar, o PDF sozinho.
-Quatro imagens sem texto já foram aceitas no mesmo dia.
-Uso: testar_direct.py CODIGO (seis dígitos ou mais)
-Com --localizar depois do código, só diz se o comentário chega ao robô: não envia nada
-e não depende do acesso ao direct.
-Com --responder, publica a resposta aprovada nesse comentário, só se o direct já saiu.
+Uso: testar_direct.py CODIGO, em que CODIGO é:
+  DESPERTAR             a própria palavra, só no post antigo POST_TESTE
+  seis dígitos ou mais  um código combinado, em qualquer post
+Só age se houver exatamente um comentário assim nas últimas 24 horas. Faz o mesmo que o
+robô faria: resposta pública e, em seguida, o direct com o link de A Carta. Nunca repete.
+Com --localizar depois do código, só diz se o comentário chega ao robô: não envia nada.
 Log público: só códigos de erro, nunca usuário ou texto.
 """
 import json, re, sys
 from datetime import datetime, timedelta, timezone
 
-from despertar import ABERTURA, ARQUIVO, Estado, ME, NOS, enviar, paginas, passo, quando
+from despertar import Estado, ME, NOS, carta, eh_despertar, enviar, paginas, passo, quando
 
-TENTATIVAS = [
-    ("texto_e_pdf", {"text": ABERTURA, "attachment": ARQUIVO}),
-    ("pdf", {"attachment": ARQUIVO}),
-]
+POST_TESTE = "DhDj3_ojyeQ"  # antigo, de baixo movimento; nunca o carrossel impulsionado
 
 
 def achar(codigo, agora):
-    """Procura o código em todos os posts: quem identifica o teste é o código, não o post."""
-    if not re.fullmatch(r"\d{6,}", codigo):
-        raise SystemExit("nada enviado: o código precisa ter seis dígitos ou mais")
-    campos = "id,comments.limit(50){id,text,timestamp,username}"
-    achados = [c for m in paginas(f"{ME}/media", fields=campos, limit="50") for c in m.get("comments", {}).get("data", [])
-               if (c.get("text") or "").strip() == codigo and c.get("username") != NOS
-               and agora - quando(c["timestamp"]) < timedelta(hours=24)]
+    palavra = codigo.strip().upper() == "DESPERTAR"
+    if not palavra and not re.fullmatch(r"\d{6,}", codigo):
+        raise SystemExit("nada enviado: use DESPERTAR ou um código de seis dígitos ou mais")
+
+    def serve(texto):
+        return eh_despertar(texto) if palavra else (texto or "").strip() == codigo
+
+    achados = {}
+    for m in paginas(f"{ME}/media", fields="id,permalink,comments.limit(50){id,text,timestamp,username}", limit="50"):
+        do_teste = POST_TESTE in m.get("permalink", "")
+        if palavra and not do_teste:
+            continue
+        lidos = list(m.get("comments", {}).get("data", []))
+        if do_teste:  # a leitura direta às vezes traz o que a outra não traz
+            lidos += paginas(f"{m['id']}/comments", fields="id,text,timestamp,username", limit="50")
+        for c in lidos:
+            if serve(c.get("text")) and c.get("username") != NOS and agora - quando(c["timestamp"]) < timedelta(hours=24):
+                achados[c["id"]] = c
     if len(achados) != 1:
-        raise SystemExit(f"nada enviado: {len(achados)} comentário(s) com o código (precisa ser exatamente 1)")
-    return achados[0]
+        raise SystemExit(f"nada enviado: {len(achados)} comentário(s) de teste (precisa ser exatamente 1)")
+    return next(iter(achados.values()))
 
 
-def testar(codigo, estado, agora):
-    comentario = achar(codigo, agora)["id"]
-    ficha = estado.dados.setdefault("testes", {}).setdefault(comentario, {})
-    for nome, mensagem in TENTATIVAS:
-        if passo(estado, ficha, nome, lambda: enviar(f"{ME}/messages", {"recipient": {"comment_id": comentario}, "message": mensagem})):
-            print(f"ACEITO: {nome}. Conferir no celular da conta de teste.")
-            return nome
-        if ficha[nome] == "incerto":
-            print(f"sem confirmação em {nome}: conferir no celular antes de tentar de novo")
-            return None
-    print("a Meta recusou")
-    return None
-
-
-def responder(codigo, texto, estado, agora):
+def testar(codigo, publico, estado, agora):
     c = achar(codigo, agora)
-    ficha = estado.dados.get("testes", {}).get(c["id"], {})
-    if not any(ficha.get(nome) == "ok" for nome, _ in TENTATIVAS):
-        raise SystemExit("nada publicado: o direct deste comentário não saiu")
-    ja = ficha.get("publico")
-    if passo(estado, ficha, "publico", lambda: enviar(f"{c['id']}/replies", {"message": texto.format(usuario=c["username"])})):
-        print("resposta pública já estava no ar" if ja else "ACEITO: resposta pública")
-        return True
-    print("resposta pública não confirmada: conferir no Instagram")
-    return False
+    ficha = estado.dados.setdefault("testes", {}).setdefault(c["id"], {})
+    respondeu = passo(estado, ficha, "publico", lambda: enviar(f"{c['id']}/replies", {"message": publico}))
+    direct = passo(estado, ficha, "direct", lambda: carta(c["id"]))
+    print(f"resposta pública: {'ACEITA' if respondeu else ficha['publico']}; direct: {'ACEITO' if direct else ficha['direct']}")
+    return respondeu and direct
 
 
 if __name__ == "__main__":
@@ -68,10 +55,9 @@ if __name__ == "__main__":
         if "--localizar" in sys.argv[2:]:
             achar(sys.argv[1], agora)
             print("o comentário CHEGOU ao robô; nada foi enviado")
-        elif "--responder" in sys.argv[2:]:
-            texto = json.load(open("despertar.json", encoding="utf-8"))["comentario_publico"]
-            responder(sys.argv[1], texto, Estado().carregar(), agora)
         else:
-            testar(sys.argv[1], Estado().carregar(), agora)
+            texto = json.load(open("despertar.json", encoding="utf-8"))["comentario_publico"]
+            if not testar(sys.argv[1], texto, Estado().carregar(), agora):
+                sys.exit("teste incompleto: conferir no Instagram")
     except Exception as e:
         sys.exit(f"falhou: {type(e).__name__}")

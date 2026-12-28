@@ -24,11 +24,12 @@ def achar(codigo, agora):
     def serve(texto):
         return eh_despertar(texto) if palavra else (texto or "").strip() == codigo
 
-    achados = {}
+    achados, viu_post = {}, False
     for m in paginas(f"{ME}/media", fields="id,permalink,comments.limit(50){id,text,timestamp,username}", limit="50"):
         do_teste = POST_TESTE in m.get("permalink", "")
         if palavra and not do_teste:
             continue
+        viu_post |= do_teste
         lidos = list(m.get("comments", {}).get("data", []))
         if do_teste:  # a leitura direta às vezes traz o que a outra não traz
             lidos += paginas(f"{m['id']}/comments", fields="id,text,timestamp,username", limit="50")
@@ -36,7 +37,7 @@ def achar(codigo, agora):
             if serve(c.get("text")) and c.get("username") != NOS and agora - quando(c["timestamp"]) < timedelta(hours=24):
                 achados[c["id"]] = c
     if len(achados) != 1:
-        raise SystemExit(f"nada enviado: {len(achados)} comentário(s) de teste (precisa ser exatamente 1)")
+        raise SystemExit(f"nada enviado: {len(achados)} comentário(s) de teste (precisa ser exatamente 1); post de teste {'encontrado' if viu_post else 'NÃO encontrado'}")
     return next(iter(achados.values()))
 
 

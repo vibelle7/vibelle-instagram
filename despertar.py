@@ -2,11 +2,11 @@
 
 1. Alguém comenta "Despertar" num dos posts de despertar.json.
 2. O robô responde ao comentário em público.
-3. Logo em seguida manda no direct a capa e as três cartas, quatro imagens, sem link.
+3. Logo em seguida manda no direct o texto de abertura e o PDF das três cartas, sem link.
    A Meta permite UMA mensagem a quem só comentou, então tudo vai nela.
 O robô nunca lê nem responde conversas: quem escreve de volta fala com a Vibelle.
 
-Uso: despertar.py             roda (só envia com "ligado" true e "desde" preenchido)
+Uso: despertar.py             roda (só envia com "ligado" true, "desde" e "comentario_publico" preenchidos)
      despertar.py --conferir  só leitura: diz o que a Meta deixa ler
 
 Repositório PÚBLICO: nada de nomes, usuários, ids ou textos de terceiros no log nem em
@@ -24,7 +24,9 @@ NOS = "sejavibelle"
 RAMO = "despertar-estado"
 JANELA_COMENTARIO = timedelta(days=6, hours=20)  # a Meta aceita 7 dias
 MAX_POR_RODADA = 20
-IMAGENS = ["capa.jpg", "carta-1.jpg", "carta-2.jpg", "carta-3.jpg"]
+ABERTURA = "Que bom que você chegou. Escrevi três cartas para você, para ler uma por vez. A porta está aberta."
+# O GitHub entrega PDF sem o tipo certo; o site da Vibelle entrega application/pdf.
+ARQUIVO = {"type": "file", "payload": {"url": "https://sejavibelle.com.br/despertar/tres-cartas-para-voce.pdf"}}
 
 # Só palavras que acompanham o pedido. Qualquer outra (crítica, pergunta, spam, @) fica para revisão.
 CORTESIA = set("""oi ola bom boa dia tarde noite eu quero queria gostaria de receber sim por favor pfv pf me envia
@@ -138,9 +140,14 @@ def passo(estado, ficha, chave, acao):
 
 
 def cartas(comentario):
-    """Capa + três cartas, quatro imagens numa só mensagem (aceito pela Meta no teste de 27/12/2026)."""
-    enviar(f"{ME}/messages", {"recipient": {"comment_id": comentario}, "message": {"attachments": [
-        {"type": "image", "payload": {"url": publish.url(f"despertar/{a}")}} for a in IMAGENS]}})
+    """Texto de abertura + PDF das cartas numa só mensagem; se a Meta recusar o conjunto, só o PDF."""
+    destino = {"comment_id": comentario}
+    try:
+        enviar(f"{ME}/messages", {"recipient": destino, "message": {"text": ABERTURA, "attachment": ARQUIVO}})
+    except Recusado as e:
+        # Recusa não gasta a mensagem do comentário.
+        print(f"texto com PDF recusado ({e}); tentando só o PDF")
+        enviar(f"{ME}/messages", {"recipient": destino, "message": {"attachment": ARQUIVO}})
 
 
 def comentarios(cfg, estado, agora, n):
@@ -218,7 +225,7 @@ def main():
     cfg = json.load(open("despertar.json", encoding="utf-8"))
     if "--conferir" in sys.argv:
         return conferir(cfg)
-    if not (cfg["ligado"] is True and cfg["desde"]):
+    if not (cfg["ligado"] is True and cfg["desde"] and cfg["comentario_publico"]):
         print("DESPERTAR desligado: nada lido, nada enviado")
         return
     if rodar(cfg, Estado().carregar(), datetime.now(timezone.utc))["falhas"]:

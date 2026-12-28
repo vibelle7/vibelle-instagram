@@ -34,7 +34,7 @@ class Teste(unittest.TestCase):
     def test_texto_e_pdf_aceitos(self):
         r, e = self.rodar([self.c(), self.c("Despertar", "outra", id="C2")], [None])
         self.assertEqual((r, e), ("texto_e_pdf", [{"recipient": {"comment_id": "C1"}, "message": {
-            "text": t.ABERTURA, "attachment": {"type": "file", "payload": {"url": t.PDF}}}}]))
+            "text": t.ABERTURA, "attachment": t.ARQUIVO}}]))
 
     def test_recusa_vai_para_pdf_sozinho(self):
         r, e = self.rodar([self.c()], [d.Recusado("x"), None])

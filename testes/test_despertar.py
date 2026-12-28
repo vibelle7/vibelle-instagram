@@ -22,7 +22,7 @@ class Falso(d.Estado):
 class Fluxo(unittest.TestCase):
     def setUp(self):
         self.cfg = json.load(open(os.path.join(RAIZ, "despertar.json"), encoding="utf-8"))
-        self.cfg.update(desde=ts(days=30), posts=["P"])
+        self.cfg.update(desde=ts(days=30), posts=["P"], comentario_publico="Texto aprovado.")
         self.coment, self.envios, self.erro = [], [], {}
         self.estado = Falso()
         for alvo, f in (("call", self.ler), ("enviar", self.enviar)):
@@ -54,12 +54,15 @@ class Fluxo(unittest.TestCase):
         self.comenta("DESPERTAR 🤍")
         self.rodar(); self.rodar()
         self.assertEqual(len(self.envios), 2)
-        self.assertEqual(self.envios[0], ("C1/replies", {"message": "Despertar é um bom começo, @ana. Te escrevi no direct, com carinho. A porta está aberta."}))
+        self.assertEqual(self.envios[0], ("C1/replies", {"message": "Texto aprovado."}))
         self.assertEqual(self.envios[1][1]["recipient"], {"comment_id": "C1"})
-        anexos = self.envios[1][1]["message"]["attachments"]
-        self.assertEqual([a["payload"]["url"].rsplit("/", 1)[1] for a in anexos],
-                         ["capa.jpg", "carta-1.jpg", "carta-2.jpg", "carta-3.jpg"])
-        self.assertEqual({a["type"] for a in anexos}, {"image"})
+        self.assertEqual(self.envios[1][1]["message"], {"text": d.ABERTURA, "attachment": d.ARQUIVO})
+
+    def test_texto_com_pdf_recusado_vai_so_o_pdf(self):
+        self.comenta("despertar"); self.erro = {2: d.Recusado("x")}
+        self.assertEqual(self.rodar()["falhas"], 0); self.rodar()
+        self.assertEqual([c["message"] for _, c in self.envios[1:]], [
+            {"text": d.ABERTURA, "attachment": d.ARQUIVO}, {"attachment": d.ARQUIVO}])
 
     def test_sem_novidade_nao_regrava(self):
         self.comenta("despertar"); self.rodar()
@@ -80,9 +83,9 @@ class Fluxo(unittest.TestCase):
         self.assertEqual(self.envios, [])
 
     def test_direct_recusado_avisa_e_nao_repete(self):
-        self.comenta("despertar"); self.erro = {2: d.Recusado("x")}
+        self.comenta("despertar"); self.erro = {2: d.Recusado("x"), 3: d.Recusado("x")}
         self.assertEqual([self.rodar()["falhas"], self.rodar()["falhas"]], [1, 0])
-        self.assertEqual(len(self.envios), 2)
+        self.assertEqual(len(self.envios), 3)
 
     def test_direct_incerto_nao_repete_nem_com_outro_comentario(self):
         self.comenta("despertar"); self.comenta("despertar", id="C2"); self.erro = {2: d.Incerto("timeout")}

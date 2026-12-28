@@ -14,14 +14,7 @@ Log público: só códigos de erro, nunca usuário ou texto.
 import json, re, sys
 from datetime import datetime, timedelta, timezone
 
-import publish
-from despertar import Estado, ME, NOS, enviar, paginas, passo, quando
-
-# O GitHub entrega PDF sem o tipo certo; o site da Vibelle entrega application/pdf.
-PDF = "https://sejavibelle.com.br/despertar/tres-cartas-para-voce.pdf"
-
-ABERTURA = "Que bom que você chegou. Escrevi três cartas para você, para ler uma por vez. A porta está aberta."
-ARQUIVO = {"type": "file", "payload": {"url": PDF}}
+from despertar import ABERTURA, ARQUIVO, Estado, ME, NOS, enviar, paginas, passo, quando
 
 TENTATIVAS = [
     ("texto_e_pdf", {"text": ABERTURA, "attachment": ARQUIVO}),

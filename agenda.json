@@ -1501,5 +1501,82 @@
     ],
     "aprovado": true,
     "legenda": ""
+  },
+  {
+    "id": "2026-12-28-08h-story",
+    "quando": "2026-12-28T08:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-28/08h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-28-10h-feed",
+    "quando": "2026-12-28T10:00",
+    "tipo": "carrossel",
+    "arquivos": [
+      "2026-12-28/10h-carrossel-1.jpg",
+      "2026-12-28/10h-carrossel-2.jpg",
+      "2026-12-28/10h-carrossel-3.jpg",
+      "2026-12-28/10h-carrossel-4.jpg",
+      "2026-12-28/10h-carrossel-5.jpg",
+      "2026-12-28/10h-carrossel-6.jpg",
+      "2026-12-28/10h-carrossel-7.jpg",
+      "2026-12-28/10h-carrossel-8.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "Um toque, um cheiro, uma roupa, uma luz. O desejo tem gostos muito próprios, e quase ninguém pergunta quais são os seus.\n\nAqui a gente pergunta. Com delicadeza, e sem pedir explicação.\n\nEscolha uma das seis e responda aqui: o número já basta para começar. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-28-10h-story",
+    "quando": "2026-12-28T10:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-28/10h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-28-16h-story",
+    "quando": "2026-12-28T16:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-28/16h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-28-18h-story",
+    "quando": "2026-12-28T18:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-28/18h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-28-20h-feed",
+    "quando": "2026-12-28T20:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-28/20h-feed.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "O vestido escolhido sem pedir opinião. A mesa reservada para uma. A noite inteira do jeito que você gosta.\n\nSair sozinha tem um charme que só conhece quem já foi.\n\nCinema ou jantar sozinha: qual você escolheria? #SejaVibelle"
+  },
+  {
+    "id": "2026-12-28-20h-story",
+    "quando": "2026-12-28T20:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-28/20h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
   }
 ]

@@ -23,10 +23,13 @@ body{color:var(--champ);font:500 calc(var(--u)*20)/1.3 C,Georgia,serif;text-alig
 #palco{position:relative;height:100%;height:100dvh;overflow:hidden;background:radial-gradient(110% 70% at 40% 28%,#4a121b,#23060D 62%,#14040a)}
 img{display:block;-webkit-user-drag:none;pointer-events:none}
 button,a{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-decoration:none}
-:focus-visible{outline:2px solid var(--ouro);outline-offset:4px;border-radius:6px}
+:focus{outline:none}:focus-visible{outline:3px solid #FFE9BF;outline-offset:4px;box-shadow:0 0 0 4px #14040a}
+#carta :focus-visible{outline-color:#5A1522;box-shadow:0 0 0 4px #F6EAD3}#carta #lacre:focus-visible{outline-color:#FFE9BF;box-shadow:0 0 0 4px #3A0D18}
+#tocaPorta:focus-visible{outline:none;box-shadow:none}#tocaPorta:focus-visible em{outline:3px solid #FFE9BF;outline-offset:5px;border-radius:4px}
+[tabindex="-1"]:focus{outline:none!important;box-shadow:none!important}
 [hidden]{display:none!important}
-.cena{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .35s,visibility 0s .35s}
-.cena.on{opacity:1;visibility:visible;transition:opacity .9s .15s}
+.cena{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .25s,visibility 0s .25s}
+.cena.on{opacity:1;visibility:visible;transition:opacity .3s}
 h1,h2{font-weight:500;line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
 h1{font-size:calc(var(--u)*54)}h2{font-size:calc(var(--u)*38)}
 p{text-wrap:balance}
@@ -42,12 +45,12 @@ p{text-wrap:balance}
 /* carta */
 .papel{position:absolute;left:50%;top:50%;translate:-50% -50%;filter:drop-shadow(0 calc(var(--u)*12) calc(var(--u)*18) #0009)}
 #fora{width:calc(var(--u)*336);height:calc(var(--u)*525);perspective:calc(var(--u)*1100);filter:none}
-.aba{position:absolute;left:0;right:0;overflow:visible;transition:transform 1.7s cubic-bezier(.5,.05,.3,1),opacity .7s 1s}
+.aba{position:absolute;left:0;right:0;overflow:visible;transition:transform 1.1s cubic-bezier(.4,.05,.3,1),opacity .4s .6s}
 .aba>.pp{position:absolute;inset:0;background:url(img/carta.webp) 0 0/100% auto}
 #cima{top:0;height:50%;transform-origin:50% 0}
 #baixo{bottom:0;height:50%;transform-origin:50% 100%}#baixo>.pp{background-position:0 100%}
 .aberta #cima{transform:rotateX(128deg);opacity:0}.aberta #baixo{transform:rotateX(-128deg);opacity:0}
-.aberta #cima h1,.aberta .aba .meio{opacity:0;transition:opacity .28s}#cima h1{position:absolute;left:0;right:0;top:calc(var(--u)*40);color:var(--tinta);font-size:calc(var(--u)*50)}
+.aberta #cima h1,.aberta .aba .meio{opacity:0;transition:opacity .15s}#cima h1{position:absolute;left:0;right:0;top:calc(var(--u)*40);color:var(--tinta);font-size:calc(var(--u)*50)}
 .lacre{position:absolute;left:50%;width:calc(var(--u)*232);height:calc(var(--u)*232);margin-left:calc(var(--u)*-116);background:url(img/lacre.webp) 0 0/100%}
 .meio{opacity:0;transition:transform .5s cubic-bezier(.2,.7,.3,1)}
 #cima .lacre{bottom:calc(var(--u)*-116);clip-path:polygon(0 0,100% 0,100% 44%,86% 47%,74% 42%,63% 52%,52% 46%,41% 55%,29% 49%,16% 56%,0 51%)}
@@ -60,7 +63,7 @@ p{text-wrap:balance}
 .treme{animation:treme .11s linear infinite}@keyframes treme{25%{translate:-1px 1px}75%{translate:1px -1px}}
 #pedeLacre{position:absolute;left:0;right:0;bottom:calc(var(--u)*48);color:#4A0F1B;font:600 max(15px,calc(var(--u)*16))/1.3 M,sans-serif;letter-spacing:.03em}
 .caco{position:absolute;left:50%;top:50%;width:calc(var(--u)*9);height:calc(var(--u)*7);background:#8a1626;border-radius:40% 60% 50% 30%;z-index:4;pointer-events:none}
-#dentro{width:calc(var(--u)*352);height:calc(var(--u)*595);background:url(img/dentro.webp) 0 0/100% 100%;color:var(--tinta);scale:.93;opacity:0;transition:scale 1.4s .5s,opacity .5s .35s,transform 1s cubic-bezier(.6,0,.7,.4)}
+#dentro{width:calc(var(--u)*352);height:calc(var(--u)*595);background:url(img/dentro.webp) 0 0/100% 100%;color:var(--tinta);scale:.93;opacity:0;transition:scale .8s .1s,opacity .3s .1s,transform .6s cubic-bezier(.6,0,.7,.4)}
 .aberta #dentro{scale:1;opacity:1}
 .foge #dentro{transform:translateY(130%) rotate(4deg);opacity:1}
 #fotoChave{display:block;position:absolute;left:11%;right:11%;top:calc(var(--u)*42);height:calc(var(--u)*316);rotate:-1.2deg;border:calc(var(--u)*5) solid #F6EAD3;box-shadow:0 4px 14px #2a0c0c88;overflow:hidden;width:78%}
@@ -72,7 +75,7 @@ p{text-wrap:balance}
 /* chave */
 #chave{position:absolute;left:0;top:0;width:calc(var(--u)*50);height:calc(var(--u)*131);z-index:20;opacity:0;pointer-events:none;touch-action:none;cursor:grab;filter:drop-shadow(0 6px 8px #0009)}
 #chave img{width:100%;height:100%;rotate:180deg}
-#chave.vai{transition:transform .9s cubic-bezier(.45,.05,.25,1),opacity .5s}
+#chave.vai{transition:transform .55s cubic-bezier(.45,.05,.25,1),opacity .5s}
 #chave.viva{opacity:1;pointer-events:auto}
 #chave::before{content:"";position:absolute;inset:-60%;background:radial-gradient(#ff9f5f44,#ff9f5f00 62%);animation:pulsa 3s ease-in-out infinite;pointer-events:none}
 @keyframes pulsa{50%{opacity:.35}}
@@ -96,21 +99,21 @@ p{text-wrap:balance}
 
 
 /* porta */
-#porta{z-index:10;overflow:hidden;transition:opacity .9s,visibility 0s .9s}
-#cx{position:absolute;left:50%;top:50%;width:calc(var(--d)*1000);height:calc(var(--d)*2000);margin:calc(var(--d)*-1000) 0 0 calc(var(--d)*-500);transform-origin:50% 50%;transition:transform 2.6s cubic-bezier(.5,0,.4,1),opacity 1.1s 1.5s}
+#porta{z-index:10;overflow:hidden}
+#cx{position:absolute;left:50%;top:50%;width:calc(var(--d)*1000);height:calc(var(--d)*2000);margin:calc(var(--d)*-1000) 0 0 calc(var(--d)*-500);transform-origin:50% 50%;transition:transform 1s cubic-bezier(.5,0,.4,1),opacity .5s .2s}
 #cx::before,#cx::after{content:"";position:absolute;top:0;bottom:0;width:400%;background:linear-gradient(90deg,#0a0204cc,#0a020400 60%),url(img/lado-e.png) 0 0/100% 100%;right:94%;z-index:-1}
 #cx{isolation:isolate}.larga #cx>img{-webkit-mask:linear-gradient(90deg,#0000,#000 6%,#000 94%,#0000);mask:linear-gradient(90deg,#0000,#000 6%,#000 94%,#0000)}
 #cx::after{right:auto;left:94%;background:linear-gradient(270deg,#0a0204cc,#0a020400 60%),url(img/lado-d.png) 0 0/100% 100%}
 .seca *,.seca *::before{transition:none!important}
 #cx>img{position:absolute;inset:0;width:100%;height:100%}
 #vao{position:absolute;left:12.8%;top:15%;width:74.4%;height:75%;perspective:calc(var(--d)*1900);perspective-origin:50% 46%}
-.fo{position:absolute;top:0;height:100%;transition:transform 2.7s cubic-bezier(.45,.02,.25,1),filter 2.7s}
+.fo{position:absolute;top:0;height:100%;transition:transform 1.3s cubic-bezier(.4,.02,.25,1),filter 1.3s}
 .fo img{width:100%;height:100%}
 #fe{left:0;width:44.9%;transform-origin:0 50%}#fd{right:0;width:55.1%;transform-origin:100% 50%}
-#luz{position:absolute;inset:0;border-radius:calc(var(--d)*372) calc(var(--d)*372) 0 0;background:radial-gradient(80% 60% at 48% 48%,#ffe6b8,#e8a55c 45%,#5a1a16 100%);transition:opacity 2.4s .5s}
-#fresta{position:absolute;left:44.9%;top:9%;width:calc(var(--d)*5);margin-left:calc(var(--d)*-3);height:91%;background:#ffe2ae;box-shadow:0 0 calc(var(--d)*30) calc(var(--d)*9) #ffb962aa;opacity:0;transition:opacity .9s}
-#gira{position:absolute;left:50%;top:51.1%;width:calc(var(--d)*170);height:calc(var(--d)*440);margin-left:calc(var(--d)*-85);overflow:hidden;transform-origin:50% 0;transition:transform 1s cubic-bezier(.5,0,.3,1),opacity .5s;filter:drop-shadow(0 calc(var(--d)*6) calc(var(--d)*6) #0008)}
-#gira img{position:absolute;left:calc(var(--d)*10);width:calc(var(--d)*150);height:calc(var(--d)*393);rotate:180deg;top:calc(var(--d)*20);transition:top 1.2s cubic-bezier(.4,0,.3,1)}
+#luz{position:absolute;inset:0;border-radius:calc(var(--d)*372) calc(var(--d)*372) 0 0;background:radial-gradient(80% 60% at 48% 48%,#ffe6b8,#e8a55c 45%,#5a1a16 100%);transition:opacity 1s .2s}
+#fresta{position:absolute;left:44.9%;top:9%;width:calc(var(--d)*5);margin-left:calc(var(--d)*-3);height:91%;background:#ffe2ae;box-shadow:0 0 calc(var(--d)*30) calc(var(--d)*9) #ffb962aa;opacity:0;transition:opacity .4s}
+#gira{position:absolute;left:50%;top:51.1%;width:calc(var(--d)*170);height:calc(var(--d)*440);margin-left:calc(var(--d)*-85);overflow:hidden;transform-origin:50% 0;transition:transform .55s cubic-bezier(.5,0,.3,1),opacity .3s;filter:drop-shadow(0 calc(var(--d)*6) calc(var(--d)*6) #0008)}
+#gira img{position:absolute;left:calc(var(--d)*10);width:calc(var(--d)*150);height:calc(var(--d)*393);rotate:180deg;top:calc(var(--d)*20);transition:top .6s cubic-bezier(.4,0,.3,1)}
 .posta #gira img{top:calc(var(--d)*-225)}
 .girada #gira{transform:rotate(-90deg)}.girada #fresta{opacity:1}
 .abre #gira,.abre #fresta{opacity:0;transition-duration:.35s}
@@ -118,19 +121,20 @@ p{text-wrap:balance}
 .abre #luz{opacity:0}
 .entra #cx{transform:scale(2.1);opacity:0}
 #tocaPorta{position:absolute;inset:0;width:100%;height:100%;z-index:3}
-#tocaPorta span{position:absolute;left:0;right:0;bottom:0;padding-bottom:calc(var(--u)*22);padding-top:calc(var(--u)*70);background:linear-gradient(#14040a00,#14040ae6 62%);opacity:0;transition:opacity .6s}
+#tocaPorta span{position:absolute;left:0;right:0;bottom:0;padding-bottom:calc(var(--u)*22);padding-top:calc(var(--u)*70);background:linear-gradient(#14040a00,#14040ae6 62%)}
+#tocaPorta em{font-style:normal;display:inline-block}
 #tocaPorta b{display:block;font:500 calc(var(--u)*34)/1.1 C,serif;letter-spacing:0;color:var(--champ);margin-bottom:calc(var(--u)*8)}
-.posta #tocaPorta span{opacity:1}.girada #tocaPorta span{opacity:0}
+.entra #tocaPorta span{opacity:0;transition:opacity .15s}
 
 /* a pele */
 .fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.passo{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .9s,visibility 0s .9s}
-.passo.on{opacity:1;visibility:inherit;transition:opacity 1.1s}
-.passo .tx,.passo .col,.passo #mesa{opacity:0;transition:opacity .2s}
-.passo.on .tx,.passo.on .col,.passo.on #mesa{opacity:1;transition:opacity .8s .4s}
+.passo{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .3s}
+.passo.on{opacity:1;visibility:inherit;transition:opacity .3s}
+.passo .tx,.passo .col,.passo #mesa{opacity:0;transition:opacity .1s}
+.passo.on .tx,.passo.on .col,.passo.on #mesa{opacity:1;transition:opacity .25s .1s}
 .pe{position:absolute;left:0;right:0;bottom:0;padding:calc(var(--u)*110) calc(var(--u)*26) calc(var(--u)*16);background:linear-gradient(#23060D00,#23060Dcc 34%,#23060D 72%)}
 .pe .it{font-size:calc(var(--u)*24);line-height:1.2;margin:calc(var(--u)*10) 0 calc(var(--u)*22)}
-#capa .pe{opacity:0;transition:opacity .2s}#capa.on.fala .pe{opacity:1;transition:opacity 1.1s .2s}
+#capa .pe{opacity:0;transition:opacity .1s}#capa.on.fala .pe{opacity:1;transition:opacity .25s .1s}
 .pe h1{font-size:calc(var(--u)*62)}
 #toque{touch-action:none;background:#14040a}
 #sombra{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
@@ -193,8 +197,8 @@ p{text-wrap:balance}
 .sim{display:flex;align-items:center;justify-content:center;min-height:56px;width:100%;border-radius:99px;background:linear-gradient(#F0DDB8,#D9BC8C);color:#3A0D18;font:600 max(16px,calc(var(--u)*17))/1 M,sans-serif;box-shadow:0 0 calc(var(--u)*30) #ffb96244}
 .bx small{display:block;margin-top:calc(var(--u)*10);font:400 14px/1.3 M,sans-serif;color:#DCC3A0}
 /* topo: onde ela está, voltar e trocar de porta */
-#topo{position:absolute;left:0;right:0;top:0;z-index:15;height:52px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 6px;background:linear-gradient(#14040acc,#14040a00);opacity:0;visibility:hidden;transition:opacity .4s,visibility 0s .4s}
-#topo.on{opacity:1;visibility:visible;transition:opacity .6s .3s}
+#topo{position:absolute;left:0;right:0;top:0;z-index:15;height:52px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 6px;background:linear-gradient(#14040acc,#14040a00);opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s}
+#topo.on{opacity:1;visibility:visible;transition:opacity .25s}
 #topo button{min-height:48px;padding:0 10px;font:600 14px/1 M,sans-serif;color:#F6E3C2;justify-self:start;text-shadow:0 1px 5px #000}#topo #trocar{justify-self:end}#topo button.nao{visibility:hidden}
 #volta::before{content:"";display:inline-block;width:8px;height:8px;border:solid currentColor;border-width:0 0 1.5px 1.5px;rotate:45deg;margin-right:7px}
 #onde{font-variant-numeric:lining-nums;font:500 18px/1 C,serif;color:#F6E3C2;text-shadow:0 1px 5px #000;white-space:nowrap}
@@ -214,20 +218,28 @@ p{text-wrap:balance}
 .dupla .portas{width:calc(var(--u)*690);gap:calc(var(--u)*16)}.dupla .pt{height:calc(var(--u)*350);border-radius:calc(var(--u)*110) calc(var(--u)*110) 0 0}.dupla .pt span{font-size:calc(var(--u)*30)}
 .dupla .pt img{object-position:var(--pos)}.dupla #dica{width:auto}.dupla #escolha h2 br{display:none}
 .dupla .passo .pe h1{font-size:calc(var(--u)*78)}
-#carrega{position:absolute;inset:0;z-index:30;background:#14040a;display:grid;place-items:center;font-style:italic;color:var(--ouro);transition:opacity .8s,visibility 0s .8s}
+#carrega{position:absolute;inset:0;z-index:30;background:#14040a;display:grid;place-items:center;font-style:italic;color:var(--ouro);transition:opacity .25s,visibility 0s .25s}
 #carrega.off{opacity:0;visibility:hidden}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01s!important;transition-delay:0s!important}}
 #onde{font-family:M,sans-serif;font-size:13px;font-weight:500;letter-spacing:.02em}
 .ir,.aviso{text-wrap:balance}
 .pt i{text-shadow:0 0 8px #000,0 1px 3px #000}
+html:not(.dupla) :is(#rev,#seg,#rit){display:flex;flex-direction:column;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;background:#2f0a13}
+html:not(.dupla) :is(#rev,#seg,#rit) .fd{position:relative;inset:auto;flex:1 0 calc(var(--u)*120);height:auto;-webkit-mask:linear-gradient(#000 62%,#0000);mask:linear-gradient(#000 62%,#0000)}
+html:not(.dupla) :is(#rev,#seg,#rit) .vel{display:none}
+html:not(.dupla) :is(#rev,#seg,#rit) :is(.tx,.col){position:relative;inset:auto;flex:none;overflow:visible;padding:0 calc(var(--u)*24) calc(var(--u)*14)!important;margin-top:calc(var(--u)*-22)}
+html:not(.dupla):not(.larga) .pt{height:max(calc(var(--u)*316),min(calc(var(--u)*430),calc(100dvh - var(--u)*395)))}
+.dupla #rit .vel{display:none}
+#seg h1.longo{font-size:calc(var(--u)*43)}html:not(.dupla) #onda{height:calc(var(--u)*176)}
+#topo{background:none}#topo::before{content:"";position:absolute;z-index:-1;inset:0 0 -14px;background:linear-gradient(#14040af2,#14040a99 55%,#14040a00);pointer-events:none}.ir,#topo button,#rev .src a{border-radius:10px}#topo button:focus-visible{outline-offset:-4px;box-shadow:none}
 </style>
 </head>
 <body>
 <main id="palco">
 
   <section class="cena on" id="carta">
-    <div class="papel" id="dentro">
-      <button id="fotoChave" aria-label="Pegar a chave"><img src="img/foto-chave.webp" alt="Mulher com uma chave dourada no colar"></button>
+    <div class="papel" id="dentro" inert>
+      <button id="fotoChave" tabindex="-1" aria-hidden="true"><img src="img/foto-chave.webp" alt="Mulher com uma chave dourada no colar"></button>
       <h1>A Chave</h1>
       <p>Ela abre três portas.<br>Você escolhe qual abrir primeiro.</p>
       <button class="ir" id="pegar">Pegue a sua chave</button>
@@ -263,7 +275,7 @@ p{text-wrap:balance}
       <img src="img/parede.webp" alt="">
       <div id="gira"><img src="img/chave.webp" alt=""></div>
     </div>
-    <button id="tocaPorta" aria-label="Girar a chave"><span class="ir sem"><b id="nome"></b>Toque para girar a chave</span></button>
+    <button id="tocaPorta" aria-label="Girar a chave"><span class="ir sem"><b id="nome"></b><em id="aviso">Toque para girar a chave</em></span></button>
   </section>
 
   <section class="cena" id="fim">
@@ -285,8 +297,8 @@ p{text-wrap:balance}
 <script>
 {
 const $=i=>document.getElementById(i),palco=$('palco'),R=document.documentElement;
-const espera=ms=>new Promise(r=>setTimeout(r,ms));
 const calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const espera=ms=>new Promise(r=>setTimeout(r,calmo&&ms<3000?Math.min(ms,60):ms));
 let W=0,H=0,u=1,LW=0,dupla=false;
 function mede(){
   H=palco.clientHeight||innerHeight;W=innerWidth;const larga=W>H*.68;dupla=W>H*1.05;LW=dupla?W*.54:W;R.classList.toggle('larga',larga);R.classList.toggle('dupla',dupla);
@@ -296,12 +308,17 @@ function mede(){
   if($('sombra'))sombra();
 }
 const cenaAgora=()=>document.querySelector('.cena.on')?.id;
-const cena=id=>{document.querySelectorAll('.cena').forEach(e=>e.classList.toggle('on',e.id===id));if(id!=='sala')cala();topo()};
+const cena=id=>{document.querySelectorAll('.cena').forEach(e=>{e.classList.toggle('on',e.id===id);e.inert=e.id!==id});if(id!=='sala')cala();topo();
+  const e=$(id);id==='sala'?focaPasso():id==='porta'?foca(e,'#tocaPorta','#tocaPorta'):foca(e,'h2,h1','button:not([hidden]),a')};
+/* teclado: o foco acompanha a etapa que está na tela, e só ela */
+let tecla=false;addEventListener('keydown',e=>{tecla=true;if(e.key==='Escape'&&$('topo').classList.contains('on'))volta()},true);addEventListener('pointerdown',()=>tecla=false,true);
+function foca(onde,titulo,botao){const e=onde.querySelector(tecla?botao:titulo)||onde.querySelector(titulo);if(!e)return;if(!e.matches('button,a'))e.tabIndex=-1;e.focus({preventScroll:true})}
+const focaPasso=()=>{const e=$(passoAgora);if(e)foca(e,'h1,h2,#fala,.ouvir p','#pular,.ouvir .bot,button')};
 const ORDEM=['capa','toque','rev','seg','rit'];let passoAgora='capa';
-const passo=id=>{document.querySelectorAll('.passo').forEach(e=>e.classList.toggle('on',e.id===id));passoAgora=id;
+const passo=id=>{document.querySelectorAll('.passo').forEach(e=>{e.classList.toggle('on',e.id===id);e.inert=e.id!==id});passoAgora=id;
   tocando=false;cala();
   if(id==='toque')D[atual].jogo==='voz'?comecaVoz():comecaToque();
-  if(id==='seg'&&$('fio'))onda();topo()};
+  if(id==='seg'&&$('fio'))onda();topo();if(cenaAgora()==='sala'&&!$('porta').classList.contains('on'))focaPasso()};
 
 /* onde ela está: topo, memória do aparelho e o botão de voltar do celular */
 const CH='acarta';let vez=0;
@@ -339,9 +356,9 @@ const D=[
  seg:'<h1>Longe<br>do pescoço.</h1><hr><p>Perto do nariz, você se acostuma com o perfume em minutos e deixa de senti-lo.</p><p>Passe na dobra dos braços e atrás dos joelhos. A cada movimento, ele chega de novo.</p><p class="n">Nunca nas áreas íntimas: ali, perfume irrita.</p>',
  rit:[[3,'Um banho morno. Seque-se sem esfregar, com a pele ainda úmida.'],[2,'Creme sem cheiro nos braços e nas pernas. Ele segura o perfume.'],[1,'Um toque na dobra de cada braço. Outro atrás de cada joelho.'],[4,'Vista algo que deslize. Deite, feche os olhos e mova-se devagar, até ele chegar.']],
  fim:'Guarde este perfume só para estes momentos.<br>Com o tempo, bastará abri-lo.'},
-{n:'A pele',sub:'Ela sabe a diferença<br>entre pressa e carinho.',img:'pele',pos:'0 50%',jogo:'pele',timg:'mao',tpos:'50% 40%',cta:'Chegue mais perto',rimg:'mao',rpos:'50% 40%',
+{n:'A pele',sub:'Ela sabe a diferença<br>entre pressa e carinho.',img:'pele',pos:'0 50%',jogo:'pele',sim:['pele','50% 58%'],timg:'mao',tpos:'50% 40%',cta:'Chegue mais perto',rimg:'mao',rpos:'50% 40%',
  rh:'Sua pele tem nervos<br>feitos para o carinho.',rt:'Eles respondem melhor ao toque lento, de um a dez centímetros por segundo. <b>Com pressa, respondem menos.</b>',src:'Löken, L. S. e colegas (2009). Coding of pleasant touch by unmyelinated afferents in humans. <em>Nature Neuroscience</em>, 12, 547–548.<br><a href="https://doi.org/10.1038/nn.2312" target="_blank" rel="noopener">Ver o estudo</a>',
- seg:'<h1>Três centímetros<br>por segundo.</h1><p>É o ritmo do carinho.<br>Acompanhe a luz com o dedo.</p><svg id="onda" viewBox="0 0 338 230" fill="none" aria-hidden="true"><defs><radialGradient id="g"><stop stop-color="#fff3d8"/><stop offset=".25" stop-color="#ffd795"/><stop offset="1" stop-color="#ffb45c" stop-opacity="0"/></radialGradient></defs><path id="fio" d="M20 30C130 -8 330 8 312 62S40 66 26 118s210 34 276 58-60 52-150 34" stroke="#C9A97A" stroke-opacity=".55" stroke-width="1.5"/><circle id="lume" r="30" fill="url(#g)"/></svg><p>Do pulso à dobra do braço, leva cerca de oito segundos. Só a ponta dos dedos, sem apertar.</p>',
+ seg:'<h1 class="longo">Três centímetros<br>por segundo.</h1><p>É o ritmo do carinho.<br>Acompanhe a luz com o dedo.</p><svg id="onda" viewBox="0 0 338 230" fill="none" aria-hidden="true"><defs><radialGradient id="g"><stop stop-color="#fff3d8"/><stop offset=".25" stop-color="#ffd795"/><stop offset="1" stop-color="#ffb45c" stop-opacity="0"/></radialGradient></defs><path id="fio" d="M20 30C130 -8 330 8 312 62S40 66 26 118s210 34 276 58-60 52-150 34" stroke="#C9A97A" stroke-opacity=".55" stroke-width="1.5"/><circle id="lume" r="30" fill="url(#g)"/></svg><p>Do pulso à dobra do braço, leva cerca de oito segundos. Só a ponta dos dedos, sem apertar.</p>',
  rit:[[2,'Aqueça as mãos uma na outra, com duas gotas de óleo.'],[3,'Do pulso à dobra do braço, em oito segundos. Volte. Depois, o outro.'],[3,'Siga para o pescoço, os ombros, o colo. Sempre no mesmo ritmo.'],[2,'Troque os dedos por um tecido: seda, cetim, o que deslizar.']],
  fim:'Repare onde você quis demorar.<br>É um segredo seu.'}];
 const LER=["Chega mais perto... Assim. Você não precisa fazer nada, só me ouvir. Fecha os olhos, se quiser.", "Sente o ar entrando, devagar... e saindo, mais devagar ainda.", "Aqui, ninguém espera nada de você. Não tem hora, não tem pressa.", "Só a minha voz, pertinho do seu ouvido... e tudo o que ela acorda em você.", "Guarda essa sensação. Ela é sua. E quando quiser me ouvir de novo... é só abrir a porta."];
@@ -360,8 +377,8 @@ function monta(k){
       <div class="ler"><p class="aviso">O som não abriu neste celular.<br>A mensagem está aqui, para ler no seu tempo.</p>${LER.map(x=>`<p>${x}</p>`).join('')}<div class="duo"><button class="bot" data-voz="1">Ouvir a voz</button><button class="bot cheio" data-vai="rev">Continuar</button></div></div></div>`
     :`<div id="mesa"><div id="fala" aria-live="polite"></div><button class="bot" id="pular">Revelar com um toque</button></div>`}</div>
   <div class="passo" id="rev">${foto(d.rimg,d.rpos)}<div class="vel"></div><div class="tx"><h2>${d.rh}</h2><p>${d.rt}</p><p class="src">${d.src}</p><button class="ir" data-vai="seg">Agora, o segredo</button></div></div>
-  <div class="passo liso${d.sim?' im':''}" id="seg">${d.sim?foto(...d.sim)+'<div class="vel"></div>':`<div class="sod">${foto(d.img,d.pos)}</div>`}<div class="col">${d.seg}<button class="ir" data-vai="rit" style="margin-top:calc(var(--u)*14)">Agora, o ritual</button></div></div>
-  <div class="passo liso" id="rit"><div class="sod">${foto(d.img,d.pos)}</div><div class="col"><h2>Dez minutos só seus</h2><ul class="st">${d.rit.map(([m,t])=>`<li><b>${m}<small>min</small></b>${t}</li>`).join('')}</ul><p class="it">${d.fim}</p><button class="ir" data-prox="${px??''}">${px===undefined?'Abrir a última porta':`Abrir a próxima porta: ${D[px].n}`}</button><button class="ir sem sec" data-portas="1">${px===undefined?'Rever as portas':'Escolher outra porta'}</button></div></div>`;
+  <div class="passo liso im" id="seg">${foto(...(d.sim||[d.img,d.pos]))}<div class="vel"></div><div class="col">${d.seg}<button class="ir" data-vai="rit" style="margin-top:calc(var(--u)*14)">Agora, o ritual</button></div></div>
+  <div class="passo liso" id="rit">${foto(d.rimg,d.rpos)}<div class="vel"></div><div class="col"><h2>Dez minutos só seus</h2><ul class="st">${d.rit.map(([m,t])=>`<li><b>${m}<small>min</small></b>${t}</li>`).join('')}</ul><p class="it">${d.fim}</p><button class="ir" data-prox="${px??''}">${px===undefined?'Abrir a última porta':`Abrir a próxima porta: ${D[px].n}`}</button><button class="ir sem sec" data-portas="1">${px===undefined?'Rever as portas':'Escolher outra porta'}</button></div></div>`;
   ligaToque();
 }
 $('sala').addEventListener('click',e=>{
@@ -371,7 +388,7 @@ $('sala').addEventListener('click',e=>{
   else if(b.id==='pular')pula();
   else if(b.id==='pausa')S.paused?tocaVoz():S.pause();
   else if(b.dataset.voz)tocaVoz();
-  else if(b.dataset.ler){S.pause();$('mesa').dataset.m='ler';$('mesa').scrollTop=0}
+  else if(b.dataset.ler){S.pause();$('mesa').dataset.m='ler';$('mesa').scrollTop=0;foca($('mesa'),'.ler p:not(.aviso)','.ler .cheio')}
   else if(b.dataset.portas)vaiEscolha();
   else if('prox'in b.dataset)b.dataset.prox===''?cena('fim'):vaiPorta(+b.dataset.prox);
 });
@@ -383,7 +400,7 @@ let seg=0,segurando=false,rompido=false,ult=0;
 const racha=$('lacre').querySelectorAll('path');
 function cera(t){
   const dt=Math.min(50,t-ult);ult=t;
-  seg=Math.max(0,Math.min(1,seg+(segurando?dt/900:-dt/500)));
+  seg=Math.max(0,Math.min(1,seg+(segurando?dt/480:-dt/500)));
   racha[0].style.strokeDashoffset=1-Math.min(1,seg*1.35);racha[1].style.strokeDashoffset=1-Math.max(0,seg*2-1);
   $('lacre').classList.toggle('treme',segurando&&seg>.35);
   if(seg>=1)return rompe();
@@ -397,7 +414,7 @@ async function rompe(){
   if(!calmo)for(let i=0;i<12;i++){const c=document.createElement('i');c.className='caco';$('fora').append(c);
     const x=(Math.random()-.5)*190*u,s=.4+Math.random();
     c.animate([{transform:`translate(${x*.8}px,0) scale(${s})`,opacity:1},{transform:`translate(${x*1.3}px,${(150+Math.random()*160)*u}px) rotate(${Math.random()*500}deg) scale(${s})`,opacity:0}],{duration:900+Math.random()*500,easing:'cubic-bezier(.4,0,.9,.6)'}).onfinish=()=>c.remove()}
-  await espera(850);$('carta').classList.add('aberta');await espera(1700);$('fora').style.display='none';
+  await espera(420);$('carta').classList.add('aberta');$('fora').inert=true;$('fora').style.pointerEvents='none';$('dentro').inert=false;foca($('carta'),'#dentro h1','#pegar');await espera(1050);$('fora').style.display='none';
 }
 
 /* 2. a chave sai da foto e vai para a mão dela */
@@ -408,7 +425,7 @@ let pegou=false;
 async function pega(){
   if(pegou||!rompido)return;pegou=true;
   poe(W*.47,H*.42,.45,172);ch.offsetWidth;ch.classList.add('vai','viva');poe(W/2,H*.42,1.7,0);
-  await espera(500);$('carta').classList.add('foge');await espera(800);
+  await espera(250);$('carta').classList.add('foge');await espera(420);
   marca();vaiEscolha(true);
 }
 $('pegar').onclick=$('fotoChave').onclick=pega;
@@ -422,7 +439,7 @@ for(const n of['pointerup','pointercancel'])ch.addEventListener(n,e=>{if(!arr)re
 pts.forEach(p=>p.onclick=()=>escolhe(p));
 /* a tela das portas: livre para ir, voltar e trocar */
 function vaiEscolha(daCarta){
-  vez++;ocupada=false;const n=abertas.size;
+  vez++;ocupada=abrindo=false;const n=abertas.size;
   pts.forEach((e,i)=>{e.classList.remove('alvo');e.classList.toggle('aberta',abertas.has(i));e.setAttribute('aria-label',D[i].n+(abertas.has(i)?', aberta':''))});
   $('qual').innerHTML=n===0?'Qual delas <br>chama você?':n<3?'Qual delas <br>agora?':'As três portas <br>são suas.';
   $('dica').innerHTML=n<3?'Toque na porta que você quer abrir.<br>Ou leve a chave até ela.':'Volte a qualquer uma, quando quiser.';
@@ -436,23 +453,26 @@ async function escolhe(p){
   ocupada=true;const v=vez;
   const b=p.getBoundingClientRect(),o=palco.getBoundingClientRect();
   pts.forEach(x=>x.classList.toggle('alvo',x===p));ch.classList.add('vai');poe(b.left+b.width/2-o.left,b.top+b.height*.62-o.top,.8);
-  await espera(900);if(v!==vez)return;
+  await espera(520);if(v!==vez)return;
   ch.classList.remove('viva');await vaiPorta(+p.dataset.p);
 }
 async function vaiPorta(k){
-  const v=++vez;fechada();proxima=k;$('nome').textContent=D[k].n;ch.classList.remove('viva');cena('porta');await espera(1000);if(v!==vez)return;
-  $('porta').classList.add('posta');await espera(1200);if(v!==vez)return;pronta=true;
+  const v=++vez;fechada();proxima=k;$('nome').textContent=D[k].n;ch.classList.remove('viva');$('aviso').textContent='Toque para girar a chave';
+  for(const n of[D[k].img,D[k].timg,D[k].rimg])if(n)new Image().src=`img/${n}.webp`;
+  cena('porta');pronta=true;await espera(200);if(v!==vez)return;$('porta').classList.add('posta');
 }
 function entra(k,p){vez++;monta(k);passo(p);$('capa').classList.add('fala');cena('sala')}
 
 /* 4. girar a chave e abrir */
-let pronta=false,proxima=0;
+let pronta=false,proxima=0,apressa=null;
 function fechada(){const c=$('porta').classList;c.add('seca');c.remove('posta','girada','abre','entra');$('cx').offsetWidth;c.remove('seca');pronta=false}
 $('tocaPorta').onclick=async()=>{
-  if(!pronta)return;pronta=false;abrindo=true;$('topo').classList.remove('on');const c=$('porta').classList;
-  c.add('girada');navigator.vibrate?.(20);await espera(1250);
-  monta(proxima);passo('capa');$('topo').classList.remove('on');$('sala').classList.add('on');c.add('abre');await espera(1900);
-  c.add('entra');await espera(1300);$('capa').classList.add('fala');await espera(700);abrindo=false;cena('sala');
+  if(abrindo){apressa?.();return} // um segundo toque entra direto
+  if(!pronta)return;pronta=false;abrindo=true;const v=vez,c=$('porta').classList;let ja=false;
+  const pausa=ms=>ja?0:Promise.race([espera(ms),new Promise(r=>apressa=()=>{ja=true;r()})]);
+  c.add('posta','girada');$('aviso').textContent='Abrindo a porta';navigator.vibrate?.(20);await pausa(560);if(v!==vez)return;
+  monta(proxima);passo('capa');$('sala').classList.add('on');c.add('abre');await pausa(1000);if(v!==vez)return;
+  c.add('entra');$('capa').classList.add('fala');await pausa(450);if(v!==vez)return;abrindo=false;cena('sala');
 };
 
 /* 5. a luz que segue o dedo: devagar acende, com pressa apaga */
@@ -462,7 +482,7 @@ function pinta(t=performance.now()){const d=px.data;
   if(D[atual].jogo==='nevoa'){const a=t/1000;for(let j=0,k=0;j<gh;j++)for(let i=0;i<gw;i++,k++){
     const n=Math.sin(i*.11+a*.35+2*Math.sin(j*.06+a*.22))*Math.sin(j*.08-a*.28+i*.05)*.5+.5,o=k*4;
     d[o]=92+n*74;d[o+1]=62+n*62;d[o+2]=52+n*48;d[o+3]=250*Math.max(0,1-luz[k]*(1.12-.12*n))}}
-  else for(let i=0;i<luz.length;i++){d[i*4]=18;d[i*4+1]=4;d[i*4+2]=9;d[i*4+3]=246*(1-luz[i])}
+  else for(let i=0;i<luz.length;i++){d[i*4]=18;d[i*4+1]=4;d[i*4+2]=9;d[i*4+3]=226*(1-luz[i])}
   cx.putImageData(px,0,0)}
 function acende(x,y,f){
   const s=gw/LW,r=62*u*s,X=x*s,Y=y*s;
@@ -471,7 +491,7 @@ function acende(x,y,f){
 }
 let dedo=null,ant=null,vel=0,ja=false,t0=0,falaT=0,anterior=0;
 function diz(t,ag){const n=performance.now();if($('fala').textContent===t||(!ag&&n-falaT<900))return;falaT=n;$('fala').textContent=t}
-function comecaToque(){sombra();dedo=ant=null;vel=0;ja=false;tocando=true;t0=anterior=performance.now();$('pular').style.visibility='';$('brilho').style.opacity=0;diz(D[atual].jogo==='nevoa'?'Afaste a névoa.':'Passe a mão sobre a pele.',true);requestAnimationFrame(quadro)}
+function comecaToque(){sombra();dedo=ant=null;vel=0;ja=false;tocando=true;t0=anterior=performance.now();const pl=$('pular');pl.textContent='Revelar com um toque';pl.classList.remove('cheio');delete pl.dataset.vai;$('brilho').style.opacity=0;diz(D[atual].jogo==='nevoa'?'Afaste a névoa.':'Passe a mão sobre a pele.',true);requestAnimationFrame(quadro)}
 const onde=e=>{const b=palco.getBoundingClientRect();return{x:e.clientX-b.left,y:e.clientY-b.top}};
 function ligaToque(){const T=$('toque');
 T.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;ja=true;dedo=ant=onde(e);vel=0});
@@ -497,13 +517,13 @@ function quadro(t){
   requestAnimationFrame(quadro);
 }
 function iluminada(){
-  tocando=false;$('brilho').style.opacity=0;$('pular').style.visibility='hidden';diz('',true);const a=performance.now(),k0=atual;
-  (function f(t){for(let i=0;i<luz.length;i++)luz[i]+=(1-luz[i])*.05;if(passoAgora!=='toque'||atual!==k0||!$('sombra'))return;pinta();if(t-a<1900)requestAnimationFrame(f);else if(cenaAgora()==='sala')passo('rev')})(a);
+  tocando=false;$('brilho').style.opacity=0;$('pular').textContent='Continuar';$('pular').classList.add('cheio');$('pular').dataset.vai='rev';diz(D[atual].jogo==='nevoa'?'Ele ainda está no ar.':'Assim. Sem pressa.',true);const a=performance.now(),k0=atual;
+  (function f(t){for(let i=0;i<luz.length;i++)luz[i]+=(1-luz[i])*.12;if(passoAgora!=='toque'||atual!==k0||!$('sombra'))return;pinta();if(t-a<1500)requestAnimationFrame(f)})(a);
 }
 function pula(){ja=true;iluminada()}
 
 /* 5b. a voz: um áudio só (voz e música já juntas), tocado pelo próprio celular. Se ele falhar, a mensagem fica para ler */
-const LEG=[[2.7, "Chega mais perto..."], [5.0, "Assim."], [7.3, "Você não precisa fazer nada, só me ouvir."], [11.2, "Fecha os olhos, se quiser."], [14.1, "Sente o ar entrando, devagar..."], [17.3, "e saindo, mais devagar ainda."], [21.35, "Aqui, ninguém espera nada de você."], [25.45, "Não tem hora, não tem pressa."], [29.1, "Só a minha voz, pertinho do seu ouvido..."], [32.7, "e tudo o que ela acorda em você."], [37.1, "Guarda essa sensação."], [39.7, "Ela é sua."], [42.65, "E quando quiser me ouvir de novo..."], [45.6, "é só abrir a porta."], [48.8, ""]];
+const LEG=[[0, "Chega mais perto..."], [5.0, "Assim."], [7.3, "Você não precisa fazer nada, só me ouvir."], [11.2, "Fecha os olhos, se quiser."], [14.1, "Sente o ar entrando, devagar..."], [17.3, "e saindo, mais devagar ainda."], [21.35, "Aqui, ninguém espera nada de você."], [25.45, "Não tem hora, não tem pressa."], [29.1, "Só a minha voz, pertinho do seu ouvido..."], [32.7, "e tudo o que ela acorda em você."], [37.1, "Guarda essa sensação."], [39.7, "Ela é sua."], [42.65, "E quando quiser me ouvir de novo..."], [45.6, "é só abrir a porta."]];
 const LUZ='09988650000006696000000047665977359670000000468856610000001778577576620000579816877982000000000585098588775600000008887309675400000003888746577787000003478267587550000000000497675720000047672000000000057698986400000678463200'; // volume da voz a cada 0,2 s: a luz da cena acompanha
 const S=$('som');let vigia=null,ronda=0,luzV=.55;
 const hora=t=>`${t/60|0}:${String(t%60|0).padStart(2,'0')}`;
@@ -515,9 +535,9 @@ function mostra(){
 }
 function comecaVoz(){$('mesa').dataset.m='antes';$('penumbra').style.opacity=luzV=.55;try{if(S.readyState>0)S.currentTime=0;S.preload='auto';if(!S.networkState||S.error)S.load()}catch{}}
 function cala(){clearInterval(ronda);ronda=0;vigia=null;if(!S.paused)S.pause()}
-function falhou(){cala();const m=$('mesa');if(m&&passoAgora==='toque'){m.dataset.m='falha';m.scrollTop=0}}
+function falhou(){cala();const m=$('mesa');if(m&&passoAgora==='toque'){m.dataset.m='falha';m.scrollTop=0;foca(m,'.aviso','.ler .cheio')}}
 function tocaVoz(){
-  const m=$('mesa');m.dataset.m='toca';
+  const m=$('mesa'),era=m.dataset.m;m.dataset.m='toca';if(era!=='toca')$('pausa').focus({preventScroll:true});
   try{navigator.audioSession.type='playback'}catch{}
   if(S.error)S.load();if(S.ended)S.currentTime=0;
   vigia=[S.currentTime,performance.now()];clearInterval(ronda);
@@ -557,6 +577,7 @@ if(antes){
   $('zera').onclick=()=>{guarda(null);cena('carta')};
 }
 
+document.querySelectorAll('.cena').forEach(e=>e.inert=!e.classList.contains('on'));
 mede();addEventListener('resize',mede);
 const imgs=['carta','dentro','lacre','chave','parede'].map(n=>{const i=new Image;i.src=`img/${n}.webp`;return i.decode().catch(()=>{})});
 Promise.race([Promise.all([...imgs,document.fonts.ready]),espera(9000)]).then(()=>$('carrega').classList.add('off'));

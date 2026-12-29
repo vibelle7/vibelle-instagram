@@ -1610,16 +1610,6 @@
     "legenda": ""
   },
   {
-    "id": "2026-12-29-16h-story",
-    "quando": "2026-12-29T16:00",
-    "tipo": "story",
-    "arquivos": [
-      "2026-12-29/16h-story.mp4"
-    ],
-    "aprovado": true,
-    "legenda": ""
-  },
-  {
     "id": "2026-12-29-18h-story",
     "quando": "2026-12-29T18:00",
     "tipo": "story",

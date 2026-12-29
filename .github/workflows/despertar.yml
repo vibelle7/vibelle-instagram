@@ -1,5 +1,5 @@
 name: Despertar
-# DESLIGADO. Para ligar (só com o ok final da Vibelle): "ligado" e "desde" em despertar.json
+# LIGADO em 29/12/2026 com o ok final da Vibelle. A chave geral é: "ligado" e "desde" em despertar.json
 # e chamar relogio.yml uma vez. Os modos daqui servem para testes.
 on:
   workflow_dispatch:

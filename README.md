@@ -10,5 +10,5 @@ Robô que publica o @sejavibelle no horário da grade, pela API oficial do Insta
 ## Aprovação
 Só sai o que tiver `"aprovado": true` no agenda.json. Tudo entra como `false` até o Pereira aprovar.
 
-## Fluxo DESPERTAR (desligado)
+## Fluxo DESPERTAR (ligado em 29/12/2026; para desligar, "ligado": false em despertar.json)
 `despertar.py` + `despertar.json`: quem comenta "Despertar" recebe no direct uma única mensagem, com o link de A Carta (sejavibelle.com.br/acarta), e uma resposta pública. `relogio.yml` (com `relogio.sh`) procura comentários a cada 4 minutos enquanto `ligado` for true; com false ele para sozinho. Com o relógio em marcha, não use o modo `rodar` à mão. O estado fica cifrado no ramo `despertar-estado`. Testes sem rede: `python3 -m unittest discover testes`.

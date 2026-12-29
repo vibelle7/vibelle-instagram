@@ -80,3 +80,7 @@ Arquivo base em /tmp/fotos/prep (ID Pexels quando conhecido)
 ## Grade 26/12 (aprovada e programada)
 - Carrossel 30253433, 8725244, 16734445, 14297005, 5380058, 35627674, 35090172, 10794812 | Reel 11999586, mixkit 41524, 8047525 | 08h 8091366 | 10h 4524595 | 14h 4596337 | 16h 8045149 | 18h 5966354 | 20h 8588884
 - Trilhas: Reel 10039 (audio_99ed1626ee) | 08h 176565 (audio_5422728366) | 10h 265423 (audio_2b3e625293) | 14h 5732 (audio_81a4a9bc2a) | 16h 253950 (audio_5b87be5f9b) | 18h 584761 | 20h 380103 (audio_a2492b5635)
+
+## Grade 29/12 (aprovada e programada)
+- Foto 10h 38370479 | Reel 6467637, 6467632, 6467634, 6467636 | 08h 6568269 | 10h 4154235 | 16h 6121383 | 18h 7271836 | 20h 7569775
+- Trilhas: Reel 326278 (audio_4aa413688f) | 341782 (audio_b55a2a2bba) | 159715 (audio_ca1bd90698) | 412597 (audio_9d2fe1a392) | 341765 (audio_0656f75f6a) | 358520 (audio_8d6b270ee7)

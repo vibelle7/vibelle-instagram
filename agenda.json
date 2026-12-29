@@ -1578,5 +1578,75 @@
     ],
     "aprovado": true,
     "legenda": ""
+  },
+  {
+    "id": "2026-12-29-08h-story",
+    "quando": "2026-12-29T08:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-29/08h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-29-10h-feed",
+    "quando": "2026-12-29T10:00",
+    "tipo": "foto",
+    "arquivos": [
+      "2026-12-29/10h-feed.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "Pode ser seda. Pode ser silêncio. Pode ser aquela palavra que você só diria aqui.\n\nCada mulher tem a sua, e nenhuma precisa de tradução.\n\nPara mim, prazer é… Complete nos comentários, com uma só palavra. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-29-10h-story",
+    "quando": "2026-12-29T10:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-29/10h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-29-16h-story",
+    "quando": "2026-12-29T16:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-29/16h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-29-18h-story",
+    "quando": "2026-12-29T18:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-29/18h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-29-20h-feed",
+    "quando": "2026-12-29T20:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-29/20h-feed.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Uma suíte, uma taça, a renda que ninguém viu. Tem encontro que não precisa de companhia para ser inesquecível.\n\nO seu pode ser em casa, com a porta fechada e o telefone longe.\n\nSim ou não: você reserva um tempo só seu toda semana? #SejaVibelle"
+  },
+  {
+    "id": "2026-12-29-20h-story",
+    "quando": "2026-12-29T20:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-29/20h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
   }
 ]

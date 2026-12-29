@@ -6,10 +6,10 @@
 <meta name="description" content="Esta carta é sua.">
 <meta property="og:title" content="A Carta">
 <meta property="og:description" content="Esta carta é sua.">
-<meta property="og:image" content="https://sejavibelle.com.br/acarta/img/convite.jpg">
+<meta property="og:image" content="https://sejavibelle.com.br/acarta/img/convite-2.jpg">
 <meta property="og:url" content="https://sejavibelle.com.br/acarta/">
 <link rel="icon" href="img/logo.webp">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#1C060B">
 <style>
@@ -18,21 +18,25 @@
 @font-face{font-family:M;src:url(f/M.woff2);font-weight:100 900}
 :root{color-scheme:dark;--vinho:#23060D;--champ:#F1E4D0;--ouro:#E6CFA8;--tinta:#430E1A}
 *{box-sizing:border-box;margin:0;min-width:0;-webkit-tap-highlight-color:transparent}
-html,body{height:100%;overflow:hidden;background:#14040A}
+html,body{height:100%;overflow:hidden;background:#14040A;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{color:var(--champ);font:500 calc(var(--u)*20)/1.3 C,Georgia,serif;text-align:center;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
-#palco{position:relative;height:100%;overflow:hidden;background:radial-gradient(110% 70% at 40% 28%,#4a121b,#23060D 62%,#14040a)}
+#palco{position:relative;height:100%;height:100dvh;overflow:hidden;background:radial-gradient(110% 70% at 40% 28%,#4a121b,#23060D 62%,#14040a)}
 img{display:block;-webkit-user-drag:none;pointer-events:none}
 button,a{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-decoration:none}
 :focus-visible{outline:2px solid var(--ouro);outline-offset:4px;border-radius:6px}
-.cena{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .9s,visibility 0s .9s}
-.cena.on{opacity:1;visibility:visible;transition:opacity .9s}
+[hidden]{display:none!important}
+.cena{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .35s,visibility 0s .35s}
+.cena.on{opacity:1;visibility:visible;transition:opacity .9s .15s}
 h1,h2{font-weight:500;line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
 h1{font-size:calc(var(--u)*54)}h2{font-size:calc(var(--u)*38)}
 p{text-wrap:balance}
 .it{font-style:italic;color:var(--ouro)}
-.ir{display:inline-block;min-height:48px;padding:calc(var(--u)*10) calc(var(--u)*20);font:500 max(14px,calc(var(--u)*14.5))/1.2 M,sans-serif;letter-spacing:.05em;color:#F3D9AE}
+.ir{display:inline-block;min-height:48px;padding:calc(var(--u)*10) calc(var(--u)*20);font:600 max(15px,calc(var(--u)*15.5))/1.2 M,sans-serif;letter-spacing:.05em;color:#F3D9AE}
 .ir::after{content:"";display:block;width:9px;height:9px;margin:9px auto 0;border:solid currentColor;border-width:0 1.5px 1.5px 0;rotate:45deg;animation:desce 2.4s ease-in-out infinite}
 .ir.sem::after{display:none}
+.ir.sec{font-weight:500;font-size:max(14px,calc(var(--u)*14));color:#E3C9A0;text-decoration:underline;text-decoration-color:#C9A97A88;text-underline-offset:5px;padding-top:calc(var(--u)*6);padding-bottom:calc(var(--u)*6);min-height:44px}
+.bot{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 calc(var(--u)*26);border-radius:99px;border:1px solid #E6CFA8;background:#23060Dd9;color:#F6E3C2;font:600 max(15px,calc(var(--u)*15.5))/1.2 M,sans-serif;letter-spacing:.03em}
+.bot.cheio{background:linear-gradient(#F0DDB8,#D9BC8C);color:#3A0D18;border-color:transparent}
 @keyframes desce{50%{translate:0 5px}}
 
 /* carta */
@@ -43,7 +47,7 @@ p{text-wrap:balance}
 #cima{top:0;height:50%;transform-origin:50% 0}
 #baixo{bottom:0;height:50%;transform-origin:50% 100%}#baixo>.pp{background-position:0 100%}
 .aberta #cima{transform:rotateX(128deg);opacity:0}.aberta #baixo{transform:rotateX(-128deg);opacity:0}
-#cima h1{position:absolute;left:0;right:0;top:calc(var(--u)*40);color:var(--tinta);font-size:calc(var(--u)*50)}
+.aberta #cima h1,.aberta .aba .meio{opacity:0;transition:opacity .28s}#cima h1{position:absolute;left:0;right:0;top:calc(var(--u)*40);color:var(--tinta);font-size:calc(var(--u)*50)}
 .lacre{position:absolute;left:50%;width:calc(var(--u)*232);height:calc(var(--u)*232);margin-left:calc(var(--u)*-116);background:url(img/lacre.webp) 0 0/100%}
 .meio{opacity:0;transition:transform .5s cubic-bezier(.2,.7,.3,1)}
 #cima .lacre{bottom:calc(var(--u)*-116);clip-path:polygon(0 0,100% 0,100% 44%,86% 47%,74% 42%,63% 52%,52% 46%,41% 55%,29% 49%,16% 56%,0 51%)}
@@ -54,7 +58,7 @@ p{text-wrap:balance}
 #lacre path{fill:none;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
 .partida #lacre{visibility:hidden}
 .treme{animation:treme .11s linear infinite}@keyframes treme{25%{translate:-1px 1px}75%{translate:1px -1px}}
-#pedeLacre{position:absolute;left:0;right:0;bottom:calc(var(--u)*52);color:#5A1522;font:600 max(14px,calc(var(--u)*15.5))/1.3 M,sans-serif;letter-spacing:.03em}
+#pedeLacre{position:absolute;left:0;right:0;bottom:calc(var(--u)*48);color:#4A0F1B;font:600 max(15px,calc(var(--u)*16))/1.3 M,sans-serif;letter-spacing:.03em}
 .caco{position:absolute;left:50%;top:50%;width:calc(var(--u)*9);height:calc(var(--u)*7);background:#8a1626;border-radius:40% 60% 50% 30%;z-index:4;pointer-events:none}
 #dentro{width:calc(var(--u)*352);height:calc(var(--u)*595);background:url(img/dentro.webp) 0 0/100% 100%;color:var(--tinta);scale:.93;opacity:0;transition:scale 1.4s .5s,opacity .5s .35s,transform 1s cubic-bezier(.6,0,.7,.4)}
 .aberta #dentro{scale:1;opacity:1}
@@ -74,18 +78,21 @@ p{text-wrap:balance}
 @keyframes pulsa{50%{opacity:.35}}
 
 /* escolha */
-#escolha{display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(110% 60% at 50% 30%,#3A0D18,#1c050b 80%)}
+#escolha{padding-top:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(110% 60% at 50% 30%,#3A0D18,#1c050b 80%)}
 .fd{position:absolute;inset:0;overflow:hidden}.amb{display:none}
 .larga .amb{display:block;position:absolute;left:-10%;top:-10%;width:120%;height:120%;object-fit:cover;filter:blur(80px) brightness(.26)}
 .larga .fundo{left:50%;translate:-50%;width:calc(var(--u)*470);-webkit-mask:linear-gradient(90deg,#0000,#000 24%,#000 76%,#0000);mask:linear-gradient(90deg,#0000,#000 24%,#000 76%,#0000)}
-.portas{display:flex;gap:calc(var(--u)*9);margin-top:calc(var(--u)*24);width:calc(var(--u)*362)}
-.pt{flex:1;height:calc(var(--u)*330);position:relative;overflow:hidden;border-radius:calc(var(--u)*60) calc(var(--u)*60) 0 0;border:1px solid #C9A97A;transition:box-shadow .4s,scale .4s}
+.portas{display:flex;gap:calc(var(--u)*9);margin-top:calc(var(--u)*18);width:calc(var(--u)*362)}
+.pt{flex:1;height:calc(var(--u)*316);position:relative;overflow:hidden;border-radius:calc(var(--u)*60) calc(var(--u)*60) 0 0;border:1px solid #C9A97A;transition:box-shadow .4s,scale .4s}
 .pt img{width:100%;height:100%;object-fit:cover}
 .pt::after{content:"";position:absolute;inset:0;background:linear-gradient(#23060D00 45%,#23060Dee 86%)}
 .pt span{position:absolute;z-index:1;left:0;right:0;bottom:calc(var(--u)*18);font-size:calc(var(--u)*23);line-height:1}
+.pt i{position:absolute;z-index:1;left:0;right:0;top:calc(var(--u)*30);font:600 13px/1 M,sans-serif;color:#F6E3C2;text-shadow:0 1px 6px #000;opacity:0}.pt.aberta i{opacity:1}
+.pt.aberta{border-color:#F0DDB8;box-shadow:0 0 calc(var(--u)*22) #ffcf8a40}
+#lugar.cheio{display:grid;place-items:center}
 .pt.alvo{scale:1.035;box-shadow:0 0 calc(var(--u)*34) #ffcf8a77}
-#lugar{height:calc(var(--u)*131);margin-top:calc(var(--u)*18)}
-#dica{text-wrap:balance;height:calc(var(--u)*50);font-style:italic;color:var(--ouro);font-size:calc(var(--u)*19);line-height:1.2;margin-top:calc(var(--u)*8);width:calc(var(--u)*340)}
+#lugar{height:calc(var(--u)*131);margin-top:calc(var(--u)*14)}
+#dica{text-wrap:balance;min-height:calc(var(--u)*50);font-style:italic;color:#F0DDB8;font-size:calc(var(--u)*20);line-height:1.2;margin-top:calc(var(--u)*8);width:calc(var(--u)*340)}
 
 
 /* porta */
@@ -119,38 +126,58 @@ p{text-wrap:balance}
 .fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .passo{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .9s,visibility 0s .9s}
 .passo.on{opacity:1;visibility:inherit;transition:opacity 1.1s}
+.passo .tx,.passo .col,.passo #mesa{opacity:0;transition:opacity .2s}
+.passo.on .tx,.passo.on .col,.passo.on #mesa{opacity:1;transition:opacity .8s .4s}
 .pe{position:absolute;left:0;right:0;bottom:0;padding:calc(var(--u)*110) calc(var(--u)*26) calc(var(--u)*16);background:linear-gradient(#23060D00,#23060Dcc 34%,#23060D 72%)}
 .pe .it{font-size:calc(var(--u)*24);line-height:1.2;margin:calc(var(--u)*10) 0 calc(var(--u)*22)}
-#capa .pe{opacity:0;transition:opacity 1.2s}#capa.fala .pe{opacity:1}
+#capa .pe{opacity:0;transition:opacity .2s}#capa.on.fala .pe{opacity:1;transition:opacity 1.1s .2s}
 .pe h1{font-size:calc(var(--u)*62)}
 #toque{touch-action:none;background:#14040a}
 #sombra{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 #brilho{position:absolute;left:0;top:0;width:calc(var(--u)*210);height:calc(var(--u)*210);margin:calc(var(--u)*-105);border-radius:50%;background:radial-gradient(#ffb27a66,#e8743f22 45%,#e8743f00 70%);opacity:0;pointer-events:none;transition:opacity .35s}
-#fala{position:absolute;left:0;right:0;bottom:0;padding:calc(var(--u)*70) calc(var(--u)*30) calc(var(--u)*70);font-size:calc(var(--u)*27);line-height:1.15;font-style:italic;color:#F6E3C2;pointer-events:none;background:linear-gradient(#14040a00,#14040acc 60%);transition:opacity .4s}
-#pular{position:absolute;left:50%;bottom:calc(var(--u)*8);translate:-50%;opacity:0;transition:opacity 1s;pointer-events:none;white-space:nowrap}#pular.on{opacity:.85;pointer-events:auto}
-#rev .fd{bottom:auto;height:62%}
-#fala.leg{text-wrap:balance;font-size:calc(var(--u)*30);opacity:0;transition:opacity .18s}#fala.leg.v{opacity:1;transition:opacity .5s}
-#veu{position:absolute;inset:auto 0 0;height:46%;background:linear-gradient(#0c030600,#0c0306d9 62%,#0c0306f2);pointer-events:none}
+#mesa{position:absolute;left:0;right:0;bottom:0;padding:calc(var(--u)*90) calc(var(--u)*24) calc(var(--u)*16);background:linear-gradient(#14040a00,#14040ad9 42%,#14040af2);display:flex;flex-direction:column;align-items:center;gap:calc(var(--u)*14)}
+#mesa>div{width:100%;max-width:calc(var(--u)*360)}
+#fala{font-size:calc(var(--u)*28);line-height:1.15;font-style:italic;color:#F6E3C2;text-wrap:balance;min-height:calc(var(--u)*34);transition:opacity .4s;pointer-events:none}
+#fala.leg{font-size:calc(var(--u)*30);min-height:calc(var(--u)*70);display:flex;align-items:flex-end;justify-content:center;opacity:0;transition:opacity .18s}#fala.leg span{text-wrap:balance}#fala.leg.v{opacity:1;transition:opacity .5s}
 #penumbra{position:absolute;inset:0;background:#0c0306;opacity:.55;pointer-events:none}
-#ouvir{position:absolute;left:0;right:0;bottom:calc(var(--u)*34);transition:opacity .6s}#ouvir p{font-style:italic;color:#F6E3C2;font-size:calc(var(--u)*26);line-height:1.15;margin-bottom:calc(var(--u)*14)}#ouvir .ir{margin:0 calc(var(--u)*4)}#ouvir small{display:block;font:400 13px/1.4 M,sans-serif;color:#C7A98A;margin-top:calc(var(--u)*6)}
-#ouvir.off{opacity:0;pointer-events:none}
-#rev .vel{position:absolute;left:0;right:0;top:0;height:62.2%;background:linear-gradient(#2f0a1300 52%,#2f0a13)}
+[data-m] .ouvir,[data-m] .toca,[data-m] .ler,[data-m] .aviso{display:none}
+[data-m=antes] .ouvir,[data-m=toca] .toca,[data-m=ler] .ler,[data-m=falha] .ler,[data-m=falha] .aviso{display:block}
+[data-m]:not([data-m=toca]) #fala{display:none}
+#mesa.voz[data-m=ler],#mesa.voz[data-m=falha]{top:0;padding-top:60px;background:#14040af0;overflow-y:auto}
+.ouvir p{font-style:italic;color:#F6E3C2;font-size:calc(var(--u)*27);line-height:1.15;margin-bottom:calc(var(--u)*16)}
+.ouvir small{display:block;font:400 14px/1.4 M,sans-serif;color:#E3C9A0;margin-top:calc(var(--u)*12)}
+.duo{display:flex;gap:calc(var(--u)*10);justify-content:center;align-items:center;flex-wrap:wrap}
+.linha{display:flex;align-items:center;gap:10px;font:500 14px/1 M,sans-serif;color:#F0DDB8;font-variant-numeric:tabular-nums}
+.linha input{flex:1;height:36px;margin:0;background:none;-webkit-appearance:none;appearance:none;cursor:pointer}
+.linha input::-webkit-slider-runnable-track{height:3px;border-radius:3px;background:linear-gradient(90deg,#F0DDB8 var(--p,0%),#C9A97A66 var(--p,0%))}
+.linha input::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;margin-top:-7.5px;border-radius:50%;background:#F0DDB8}
+.linha input::-moz-range-track{height:3px;background:#C9A97A66}.linha input::-moz-range-progress{height:3px;background:#F0DDB8}.linha input::-moz-range-thumb{width:18px;height:18px;border:0;background:#F0DDB8}
+.contr{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;margin-top:calc(var(--u)*4)}
+#pausa{width:60px;height:60px;border-radius:50%;background:linear-gradient(#F0DDB8,#D9BC8C);display:grid;place-items:center}
+#pausa svg{width:24px;height:24px;fill:#3A0D18}#pausa .tocar{display:none}#pausa.parado .tocar{display:block}#pausa.parado .parar{display:none}
+.contr .ir{padding-left:4px;padding-right:4px}
+.ler{margin:auto 0}.ler p{font-size:calc(var(--u)*23);line-height:1.28;margin-bottom:calc(var(--u)*13);color:#F6E3C2}.ler .aviso{font:500 15px/1.4 M,sans-serif;color:#F0DDB8;margin-bottom:calc(var(--u)*20)}
+#rev .fd{bottom:auto;height:58%}
+#rev .vel,#seg .vel{position:absolute;left:0;right:0;top:0;height:58.2%;background:linear-gradient(#2f0a1300 52%,#2f0a13)}
 #rev{background:#2f0a13}
-#rev .tx{position:absolute;left:50%;translate:-50%;width:calc(var(--u)*338);max-width:92%;bottom:calc(var(--u)*14)}
-#rev p{margin-top:calc(var(--u)*14);font-size:calc(var(--u)*21)}#rev b{font-weight:600;color:#F3D9AE}
-#rev .src{font:400 13px/1.4 M,sans-serif;color:#C7A98A;margin:calc(var(--u)*12) 0 calc(var(--u)*14)}
+.tx,.col{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;padding:60px calc(var(--u)*24) calc(var(--u)*12)}
+.tx::-webkit-scrollbar,.col::-webkit-scrollbar{display:none}.tx>*,.col>*{flex:none;max-width:calc(var(--u)*342)}
+.tx>:first-child,.col>:first-child{margin-top:auto!important}.col>:last-child{margin-bottom:auto!important}
+#rev p{margin-top:calc(var(--u)*12);font-size:calc(var(--u)*21)}#rev b{font-weight:600;color:#F3D9AE}
+#rev .src{font:400 14px/1.45 M,sans-serif;color:#DCC3A0;margin:calc(var(--u)*10) 0 calc(var(--u)*6);text-wrap:pretty}#rev .src a{text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:6px 0}
 .liso{background:radial-gradient(120% 70% at 50% 30%,#3A0D18,#23060D 75%)}
-.col{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:calc(var(--u)*14) calc(var(--u)*26)}
-#seg .col{gap:0}#seg .col p{max-width:calc(var(--u)*330)}
+#seg.im{background:#2f0a13}#seg.im .fd{bottom:auto;height:46%}#seg .vel{height:46.2%}#seg.im .col{padding-top:calc(var(--u)*230)}#seg.im .col>:last-child{margin-bottom:0!important}
+.sod{display:none}
+
 #seg hr{width:calc(var(--u)*34);border:0;border-top:1px solid #C9A97A;margin:calc(var(--u)*24) auto calc(var(--u)*10)}#seg .n{font-style:italic;color:#D9BC8C}
 #seg .col p{font-size:calc(var(--u)*21);margin-top:calc(var(--u)*12)}
 #onda{width:calc(var(--u)*338);height:calc(var(--u)*230);margin-top:calc(var(--u)*16);touch-action:none;overflow:visible}
-.st{width:calc(var(--u)*338);margin:calc(var(--u)*18) 0 calc(var(--u)*16);text-align:left}
-.st li{list-style:none;text-wrap:pretty;display:flex;gap:calc(var(--u)*16);align-items:center;padding:calc(var(--u)*12) 0;border-top:1px solid #C9A97A55;font-size:calc(var(--u)*20.5);line-height:1.18}
+.st{width:calc(var(--u)*342);margin:calc(var(--u)*14) 0 calc(var(--u)*12);text-align:left}
+.st li{list-style:none;text-wrap:pretty;display:flex;gap:calc(var(--u)*14);align-items:center;padding:calc(var(--u)*10) 0;border-top:1px solid #C9A97A55;font-size:calc(var(--u)*20.5);line-height:1.18}
 .st li:last-child{border-bottom:1px solid #C9A97A55}.st{padding:0}
 .st b{flex:none;width:calc(var(--u)*50);font-weight:400;font-size:calc(var(--u)*42);line-height:.8;font-variant-numeric:lining-nums;color:var(--ouro);text-align:center}
-.st small{display:block;font:400 13px/1 M,sans-serif;margin-top:8px;color:#C9A97A}
-#rit .it{font-size:calc(var(--u)*21);line-height:1.22;margin-bottom:calc(var(--u)*12)}
+.st small{display:block;font:400 14px/1 M,sans-serif;margin-top:7px;color:#E3C9A0}
+#rit .it{font-size:calc(var(--u)*21);line-height:1.22;margin-bottom:calc(var(--u)*4)}
 
 /* última porta */
 #fim{background:#160409}
@@ -164,10 +191,35 @@ p{text-wrap:balance}
 .ganha{padding:0;margin-bottom:calc(var(--u)*20)}
 .ganha li{list-style:none;padding:calc(var(--u)*10) 0;border-top:1px solid #C9A97A55;font-size:calc(var(--u)*22);line-height:1.15;color:var(--ouro);text-wrap:balance}.ganha li:last-child{border-bottom:1px solid #C9A97A55}
 .sim{display:flex;align-items:center;justify-content:center;min-height:56px;width:100%;border-radius:99px;background:linear-gradient(#F0DDB8,#D9BC8C);color:#3A0D18;font:600 max(16px,calc(var(--u)*17))/1 M,sans-serif;box-shadow:0 0 calc(var(--u)*30) #ffb96244}
-.bx small{display:block;margin-top:calc(var(--u)*12);font:400 13px/1.3 M,sans-serif;color:#C7A98A}
+.bx small{display:block;margin-top:calc(var(--u)*10);font:400 14px/1.3 M,sans-serif;color:#DCC3A0}
+/* topo: onde ela está, voltar e trocar de porta */
+#topo{position:absolute;left:0;right:0;top:0;z-index:15;height:52px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 6px;background:linear-gradient(#14040acc,#14040a00);opacity:0;visibility:hidden;transition:opacity .4s,visibility 0s .4s}
+#topo.on{opacity:1;visibility:visible;transition:opacity .6s .3s}
+#topo button{min-height:48px;padding:0 10px;font:600 14px/1 M,sans-serif;color:#F6E3C2;justify-self:start;text-shadow:0 1px 5px #000}#topo #trocar{justify-self:end}#topo button.nao{visibility:hidden}
+#volta::before{content:"";display:inline-block;width:8px;height:8px;border:solid currentColor;border-width:0 0 1.5px 1.5px;rotate:45deg;margin-right:7px}
+#onde{font-variant-numeric:lining-nums;font:500 18px/1 C,serif;color:#F6E3C2;text-shadow:0 1px 5px #000;white-space:nowrap}
+#passos{position:absolute;left:50%;translate:-50%;top:42px;display:flex;gap:5px}#passos i{width:18px;height:2px;border-radius:2px;background:#E6CFA855}#passos i.ja{background:#F0DDB8}
+#retoma .col{gap:calc(var(--u)*16)}#retoma img{width:calc(var(--u)*56);rotate:180deg;margin-bottom:calc(var(--u)*6)}
+
+/* computador e celular deitado: foto de um lado, texto do outro */
+.dupla .sod{display:block}.dupla .passo{background:radial-gradient(90% 90% at 78% 40%,#3A0D18,#1c050b 85%)}
+.dupla .passo .fd,.dupla #rev .fd,.dupla #seg.im .fd,.dupla #fim .fd{display:block;inset:0 46% 0 0;height:100%}
+.dupla .passo .amb,.dupla #fim .amb{display:none}.dupla .passo .vel,.dupla #fim .vel,.dupla #rev .vel,.dupla #seg.im .vel{display:none}
+.dupla .passo .fundo,.dupla #fim .fundo{left:0;translate:none;width:100%;-webkit-mask:linear-gradient(90deg,#000 72%,#0000);mask:linear-gradient(90deg,#000 72%,#0000)}
+.dupla .passo .pe,.dupla .passo .tx,.dupla .passo .col,.dupla #seg.im .col,.dupla .passo #mesa,.dupla #fim .bx{left:54%;right:0;top:0;bottom:0;width:auto;max-width:none;translate:none;background:none;padding:60px calc(var(--u)*30) calc(var(--u)*24);display:flex;flex-direction:column;align-items:center;justify-content:center;overflow-y:auto}
+.dupla .passo .tx>:last-child{margin-bottom:auto!important}.dupla #seg.im .col>:last-child{margin-bottom:auto!important}
+.dupla #fim .bx>*{max-width:calc(var(--u)*342);width:100%}
+.dupla #sombra,.dupla #penumbra{right:46%;width:54%;-webkit-mask:linear-gradient(90deg,#000 72%,#0000);mask:linear-gradient(90deg,#000 72%,#0000)}
+.dupla #clarao{left:27%;top:45%}
+.dupla .portas{width:calc(var(--u)*690);gap:calc(var(--u)*16)}.dupla .pt{height:calc(var(--u)*350);border-radius:calc(var(--u)*110) calc(var(--u)*110) 0 0}.dupla .pt span{font-size:calc(var(--u)*30)}
+.dupla .pt img{object-position:var(--pos)}.dupla #dica{width:auto}.dupla #escolha h2 br{display:none}
+.dupla .passo .pe h1{font-size:calc(var(--u)*78)}
 #carrega{position:absolute;inset:0;z-index:30;background:#14040a;display:grid;place-items:center;font-style:italic;color:var(--ouro);transition:opacity .8s,visibility 0s .8s}
 #carrega.off{opacity:0;visibility:hidden}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01s!important;transition-delay:0s!important}}
+#onde{font-family:M,sans-serif;font-size:13px;font-weight:500;letter-spacing:.02em}
+.ir,.aviso{text-wrap:balance}
+.pt i{text-shadow:0 0 8px #000,0 1px 3px #000}
 </style>
 </head>
 <body>
@@ -182,22 +234,22 @@ p{text-wrap:balance}
     </div>
     <div class="papel" id="fora">
       <div class="aba" id="cima"><div class="pp"></div><h1>Esta carta<br>é sua.</h1><div class="lacre meio"></div></div>
-      <div class="aba" id="baixo"><div class="pp"></div><div class="lacre meio"></div><div id="pedeLacre" aria-live="polite">Segure o lacre</div></div>
-      <button class="lacre" id="lacre" aria-label="Romper o lacre">
+      <div class="aba" id="baixo"><div class="pp"></div><div class="lacre meio"></div><div id="pedeLacre" aria-live="polite">Rompa o lacre</div></div>
+      <button class="lacre" id="lacre" aria-label="Rompa o lacre">
         <svg viewBox="0 0 100 100" aria-hidden="true"><path pathLength="1" stroke="#1d0307" stroke-width="1.5" d="M52 46L41 55 29 49 15 55M52 46L63 52 74 42 85 47"/><path pathLength="1" stroke="#1d0307" stroke-width=".9" d="M41 55L37 68 42 78M63 52L68 66 64 74M29 49L26 36M74 42L70 29"/></svg>
       </button>
     </div>
   </section>
 
   <section class="cena" id="escolha">
-    <h2>Qual delas<br>chama você?</h2>
+    <h2 id="qual">Qual delas<br>chama você?</h2>
     <div class="portas">
-      <button class="pt" data-p="0"><img src="img/p0.webp" alt=""><span>A voz</span></button>
-      <button class="pt" data-p="1"><img src="img/p1.webp" alt=""><span>O perfume</span></button>
-      <button class="pt" data-p="2"><img src="img/p2.webp" alt=""><span>A pele</span></button>
+      <button class="pt" data-p="0"><picture><source media="(min-aspect-ratio:105/100)" srcset="img/voz.webp"><img src="img/p0.webp" alt="" style="--pos:0 38%"></picture><i>Aberta</i><span>A voz</span></button>
+      <button class="pt" data-p="1"><picture><source media="(min-aspect-ratio:105/100)" srcset="img/perfume.webp"><img src="img/p1.webp" alt="" style="--pos:50% 22%"></picture><i>Aberta</i><span>O perfume</span></button>
+      <button class="pt" data-p="2"><picture><source media="(min-aspect-ratio:105/100)" srcset="img/pele.webp"><img src="img/p2.webp" alt="" style="--pos:30% 30%"></picture><i>Aberta</i><span>A pele</span></button>
     </div>
-    <div id="lugar"></div>
-    <div id="dica" aria-live="polite">Leve a chave até a porta que você quer abrir primeiro.</div>
+    <div id="lugar"><button class="bot cheio" id="ultima" hidden>Abrir a última porta</button></div>
+    <div id="dica" aria-live="polite">Toque na porta que você quer abrir.<br>Ou leve a chave até ela.</div>
   </section>
 
   <section class="cena" id="sala"></section>
@@ -218,11 +270,15 @@ p{text-wrap:balance}
     <div class="fd"><img class="amb" src="img/final.webp" alt=""><img class="fundo" src="img/final.webp" alt="Luz dourada escapando por uma porta entreaberta"></div><div class="vel"></div><div id="clarao"></div>
     <div class="bx"><h2>Atrás da última porta,<br>tudo chega antes a você.</h2>
       <p>É a Lista VIP da Vibelle. Lá dentro:</p>
-      <ul class="ganha"><li>As novidades, antes de todo mundo</li><li>Uma condição especial quando a Vibelle chegar</li><li>Um canal privado, onde ninguém vê o seu número</li></ul>
+      <ul class="ganha"><li>As novidades, antes de todo mundo</li><li>Acesso antecipado e convites, quando a Vibelle chegar</li><li>Um canal privado, onde ninguém vê o seu número</li></ul>
       <a class="sim" id="sim" href="https://sejavibelle.com.br/listavip/">Entrar na Lista VIP</a>
       <small>Gratuito. Você sai quando quiser.</small></div>
   </section>
 
+  <section class="cena liso" id="retoma"><div class="col"><img src="img/chave.webp" alt=""><h2>Sua carta<br>continua aberta.</h2><p id="parou"></p><button class="bot cheio" id="segue">Continuar</button><button class="ir sem sec" id="zera">Começar de novo</button></div></section>
+
+  <nav id="topo" aria-label="Sua carta"><button id="volta">Voltar</button><div id="onde" aria-live="polite"></div><button id="trocar">Portas</button><div id="passos" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></nav>
+  <audio id="som" src="a-voz.mp3" preload="none" playsinline></audio>
   <div id="chave" aria-hidden="true"><img src="img/chave.webp" alt=""></div>
   <div id="carrega">Sua carta está chegando</div>
 </main>
@@ -231,37 +287,64 @@ p{text-wrap:balance}
 const $=i=>document.getElementById(i),palco=$('palco'),R=document.documentElement;
 const espera=ms=>new Promise(r=>setTimeout(r,ms));
 const calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
-let W=0,H=0,u=1;
+let W=0,H=0,u=1,LW=0,dupla=false;
 function mede(){
-  H=innerHeight;W=innerWidth;const larga=W>H*.68;R.classList.toggle('larga',larga);
-  u=Math.min(W/390,H/700);R.style.setProperty('--u',u+'px');
+  H=palco.clientHeight||innerHeight;W=innerWidth;const larga=W>H*.68;dupla=W>H*1.05;LW=dupla?W*.54:W;R.classList.toggle('larga',larga);R.classList.toggle('dupla',dupla);
+  u=dupla?Math.min(W/900,H/700):Math.min(W/390,H/700);R.style.setProperty('--u',u+'px');
   R.style.setProperty('--d',(larga?H*.5:Math.max(W,H*.5))/1000+'px');
   if($('escolha').classList.contains('on'))casa(false);
   if($('sombra'))sombra();
 }
-const cena=id=>document.querySelectorAll('.cena').forEach(e=>e.classList.toggle('on',e.id===id));
-const passo=id=>{document.querySelectorAll('.passo').forEach(e=>e.classList.toggle('on',e.id===id));
+const cenaAgora=()=>document.querySelector('.cena.on')?.id;
+const cena=id=>{document.querySelectorAll('.cena').forEach(e=>e.classList.toggle('on',e.id===id));if(id!=='sala')cala();topo()};
+const ORDEM=['capa','toque','rev','seg','rit'];let passoAgora='capa';
+const passo=id=>{document.querySelectorAll('.passo').forEach(e=>e.classList.toggle('on',e.id===id));passoAgora=id;
   tocando=false;cala();
   if(id==='toque')D[atual].jogo==='voz'?comecaVoz():comecaToque();
-  if(id==='seg'&&$('fio'))onda()};
+  if(id==='seg'&&$('fio'))onda();topo()};
+
+/* onde ela está: topo, memória do aparelho e o botão de voltar do celular */
+const CH='acarta';let vez=0;
+const guarda=o=>{try{o?localStorage.setItem(CH,JSON.stringify(o)):localStorage.removeItem(CH)}catch{}};
+const lembra=()=>{try{const o=JSON.parse(localStorage.getItem(CH));return o&&Array.isArray(o.a)&&o.a.every(k=>D[k])&&['escolha','porta','sala','fim'].includes(o.c)&&(o.c!=='porta'&&o.c!=='sala'||D[o.k])?o:null}catch{return null}};
+function topo(){
+  const c=cenaAgora(),t=$('topo'),k=c==='porta'?proxima:atual,a=[...abertas];
+  t.classList.toggle('on',['escolha','porta','sala','fim'].includes(c));
+  $('volta').classList.toggle('nao',c==='escolha');$('trocar').classList.toggle('nao',c==='escolha');
+  $('onde').textContent=c==='escolha'?a.length?`${a.length} de 3 abertas`:'Três portas':c==='fim'?'A última porta':D[k]?`${a.includes(k)?a.indexOf(k)+1:a.length+1} de 3 · ${D[k].n}`:'';
+  $('passos').style.visibility=c==='sala'?'inherit':'hidden';
+  [...$('passos').children].forEach((e,i)=>e.classList.toggle('ja',i<=ORDEM.indexOf(passoAgora)));
+  if(['escolha','porta','sala','fim'].includes(c))guarda({c,k,p:passoAgora,a});
+}
+function volta(){
+  const c=cenaAgora(),i=ORDEM.indexOf(passoAgora);
+  if(c==='sala'&&i>0){passo(ORDEM[i-1]);return true}
+  if(['sala','porta','fim'].includes(c)){vaiEscolha();return true}
+  return false;
+}
+$('volta').onclick=volta;$('trocar').onclick=()=>vaiEscolha();
+const marca=()=>{try{history.pushState({c:1},'')}catch{}};
+addEventListener('popstate',()=>{if($('topo').classList.contains('on')?volta():abrindo)marca()});
+let abrindo=false;
 
 /* o que há atrás de cada porta */
 const D=[
-{n:'A voz',sub:'O desejo também<br>entra pelo ouvido.',img:'voz',pos:'0 50%',jogo:'voz',cta:'Chegue mais perto',rimg:'rev-voz',
- rh:'O som muda o<br>que você sente.',rt:'Pesquisadores no Canadá mostraram a mesma cena íntima a homens e mulheres. Parte deles assistiu em silêncio. <b>Quem ouviu sentiu mais desejo.</b>',src:'Pfaus e Zakreski, Archives of Sexual Behavior, 2024',
+{n:'A voz',sub:'O desejo também<br>entra pelo ouvido.',img:'voz',pos:'0 50%',jogo:'voz',sim:['voz','0 38%'],cta:'Chegue mais perto',rimg:'rev-voz',
+ rh:'O som muda o<br>que você sente.',rt:'Pesquisadores no Canadá mostraram a mesma cena íntima a homens e mulheres. Parte assistiu em silêncio. <b>Quem ouviu sentiu mais desejo.</b>',src:'Pfaus, J. G. e Zakreski, E. (2024). Auditory Cues Alter the Magnitude and Valence of Subjective Sexual Arousal and Desire Induced by an Erotic Video. <em>Archives of Sexual Behavior</em>, 53, 1065–1073.<br><a href="https://doi.org/10.1007/s10508-023-02802-4" target="_blank" rel="noopener">Ver o estudo</a>',
  seg:'<h1>Ouça<br>no escuro.</h1><hr><p>Escolha uma voz grave e sem pressa: um poema, um audiolivro, uma canção quase falada.</p><p>Fone nos dois ouvidos, volume baixo. Baixo a ponto de você querer chegar mais perto.</p>',
  rit:[[2,'Escureça o ambiente. Deixe só uma luz, bem baixa.'],[3,'Deite, coloque o fone e feche os olhos. Não siga as palavras. Siga o tom.'],[3,'Respire no ritmo dela. Solte o ar devagar, com um som baixo na garganta.'],[2,'Tire o fone. No silêncio, deixe a cena continuar sozinha.']],
  fim:'Guarde o nome dessa voz.<br>Ela abre esta porta de novo.'},
-{n:'O perfume',sub:'Ninguém mais precisa sentir.<br>Só você.',img:'perfume',pos:'50% 50%',jogo:'nevoa',timg:'borrifo',tpos:'85% 50%',cta:'Chegue mais perto',rimg:'borrifo',rpos:'85% 38%',
- rh:'O prazer também<br>passa pelo nariz.',rt:'Na Alemanha, um estudo mediu o olfato de 70 pessoas. <b>As mulheres de olfato mais apurado contaram ter orgasmos com mais frequência.</b>',src:'Bendas, Hummel e Croy, Archives of Sexual Behavior, 2018',
+{n:'O perfume',sub:'Ninguém mais precisa sentir.<br>Só você.',img:'perfume',pos:'50% 50%',jogo:'nevoa',sim:['perfume','50% 18%'],timg:'borrifo',tpos:'85% 50%',cta:'Chegue mais perto',rimg:'borrifo',rpos:'85% 38%',
+ rh:'O prazer também<br>passa pelo nariz.',rt:'Na Alemanha, um estudo mediu o olfato de 70 pessoas. <b>As mulheres de olfato mais apurado contaram ter orgasmos com mais frequência.</b>',src:'Bendas, J., Hummel, T. e Croy, I. (2018). Olfactory Function Relates to Sexual Experience in Adults. <em>Archives of Sexual Behavior</em>, 47, 1333–1339.<br><a href="https://doi.org/10.1007/s10508-018-1203-x" target="_blank" rel="noopener">Ver o estudo</a>',
  seg:'<h1>Longe<br>do pescoço.</h1><hr><p>Perto do nariz, você se acostuma com o perfume em minutos e deixa de senti-lo.</p><p>Passe na dobra dos braços e atrás dos joelhos. A cada movimento, ele chega de novo.</p><p class="n">Nunca nas áreas íntimas: ali, perfume irrita.</p>',
  rit:[[3,'Um banho morno. Seque-se sem esfregar, com a pele ainda úmida.'],[2,'Creme sem cheiro nos braços e nas pernas. Ele segura o perfume.'],[1,'Um toque na dobra de cada braço. Outro atrás de cada joelho.'],[4,'Vista algo que deslize. Deite, feche os olhos e mova-se devagar, até ele chegar.']],
  fim:'Guarde este perfume só para estes momentos.<br>Com o tempo, bastará abri-lo.'},
 {n:'A pele',sub:'Ela sabe a diferença<br>entre pressa e carinho.',img:'pele',pos:'0 50%',jogo:'pele',timg:'mao',tpos:'50% 40%',cta:'Chegue mais perto',rimg:'mao',rpos:'50% 40%',
- rh:'Sua pele tem nervos<br>feitos para o carinho.',rt:'Eles respondem melhor ao toque lento, de um a dez centímetros por segundo. <b>Com pressa, respondem muito menos.</b>',src:'Löken e colegas, Nature Neuroscience, 2009',
+ rh:'Sua pele tem nervos<br>feitos para o carinho.',rt:'Eles respondem melhor ao toque lento, de um a dez centímetros por segundo. <b>Com pressa, respondem menos.</b>',src:'Löken, L. S. e colegas (2009). Coding of pleasant touch by unmyelinated afferents in humans. <em>Nature Neuroscience</em>, 12, 547–548.<br><a href="https://doi.org/10.1038/nn.2312" target="_blank" rel="noopener">Ver o estudo</a>',
  seg:'<h1>Três centímetros<br>por segundo.</h1><p>É o ritmo do carinho.<br>Acompanhe a luz com o dedo.</p><svg id="onda" viewBox="0 0 338 230" fill="none" aria-hidden="true"><defs><radialGradient id="g"><stop stop-color="#fff3d8"/><stop offset=".25" stop-color="#ffd795"/><stop offset="1" stop-color="#ffb45c" stop-opacity="0"/></radialGradient></defs><path id="fio" d="M20 30C130 -8 330 8 312 62S40 66 26 118s210 34 276 58-60 52-150 34" stroke="#C9A97A" stroke-opacity=".55" stroke-width="1.5"/><circle id="lume" r="30" fill="url(#g)"/></svg><p>Do pulso à dobra do braço, leva cerca de oito segundos. Só a ponta dos dedos, sem apertar.</p>',
  rit:[[2,'Aqueça as mãos uma na outra, com duas gotas de óleo.'],[3,'Do pulso à dobra do braço, em oito segundos. Volte. Depois, o outro.'],[3,'Siga para o pescoço, os ombros, o colo. Sempre no mesmo ritmo.'],[2,'Troque os dedos por um tecido: seda, cetim, o que deslizar.']],
  fim:'Repare onde você quis demorar.<br>É um segredo seu.'}];
+const LER=["Chega mais perto... Assim. Você não precisa fazer nada, só me ouvir. Fecha os olhos, se quiser.", "Sente o ar entrando, devagar... e saindo, mais devagar ainda.", "Aqui, ninguém espera nada de você. Não tem hora, não tem pressa.", "Só a minha voz, pertinho do seu ouvido... e tudo o que ela acorda em você.", "Guarda essa sensação. Ela é sua. E quando quiser me ouvir de novo... é só abrir a porta."];
 let atual=2;const abertas=new Set();
 const foto=(f,pos)=>`<div class="fd"><img class="amb" src="img/${f}.webp" alt=""><img class="fundo" src="img/${f}.webp" alt="" style="object-position:${pos||'50% 50%'}"></div>`;
 const seguinte=()=>[1,2].map(i=>(atual+i)%3).find(i=>!abertas.has(i));
@@ -269,39 +352,45 @@ function monta(k){
   atual=k;abertas.add(k);const d=D[k],px=seguinte();
   $('sala').innerHTML=`
   <div class="passo" id="capa">${foto(d.img,d.pos)}<div class="pe"><h1>${d.n}</h1><p class="it">${d.sub}</p><button class="ir" data-vai="toque">${d.cta}</button></div></div>
-  <div class="passo" id="toque">${foto(d.timg||d.img,d.tpos||d.pos)}${d.jogo==='voz'?'<div id="penumbra"></div><div id="veu"></div>':'<canvas id="sombra"></canvas>'}<div id="brilho"></div><div id="fala" aria-live="polite"></div>
-    ${d.jogo==='voz'?'<div id="ouvir"><p>Coloque o fone<br>e toque para ouvir.</p><button class="ir sem" data-voz="1">Ouvir a voz</button><small>Se não ouvir, tire o celular do silencioso.</small></div>':''}
-    <button class="ir sem" id="pular">Continuar</button></div>
+  <div class="passo" id="toque">${foto(d.timg||d.img,d.tpos||d.pos)}${d.jogo==='voz'?'<div id="penumbra"></div>':'<canvas id="sombra"></canvas>'}<div id="brilho"></div>
+    ${d.jogo==='voz'?`<div id="mesa" class="voz" data-m="antes"><div id="fala" class="leg" aria-live="polite"></div>
+      <div class="ouvir"><p>Coloque o fone<br>e toque para ouvir.</p><div class="duo"><button class="bot cheio" data-voz="1">Ouvir a voz</button><button class="bot" data-ler="1">Prefiro ler</button></div><small>Se não ouvir, tire o celular do silencioso.</small><button class="ir sem sec" data-vai="rev">Pular esta parte</button></div>
+      <div class="toca"><div class="linha"><span id="ja">0:00</span><input type="range" id="barra" min="0" max="59" step="1" value="0" aria-label="Avançar ou voltar a voz"><span id="tot">0:59</span></div>
+        <div class="contr"><button class="ir sem" data-ler="1">Ler</button><button id="pausa" aria-label="Pausar"><svg class="parar" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><svg class="tocar" viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg></button><button class="ir sem" data-vai="rev">Continuar</button></div></div>
+      <div class="ler"><p class="aviso">O som não abriu neste celular.<br>A mensagem está aqui, para ler no seu tempo.</p>${LER.map(x=>`<p>${x}</p>`).join('')}<div class="duo"><button class="bot" data-voz="1">Ouvir a voz</button><button class="bot cheio" data-vai="rev">Continuar</button></div></div></div>`
+    :`<div id="mesa"><div id="fala" aria-live="polite"></div><button class="bot" id="pular">Revelar com um toque</button></div>`}</div>
   <div class="passo" id="rev">${foto(d.rimg,d.rpos)}<div class="vel"></div><div class="tx"><h2>${d.rh}</h2><p>${d.rt}</p><p class="src">${d.src}</p><button class="ir" data-vai="seg">Agora, o segredo</button></div></div>
-  <div class="passo liso" id="seg"><div class="col">${d.seg}<button class="ir" data-vai="rit" style="margin-top:calc(var(--u)*18)">Agora, o ritual</button></div></div>
-  <div class="passo liso" id="rit"><div class="col"><h2>Dez minutos só seus</h2><ul class="st">${d.rit.map(([m,t])=>`<li><b>${m}<small>min</small></b>${t}</li>`).join('')}</ul><p class="it">${d.fim}</p><button class="ir" data-prox="${px??''}">${px===undefined?'Abrir a última porta':`Abrir a próxima porta: ${D[px].n}`}</button></div></div>`;
+  <div class="passo liso${d.sim?' im':''}" id="seg">${d.sim?foto(...d.sim)+'<div class="vel"></div>':`<div class="sod">${foto(d.img,d.pos)}</div>`}<div class="col">${d.seg}<button class="ir" data-vai="rit" style="margin-top:calc(var(--u)*14)">Agora, o ritual</button></div></div>
+  <div class="passo liso" id="rit"><div class="sod">${foto(d.img,d.pos)}</div><div class="col"><h2>Dez minutos só seus</h2><ul class="st">${d.rit.map(([m,t])=>`<li><b>${m}<small>min</small></b>${t}</li>`).join('')}</ul><p class="it">${d.fim}</p><button class="ir" data-prox="${px??''}">${px===undefined?'Abrir a última porta':`Abrir a próxima porta: ${D[px].n}`}</button><button class="ir sem sec" data-portas="1">${px===undefined?'Rever as portas':'Escolher outra porta'}</button></div></div>`;
   ligaToque();
 }
 $('sala').addEventListener('click',e=>{
-  const b=e.target.closest('button');if(!b){if(D[atual]?.jogo==='voz'&&e.target.closest('#toque.on'))tocaVoz();return}
+  const b=e.target.closest('button');
+  if(!b){if(D[atual]?.jogo==='voz'&&$('mesa').dataset.m==='antes'&&e.target.closest('#toque.on')&&!e.target.closest('a'))tocaVoz();return}
   if(b.dataset.vai)passo(b.dataset.vai);
   else if(b.id==='pular')pula();
+  else if(b.id==='pausa')S.paused?tocaVoz():S.pause();
   else if(b.dataset.voz)tocaVoz();
+  else if(b.dataset.ler){S.pause();$('mesa').dataset.m='ler';$('mesa').scrollTop=0}
+  else if(b.dataset.portas)vaiEscolha();
   else if('prox'in b.dataset)b.dataset.prox===''?cena('fim'):vaiPorta(+b.dataset.prox);
 });
+$('sala').addEventListener('input',e=>{if(e.target.id==='barra'){S.currentTime=+e.target.value;vigia=[S.currentTime,performance.now()];mostra()}});
 addEventListener('contextmenu',e=>e.preventDefault());
 
-/* 1. o lacre: segurar parte a cera */
+/* 1. o lacre: um toque parte a cera */
 let seg=0,segurando=false,rompido=false,ult=0;
 const racha=$('lacre').querySelectorAll('path');
 function cera(t){
   const dt=Math.min(50,t-ult);ult=t;
-  seg=Math.max(0,Math.min(1,seg+(segurando?dt/1300:-dt/500)));
+  seg=Math.max(0,Math.min(1,seg+(segurando?dt/900:-dt/500)));
   racha[0].style.strokeDashoffset=1-Math.min(1,seg*1.35);racha[1].style.strokeDashoffset=1-Math.max(0,seg*2-1);
   $('lacre').classList.toggle('treme',segurando&&seg>.35);
   if(seg>=1)return rompe();
   if(segurando||seg>0)requestAnimationFrame(cera);
 }
-function aperta(){if(rompido||segurando)return;segurando=true;$('pedeLacre').textContent='Continue segurando';ult=performance.now();requestAnimationFrame(cera)}
-function solta(){if(!segurando||rompido)return;segurando=false;$('pedeLacre').textContent='Segure um pouco mais'}
-$('lacre').addEventListener('pointerdown',e=>{e.preventDefault();try{$('lacre').setPointerCapture(e.pointerId)}catch{}aperta()});
-for(const n of['pointerup','pointercancel'])$('lacre').addEventListener(n,solta);
-$('lacre').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();if(!rompido)rompe()}});
+function aperta(){if(rompido||segurando)return;segurando=true;ult=performance.now();requestAnimationFrame(cera)}
+$('lacre').addEventListener('click',aperta);$('lacre').addEventListener('pointerdown',aperta);$('fora').addEventListener('click',aperta);
 async function rompe(){
   rompido=true;segurando=false;navigator.vibrate?.(35);
   $('fora').classList.add('partida');$('pedeLacre').textContent='';
@@ -320,7 +409,7 @@ async function pega(){
   if(pegou||!rompido)return;pegou=true;
   poe(W*.47,H*.42,.45,172);ch.offsetWidth;ch.classList.add('vai','viva');poe(W/2,H*.42,1.7,0);
   await espera(500);$('carta').classList.add('foge');await espera(800);
-  cena('escolha');casa();
+  marca();vaiEscolha(true);
 }
 $('pegar').onclick=$('fotoChave').onclick=pega;
 
@@ -331,31 +420,44 @@ ch.addEventListener('pointerdown',e=>{if(ocupada||!$('escolha').classList.contai
 ch.addEventListener('pointermove',e=>{if(!arr)return;poe(e.clientX-arr[0],e.clientY-arr[1],1.06);const a=sobre(e.clientX,e.clientY-45*u);pts.forEach(p=>p.classList.toggle('alvo',p===a))});
 for(const n of['pointerup','pointercancel'])ch.addEventListener(n,e=>{if(!arr)return;arr=null;const a=n==='pointerup'&&sobre(e.clientX,e.clientY-45*u);a?escolhe(a):casa()});
 pts.forEach(p=>p.onclick=()=>escolhe(p));
+/* a tela das portas: livre para ir, voltar e trocar */
+function vaiEscolha(daCarta){
+  vez++;ocupada=false;const n=abertas.size;
+  pts.forEach((e,i)=>{e.classList.remove('alvo');e.classList.toggle('aberta',abertas.has(i));e.setAttribute('aria-label',D[i].n+(abertas.has(i)?', aberta':''))});
+  $('qual').innerHTML=n===0?'Qual delas <br>chama você?':n<3?'Qual delas <br>agora?':'As três portas <br>são suas.';
+  $('dica').innerHTML=n<3?'Toque na porta que você quer abrir.<br>Ou leve a chave até ela.':'Volte a qualquer uma, quando quiser.';
+  $('ultima').hidden=n<3;$('lugar').classList.toggle('cheio',n>=3);
+  cena('escolha');casa(!!daCarta);ch.classList.toggle('viva',n<3);
+}
+$('ultima').onclick=()=>cena('fim');
 async function escolhe(p){
-  if(ocupada)return;ocupada=true;
+  if(ocupada)return;
+  if(abertas.has(+p.dataset.p)){ch.classList.remove('viva');entra(+p.dataset.p,'capa');return}
+  ocupada=true;const v=vez;
   const b=p.getBoundingClientRect(),o=palco.getBoundingClientRect();
   pts.forEach(x=>x.classList.toggle('alvo',x===p));ch.classList.add('vai');poe(b.left+b.width/2-o.left,b.top+b.height*.62-o.top,.8);
-  await espera(900);
+  await espera(900);if(v!==vez)return;
   ch.classList.remove('viva');await vaiPorta(+p.dataset.p);
 }
 async function vaiPorta(k){
-  fechada();proxima=k;$('nome').textContent=D[k].n;cena('porta');await espera(1000);
-  $('porta').classList.add('posta');await espera(1200);pronta=true;
+  const v=++vez;fechada();proxima=k;$('nome').textContent=D[k].n;ch.classList.remove('viva');cena('porta');await espera(1000);if(v!==vez)return;
+  $('porta').classList.add('posta');await espera(1200);if(v!==vez)return;pronta=true;
 }
+function entra(k,p){vez++;monta(k);passo(p);$('capa').classList.add('fala');cena('sala')}
 
 /* 4. girar a chave e abrir */
 let pronta=false,proxima=0;
 function fechada(){const c=$('porta').classList;c.add('seca');c.remove('posta','girada','abre','entra');$('cx').offsetWidth;c.remove('seca');pronta=false}
 $('tocaPorta').onclick=async()=>{
-  if(!pronta)return;pronta=false;const c=$('porta').classList;
+  if(!pronta)return;pronta=false;abrindo=true;$('topo').classList.remove('on');const c=$('porta').classList;
   c.add('girada');navigator.vibrate?.(20);await espera(1250);
-  monta(proxima);passo('capa');$('sala').classList.add('on');c.add('abre');await espera(1900);
-  c.add('entra');await espera(1300);$('capa').classList.add('fala');await espera(1000);cena('sala');
+  monta(proxima);passo('capa');$('topo').classList.remove('on');$('sala').classList.add('on');c.add('abre');await espera(1900);
+  c.add('entra');await espera(1300);$('capa').classList.add('fala');await espera(700);abrindo=false;cena('sala');
 };
 
 /* 5. a luz que segue o dedo: devagar acende, com pressa apaga */
 let cv,cx,gw=64,gh=128,luz=new Float32Array(0),px=null,tocando=false;
-function sombra(){cv=$('sombra');cx=cv.getContext('2d');gw=Math.min(180,Math.round(W/(6.1*u)));gh=Math.round(gw*H/Math.max(1,W));cv.width=gw;cv.height=gh;luz=new Float32Array(gw*gh);px=cx.createImageData(gw,gh);pinta()}
+function sombra(){cv=$('sombra');cx=cv.getContext('2d');gw=Math.min(180,Math.round(LW/(6.1*u)));gh=Math.round(gw*H/Math.max(1,LW));cv.width=gw;cv.height=gh;luz=new Float32Array(gw*gh);px=cx.createImageData(gw,gh);pinta()}
 function pinta(t=performance.now()){const d=px.data;
   if(D[atual].jogo==='nevoa'){const a=t/1000;for(let j=0,k=0;j<gh;j++)for(let i=0;i<gw;i++,k++){
     const n=Math.sin(i*.11+a*.35+2*Math.sin(j*.06+a*.22))*Math.sin(j*.08-a*.28+i*.05)*.5+.5,o=k*4;
@@ -363,13 +465,13 @@ function pinta(t=performance.now()){const d=px.data;
   else for(let i=0;i<luz.length;i++){d[i*4]=18;d[i*4+1]=4;d[i*4+2]=9;d[i*4+3]=246*(1-luz[i])}
   cx.putImageData(px,0,0)}
 function acende(x,y,f){
-  const s=gw/W,r=62*u*s,X=x*s,Y=y*s;
+  const s=gw/LW,r=62*u*s,X=x*s,Y=y*s;
   for(let j=Math.max(0,Y-r*1.5|0);j<Math.min(gh,Y+r*1.5);j++)for(let i=Math.max(0,X-r*1.5|0);i<Math.min(gw,X+r*1.5);i++){
     const q=((i-X)**2+(j-Y)**2)/(r*r);if(q<2.2){const k=j*gw+i;luz[k]=Math.min(1,luz[k]+f*Math.exp(-q*2.1))}}
 }
 let dedo=null,ant=null,vel=0,ja=false,t0=0,falaT=0,anterior=0;
 function diz(t,ag){const n=performance.now();if($('fala').textContent===t||(!ag&&n-falaT<900))return;falaT=n;$('fala').textContent=t}
-function comecaToque(){sombra();dedo=ant=null;vel=0;ja=false;tocando=true;t0=anterior=performance.now();$('pular').classList.remove('on');$('brilho').style.opacity=0;diz(D[atual].jogo==='nevoa'?'Afaste a névoa.':'Passe a mão sobre a pele.',true);requestAnimationFrame(quadro)}
+function comecaToque(){sombra();dedo=ant=null;vel=0;ja=false;tocando=true;t0=anterior=performance.now();$('pular').style.visibility='';$('brilho').style.opacity=0;diz(D[atual].jogo==='nevoa'?'Afaste a névoa.':'Passe a mão sobre a pele.',true);requestAnimationFrame(quadro)}
 const onde=e=>{const b=palco.getBoundingClientRect();return{x:e.clientX-b.left,y:e.clientY-b.top}};
 function ligaToque(){const T=$('toque');
 T.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;ja=true;dedo=ant=onde(e);vel=0});
@@ -377,10 +479,10 @@ T.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){ja=true;if(!ant
 for(const n of['pointerup','pointercancel','pointerleave'])T.addEventListener(n,()=>{dedo=ant=null;$('brilho').style.opacity=0});
 }
 function quadro(t){
-  if(!tocando)return;const dt=Math.max(8,Math.min(50,t-anterior));anterior=t;const k=dt/16.7;
+  if(!tocando||cenaAgora()!=='sala')return;const dt=Math.max(8,Math.min(50,t-anterior));anterior=t;const k=dt/16.7;
   if(!ja){ // demonstração suave até o primeiro toque
     const a=(t-t0)/1000;for(let i=0;i<luz.length;i++)luz[i]*=Math.pow(.975,k);
-    acende(W/2+.28*Math.min(W,400*u)*Math.sin(a*.8),H*(.42+.13*Math.sin(a*.53+1)),.05*k);
+    acende(LW/2+.28*Math.min(LW,400*u)*Math.sin(a*.8),H*(.42+.13*Math.sin(a*.53+1)),.05*k);
   }else if(dedo){
     const dx=dedo.x-ant.x,dy=dedo.y-ant.y,m=Math.hypot(dx,dy);vel+=(m/dt*1000-vel)*Math.min(1,.12*k);
     const nev=D[atual].jogo==='nevoa',pressa=!nev&&vel>520*u;
@@ -390,48 +492,50 @@ function quadro(t){
     const b=$('brilho');b.style.opacity=pressa?.12:1;b.style.transform=`translate(${dedo.x}px,${dedo.y}px)`;ant=dedo;
   }
   pinta(t);
-  if(t-t0>14000)$('pular').classList.add('on');
-  let s=0,c=0;const m=215*u*gw/W;for(let j=0,k=0;j<gh;j++)for(let i=0;i<gw;i++,k++)if(Math.abs(i-gw/2)<m){s+=luz[k];c++}
+  let s=0,c=0;const m=215*u*gw/LW;for(let j=0,k=0;j<gh;j++)for(let i=0;i<gw;i++,k++)if(Math.abs(i-gw/2)<m){s+=luz[k];c++}
   if(ja&&s/c>.5)return iluminada();
   requestAnimationFrame(quadro);
 }
 function iluminada(){
-  tocando=false;$('brilho').style.opacity=0;$('pular').classList.remove('on');diz('',true);const a=performance.now();
-  (function f(t){for(let i=0;i<luz.length;i++)luz[i]+=(1-luz[i])*.05;pinta();if(t-a<1900)requestAnimationFrame(f);else passo('rev')})(a);
+  tocando=false;$('brilho').style.opacity=0;$('pular').style.visibility='hidden';diz('',true);const a=performance.now(),k0=atual;
+  (function f(t){for(let i=0;i<luz.length;i++)luz[i]+=(1-luz[i])*.05;if(passoAgora!=='toque'||atual!==k0||!$('sombra'))return;pinta();if(t-a<1900)requestAnimationFrame(f);else if(cenaAgora()==='sala')passo('rev')})(a);
 }
-function pula(){if(D[atual].jogo==='voz'){passo('rev');return}ja=true;iluminada()}
+function pula(){ja=true;iluminada()}
 
-/* 5b. a voz: um toque e ela fala, com legenda. A luz da cena acompanha a voz */
-const LEG=[[.1,'Chega mais perto...'],[2.4,'Assim.'],[4.7,'Você não precisa fazer nada, só me ouvir.'],[8.6,'Fecha os olhos, se quiser.'],[11.5,'Sente o ar entrando, devagar...'],[14.7,'e saindo, mais devagar ainda.'],[18.75,'Aqui, ninguém espera nada de você.'],[22.85,'Não tem hora, não tem pressa.'],[26.5,'Só a minha voz, pertinho do seu ouvido...'],[30.1,'e tudo o que ela acorda em você.'],[34.5,'Guarda essa sensação.'],[37.1,'Ela é sua.'],[40.05,'E quando quiser me ouvir de novo...'],[43,'é só abrir a porta.'],[46.2,'']];
-let ac=null,som=null,vozOn=false,sons=null;
-function pegaSons(){return sons??=Promise.all(['voz','musica'].map(async n=>{const r=await fetch(n+'.mp3');if(!r.ok)throw 0;return r.arrayBuffer()})).catch(e=>{sons=null;throw e})}
-function legenda(t){const e=$('fala');if(e.dataset.t===t)return;e.dataset.t=t;e.classList.remove('v');setTimeout(()=>{if(e.dataset.t!==t)return;e.textContent=t;e.offsetWidth;if(t)e.classList.add('v')},e.textContent?180:0)}
-function comecaVoz(){dedo=ant=null;ja=true;$('ouvir').classList.remove('off');$('pular').classList.remove('on');const e=$('fala');e.className='leg';e.dataset.t=e.textContent='';pegaSons().catch(()=>{})}
-function cala(){if(!som)return;const s=som;som=null;vozOn=false;s.src.onended=s.mus.onended=null;for(const x of[s.g,s.gm])x.gain.setTargetAtTime(0,ac.currentTime,.25);setTimeout(()=>{for(const x of[s.src,s.mus])try{x.stop()}catch{}},1400)}
-async function tocaVoz(){
-  if(vozOn)return;vozOn=true;$('ouvir').classList.add('off');
-  try{
-    try{navigator.audioSession.type='playback'}catch{}
-    ac??=new(window.AudioContext||window.webkitAudioContext)();ac.resume();
-    const [buf,bm]=await Promise.all((await pegaSons()).map(b=>new Promise((ok,no)=>ac.decodeAudioData(b.slice(0),ok,no))));
-    if(!vozOn||!$('toque').classList.contains('on')){vozOn=false;return}
-    const src=ac.createBufferSource(),g=ac.createGain(),an=ac.createAnalyser(),mus=ac.createBufferSource(),gm=ac.createGain();
-    src.buffer=buf;mus.buffer=bm;an.fftSize=1024;src.connect(g).connect(ac.destination);src.connect(an);mus.connect(gm).connect(ac.destination);som={src,g,mus,gm};
-    const ini=ac.currentTime+.08,fala=ini+2.6,on=new Uint8Array(1024);
-    gm.gain.setValueAtTime(1,ini);gm.gain.setTargetAtTime(.75,fala-.3,.4);mus.start(ini);src.start(fala);
-    // a voz termina, a música fecha sozinha e só então a página segue
-    src.onended=()=>gm.gain.setTargetAtTime(1,ac.currentTime,.5);
-    mus.onended=()=>{if(som&&som.src===src){som=null;vozOn=false;passo('rev')}};
-    let l=0,luzV=.75;
-    (function q2(){if(!som||som.src!==src)return;
-      const t=ac.currentTime-fala;let k=-1;while(k+1<LEG.length&&LEG[k+1][0]<=t)k++;legenda(k<0?'':LEG[k][1]);
-      an.getByteTimeDomainData(on);let m=0;for(const x of on)m=Math.max(m,Math.abs(x-128)/128);l+=(m-l)*.05;
-      luzV+=((t<-1?.6:t>45?.05:.34-Math.min(.3,l*.9))-luzV)*.04;$('penumbra').style.opacity=luzV;
-      if(t>10)$('pular').classList.add('on');
-      requestAnimationFrame(q2)})();
-  }catch{vozOn=false;$('fala').textContent='';$('ouvir').classList.remove('off');$('pular').classList.add('on')}
+/* 5b. a voz: um áudio só (voz e música já juntas), tocado pelo próprio celular. Se ele falhar, a mensagem fica para ler */
+const LEG=[[2.7, "Chega mais perto..."], [5.0, "Assim."], [7.3, "Você não precisa fazer nada, só me ouvir."], [11.2, "Fecha os olhos, se quiser."], [14.1, "Sente o ar entrando, devagar..."], [17.3, "e saindo, mais devagar ainda."], [21.35, "Aqui, ninguém espera nada de você."], [25.45, "Não tem hora, não tem pressa."], [29.1, "Só a minha voz, pertinho do seu ouvido..."], [32.7, "e tudo o que ela acorda em você."], [37.1, "Guarda essa sensação."], [39.7, "Ela é sua."], [42.65, "E quando quiser me ouvir de novo..."], [45.6, "é só abrir a porta."], [48.8, ""]];
+const LUZ='09988650000006696000000047665977359670000000468856610000001778577576620000579816877982000000000585098588775600000008887309675400000003888746577787000003478267587550000000000497675720000047672000000000057698986400000678463200'; // volume da voz a cada 0,2 s: a luz da cena acompanha
+const S=$('som');let vigia=null,ronda=0,luzV=.55;
+const hora=t=>`${t/60|0}:${String(t%60|0).padStart(2,'0')}`;
+function legenda(t){const e=$('fala');if(!e||e.dataset.t===t)return;e.dataset.t=t;e.classList.remove('v');setTimeout(()=>{if(e.dataset.t!==t)return;e.innerHTML='<span></span>';e.firstChild.textContent=t;e.offsetWidth;if(t)e.classList.add('v')},e.textContent?180:0)}
+function mostra(){
+  const t=S.currentTime;let k=-1;while(k+1<LEG.length&&LEG[k+1][0]<=t)k++;legenda(k<0?'':LEG[k][1]);
+  const b=$('barra');if(!b)return;b.max=S.duration>1?Math.floor(S.duration):59;b.value=t;b.style.setProperty('--p',t/b.max*100+'%');b.setAttribute('aria-valuetext',hora(t));$('ja').textContent=hora(t);$('tot').textContent=hora(+b.max);
+  $('pausa').classList.toggle('parado',S.paused);$('pausa').setAttribute('aria-label',S.paused?'Tocar':'Pausar');
 }
-document.addEventListener('visibilitychange',()=>{if(ac)document.hidden?ac.suspend():ac.resume()});
+function comecaVoz(){$('mesa').dataset.m='antes';$('penumbra').style.opacity=luzV=.55;try{if(S.readyState>0)S.currentTime=0;S.preload='auto';if(!S.networkState||S.error)S.load()}catch{}}
+function cala(){clearInterval(ronda);ronda=0;vigia=null;if(!S.paused)S.pause()}
+function falhou(){cala();const m=$('mesa');if(m&&passoAgora==='toque'){m.dataset.m='falha';m.scrollTop=0}}
+function tocaVoz(){
+  const m=$('mesa');m.dataset.m='toca';
+  try{navigator.audioSession.type='playback'}catch{}
+  if(S.error)S.load();if(S.ended)S.currentTime=0;
+  vigia=[S.currentTime,performance.now()];clearInterval(ronda);
+  ronda=setInterval(()=>{
+    if(!vigia||S.paused&&!S.seeking&&vigia[2])return;
+    if(S.currentTime!==vigia[0])vigia=[S.currentTime,performance.now(),1];
+    else if(performance.now()-vigia[1]>8000)falhou();
+    mostra();
+  },250);
+  const p=S.play();if(p)p.catch(e=>{if(e.name!=='AbortError')falhou()});
+  requestAnimationFrame(clareia);
+}
+function clareia(){const n=$('penumbra');if(!ronda||!n)return;const t=S.currentTime-2.6;
+  luzV+=((t<-1?.55:t>45?.05:.34-.032*(+LUZ[t*5|0]||0))-luzV)*.045;n.style.opacity=luzV;requestAnimationFrame(clareia)}
+S.addEventListener('error',()=>{if(ronda)falhou()});
+for(const n of['play','pause','playing'])S.addEventListener(n,()=>{if(ronda){if(vigia)vigia[1]=performance.now();mostra()}});
+S.addEventListener('ended',()=>{if(ronda&&passoAgora==='toque'&&$('mesa').dataset.m==='toca')passo('rev')});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&!S.paused)S.pause()});
 
 /* 6. a luz a três centímetros por segundo (cerca de 60 px por centímetro no celular) */
 function onda(){
@@ -442,6 +546,16 @@ function onda(){
 
 /* 7. a última porta */
 $('sim').addEventListener('click',()=>{$('fim').classList.add('indo');setTimeout(()=>$('fim').classList.remove('indo'),2500)});
+
+/* 8. se ela já começou, a carta espera aberta onde parou */
+const antes=lembra();
+if(antes){
+  const nome={escolha:'Você parou diante das portas.',fim:'Você parou na última porta.'}[antes.c]||`Você parou em ${D[antes.k].n}.`;
+  $('parou').textContent=nome;cena('retoma');
+  $('segue').onclick=()=>{marca();$('carta').style.display='none';rompido=pegou=true;antes.a.forEach(k=>abertas.add(k));
+    if(antes.c==='sala')entra(antes.k,ORDEM.includes(antes.p)?antes.p:'capa');else if(antes.c==='porta')vaiPorta(antes.k);else if(antes.c==='fim'){atual=antes.a.at(-1)??0;cena('fim')}else vaiEscolha()};
+  $('zera').onclick=()=>{guarda(null);cena('carta')};
+}
 
 mede();addEventListener('resize',mede);
 const imgs=['carta','dentro','lacre','chave','parede'].map(n=>{const i=new Image;i.src=`img/${n}.webp`;return i.decode().catch(()=>{})});

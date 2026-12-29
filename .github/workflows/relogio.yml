@@ -1,0 +1,29 @@
+name: Relógio do Despertar
+# Procura comentários novos a cada 4 minutos, SÓ enquanto "ligado" for true em despertar.json.
+# Com "ligado" false, a rodada termina na hora e não chama outra. Para parar tudo: "ligado": false.
+# Cada rodada dura até 5h30 e chama a seguinte. O horário abaixo só recomeça a corrente se ela cair.
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+    inputs:
+      ensaio:
+        description: Só para ensaiar com o robô desligado, número de rodadas curtas (1 a 3)
+        required: false
+        default: "0"
+permissions:
+  contents: write
+  actions: write
+concurrency: relogio
+jobs:
+  relogio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash relogio.sh
+        env:
+          ENSAIO: ${{ inputs.ensaio }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          MEDIA_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/main/media

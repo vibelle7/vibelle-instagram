@@ -1,6 +1,6 @@
 name: Despertar
 # DESLIGADO. Para ligar (só com o ok final da Vibelle): "ligado" e "desde" em despertar.json
-# e o disparo de disparo.gs. O schedule do GitHub atrasa horas, por isso não é usado aqui.
+# e chamar relogio.yml uma vez. Os modos daqui servem para testes.
 on:
   workflow_dispatch:
     inputs:

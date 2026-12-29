@@ -239,6 +239,7 @@ html:not(.dupla):not(.larga) .pt{height:max(calc(var(--u)*316),min(calc(var(--u)
 .teclado #tocaPorta:focus em{outline:3px solid #FFE9BF;outline-offset:5px;border-radius:4px}
 #rit .ir::after{display:none}html:not(.dupla) #rit .ir{padding-top:calc(var(--u)*7);padding-bottom:calc(var(--u)*7);min-height:44px}
 html:not(.dupla) :is(.pe,#mesa){padding-bottom:max(calc(var(--u)*26),env(safe-area-inset-bottom))}
+#rit .ult{min-height:max(48px,calc(var(--u)*54));margin:calc(var(--u)*8) 0 calc(var(--u)*6);padding:0 calc(var(--u)*34);font-size:max(16px,calc(var(--u)*17));box-shadow:0 0 calc(var(--u)*30) #ffb96255}
 </style>
 </head>
 <body>
@@ -394,7 +395,7 @@ function monta(k){
     :`<div id="mesa"><div id="fala" aria-live="polite"></div><button class="bot" id="pular">Revelar com um toque</button></div>`}</div>
   <div class="passo" id="rev">${foto(d.rimg,d.rpos)}<div class="vel"></div><div class="tx"><h2>${d.rh}</h2><p>${d.rt}</p><p class="src">${d.src}</p><button class="ir" data-vai="seg">Agora, o segredo</button></div></div>
   <div class="passo liso im" id="seg">${foto(...(d.sim||[d.img,d.pos]))}<div class="vel"></div><div class="col">${d.seg}<button class="ir" data-vai="rit" style="margin-top:calc(var(--u)*14)">Agora, o ritual</button></div></div>
-  <div class="passo liso" id="rit">${foto(d.rimg,d.rpos)}<div class="vel"></div><div class="col"><h2>Dez minutos só seus</h2><ul class="st">${d.rit.map(([m,t])=>`<li><b>${m}<small>min</small></b>${t}</li>`).join('')}</ul><p class="it">${d.fim}</p><button class="ir" data-prox="${px??''}">${px===undefined?'Abrir a última porta':`Abrir a próxima porta: ${D[px].n}`}</button><button class="ir sem sec" data-portas="1">${px===undefined?'Rever as portas':'Escolher outra porta'}</button></div></div>`;
+  <div class="passo liso" id="rit">${foto(d.rimg,d.rpos)}<div class="vel"></div><div class="col"><h2>Dez minutos só seus</h2><ul class="st">${d.rit.map(([m,t])=>`<li><b>${m}<small>min</small></b>${t}</li>`).join('')}</ul><p class="it">${d.fim}</p><button class="${px===undefined?'bot cheio ult':'ir'}" data-prox="${px??''}">${px===undefined?'Abrir a última porta':`Abrir a próxima porta: ${D[px].n}`}</button><button class="ir sem sec" data-portas="1">${px===undefined?'Rever as portas':'Escolher outra porta'}</button></div></div>`;
   ligaToque();
 }
 $('sala').addEventListener('click',e=>{

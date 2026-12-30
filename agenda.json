@@ -1638,5 +1638,72 @@
     ],
     "aprovado": true,
     "legenda": ""
+  },
+  {
+    "id": "2026-12-30-08h-story",
+    "quando": "2026-12-30T08:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-30/08h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-30-10h-feed",
+    "quando": "2026-12-30T10:00",
+    "tipo": "carrossel",
+    "arquivos": [
+      "2026-12-30/10h-carrossel-1.jpg",
+      "2026-12-30/10h-carrossel-2.jpg",
+      "2026-12-30/10h-carrossel-3.jpg",
+      "2026-12-30/10h-carrossel-4.jpg",
+      "2026-12-30/10h-carrossel-5.jpg",
+      "2026-12-30/10h-carrossel-6.jpg",
+      "2026-12-30/10h-carrossel-7.jpg",
+      "2026-12-30/10h-carrossel-8.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "Prazer também se cuida. Sem fórmula e sem meta.\n\nSono, movimento, presença, gentileza, uma boa leitura. A ciência já olhou para cada um deles, e todos cabem na sua vida, do seu jeito.\n\nQual desses você já faz? Diga o número nos comentários. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-30-12h-story",
+    "quando": "2026-12-30T12:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-30/12h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-30-16h-story",
+    "quando": "2026-12-30T16:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-30/16h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-30-20h-feed",
+    "quando": "2026-12-30T20:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-30/20h-feed.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "Teve olhar, teve dança, teve pergunta sem resposta pronta. Teve encontro marcado com a única companhia que não pode faltar.\n\nCada mulher guarda um pedaço diferente.\n\nEm uma palavra: o que você leva desta semana? #SejaVibelle"
+  },
+  {
+    "id": "2026-12-30-20h-story",
+    "quando": "2026-12-30T20:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-30/20h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
   }
 ]

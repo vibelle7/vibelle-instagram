@@ -1705,5 +1705,65 @@
     ],
     "aprovado": true,
     "legenda": ""
+  },
+  {
+    "id": "2026-12-31-08h-story",
+    "quando": "2026-12-31T08:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-31/08h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-31-10h-feed",
+    "quando": "2026-12-31T10:00",
+    "tipo": "foto",
+    "arquivos": [
+      "2026-12-31/10h-feed.jpg"
+    ],
+    "aprovado": true,
+    "legenda": "Meta a gente cobra. Desejo a gente sente na pele.\n\nUm perfume novo, uma noite sem hora para acabar, uma vontade que ficou guardada o ano inteiro. No ano que chega, comece por ela.\n\nQual desejo abre a sua lista? Conte nos comentários. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-31-12h-story",
+    "quando": "2026-12-31T12:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-31/12h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-31-16h-story",
+    "quando": "2026-12-31T16:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-31/16h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
+  },
+  {
+    "id": "2026-12-31-20h-feed",
+    "quando": "2026-12-31T20:00",
+    "tipo": "reel",
+    "arquivos": [
+      "2026-12-31/20h-feed.mp4"
+    ],
+    "aprovado": true,
+    "legenda": "A taça servida com calma, o vestido que você escolheu, a música do seu jeito. Quando os fogos começarem, você já vai estar em festa.\n\nQue o ano novo encontre você assim: inteira, desejada e sem pressa.\n\nEnvie para uma mulher que merece virar o ano sentindo tudo. Feliz ano novo. #SejaVibelle"
+  },
+  {
+    "id": "2026-12-31-20h-story",
+    "quando": "2026-12-31T20:00",
+    "tipo": "story",
+    "arquivos": [
+      "2026-12-31/20h-story.mp4"
+    ],
+    "aprovado": true,
+    "legenda": ""
   }
 ]

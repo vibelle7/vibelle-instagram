@@ -84,3 +84,7 @@ Arquivo base em /tmp/fotos/prep (ID Pexels quando conhecido)
 ## Grade 29/12 (aprovada e programada)
 - Foto 10h 38370479 | Reel 6467637, 6467632, 6467634, 6467636 | 08h 6568269 | 10h 4154235 | 16h 6121383 | 18h 7271836 | 20h 7569775
 - Trilhas: Reel 326278 (audio_4aa413688f) | 341782 (audio_b55a2a2bba) | 159715 (audio_ca1bd90698) | 412597 (audio_9d2fe1a392) | 341765 (audio_0656f75f6a) | 358520 (audio_8d6b270ee7)
+
+## Grade 31/12 (aprovada e programada)
+- Foto 10h 13458277 | Reel 3403280, 3403282, 3454825, 3403286, 3403281, 3403278 | 08h 10069286 | 12h 8232572 | 16h 6810584 | 20h 6396113
+- Trilhas: Reel 240478 (audio_df66254354) | 13187 (audio_b40300996d) | 240481 (audio_fd73f1845e) | 2642 (audio_af2c95666a) | 368508 (audio_952e706482)

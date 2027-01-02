@@ -1832,5 +1832,65 @@
   ],
   "aprovado": true,
   "legenda": ""
+ },
+ {
+  "id": "2027-01-02-08h-story",
+  "quando": "2027-01-02T08:00",
+  "tipo": "story",
+  "arquivos": [
+   "2027-01-02/08h-story.mp4"
+  ],
+  "aprovado": true,
+  "legenda": ""
+ },
+ {
+  "id": "2027-01-02-10h-feed",
+  "quando": "2027-01-02T10:00",
+  "tipo": "foto",
+  "arquivos": [
+   "2027-01-02/10h-foto.jpg"
+  ],
+  "aprovado": true,
+  "legenda": "A pele guarda o que a agenda esquece. Um sol de fim de tarde, um tecido, um toque demorado.\n\nÀs vezes, sentir de novo começa por lembrar. E por dar a si mesma o que faz falta, sem esperar ocasião.\n\nDo que a sua pele sente saudade? Responda com uma só palavra. #SejaVibelle"
+ },
+ {
+  "id": "2027-01-02-12h-story",
+  "quando": "2027-01-02T12:00",
+  "tipo": "story",
+  "arquivos": [
+   "2027-01-02/12h-story.mp4"
+  ],
+  "aprovado": true,
+  "legenda": ""
+ },
+ {
+  "id": "2027-01-02-16h-story",
+  "quando": "2027-01-02T16:00",
+  "tipo": "story",
+  "arquivos": [
+   "2027-01-02/16h-story.mp4"
+  ],
+  "aprovado": true,
+  "legenda": ""
+ },
+ {
+  "id": "2027-01-02-20h-feed",
+  "quando": "2027-01-02T20:00",
+  "tipo": "reel",
+  "arquivos": [
+   "2027-01-02/20h-feed.mp4"
+  ],
+  "aprovado": true,
+  "legenda": "Ninguém nasce com o mapa pronto. Ele se desenha aos poucos, com curiosidade e sem pressa.\n\nTem caminho que você já conhece de cor. E tem lugar que ainda espera a primeira visita.\n\nNuca, ombro ou costas: onde mora o seu arrepio? #SejaVibelle"
+ },
+ {
+  "id": "2027-01-02-20h-story",
+  "quando": "2027-01-02T20:00",
+  "tipo": "story",
+  "arquivos": [
+   "2027-01-02/20h-story.mp4"
+  ],
+  "aprovado": true,
+  "legenda": ""
  }
 ]
